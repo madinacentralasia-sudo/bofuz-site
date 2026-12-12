@@ -1,0 +1,533 @@
+[
+{
+"slug": "ziyorat-turlari",
+"name": {
+"ru": "Зиёрат-туры по Узбекистану",
+"uz": "Oʻzbekiston boʻylab ziyorat turlari",
+"en": "Pilgrimage tours in Uzbekistan"
+},
+"eyebrow": {
+"ru": "Услуги · Зиёрат",
+"uz": "Xizmatlar · Ziyorat",
+"en": "Services · Ziyarat"
+},
+"title": {
+"ru": "Зиёрат-туры по святым местам Узбекистана — Бухара, Самарканд, Ташкент, Термез",
+"uz": "Oʻzbekistonning muqaddas qadamjolariga ziyorat turlari — Buxoro, Samarqand, Toshkent, Termiz",
+"en": "Pilgrimage (ziyarat) tours to the holy places of Uzbekistan — Bukhara, Samarkand, Tashkent, Termez"
+},
+"answer": {
+"ru": "Madina Central Asia — лицензированное туристическое агентство из Ташкента — организует зиёрат-туры по святым местам Узбекистана для семей, махаллей и коллективов: Бахауддин Накшбанд и другие святыни Бухары, комплекс Имама аль-Бухари под Самаркандом, Хаст-Имам в Ташкенте, аль-Хаким ат-Термизи в Термезе. Берём на себя транспорт, гостиницы, питание и сопровождающего. Напишите даты и количество человек — составим программу.",
+"uz": "Madina Central Asia — Toshkentdagi litsenziyalangan turagentlik — oilalar, mahallalar va jamoalar uchun Oʻzbekistonning muqaddas qadamjolariga ziyorat turlarini tashkil qiladi: Bahouddin Naqshband va Buxoroning boshqa ziyoratgohlari, Samarqand yaqinidagi Imom Buxoriy majmuasi, Toshkentdagi Hazrati Imom, Termizdagi Hakim at-Termiziy. Transport, mehmonxona, ovqat va hamrohni oʻz zimmamizga olamiz. Sana va kishilar sonini yozing — dastur tuzib beramiz.",
+"en": "Madina Central Asia, a licensed Tashkent travel agency, organises pilgrimage (ziyarat) tours to the holy places of Uzbekistan for families, neighbourhood communities and teams: Bahauddin Naqshband and the other shrines of Bukhara, the Imam al-Bukhari complex near Samarkand, Hast-Imam in Tashkent and al-Hakim at-Termizi in Termez. We handle transport, hotels, meals and an escort. Send your dates and group size and we will put together a programme."
+},
+"listTitle": {
+"ru": "Куда едем",
+"uz": "Qayerlarga boramiz",
+"en": "Where we go"
+},
+"items": [
+{
+"ru": "Бухара — комплекс Бахауддина Накшбанда и маршрут «семи пиров»",
+"uz": "Buxoro — Bahouddin Naqshband majmuasi va «yetti pir» ziyorati",
+"en": "Bukhara — the Bahauddin Naqshband complex and the 'seven pirs' route"
+},
+{
+"ru": "Самарканд — комплекс Имама аль-Бухари, Шахи-Зинда",
+"uz": "Samarqand — Imom Buxoriy majmuasi, Shohi Zinda",
+"en": "Samarkand — the Imam al-Bukhari complex, Shah-i-Zinda"
+},
+{
+"ru": "Ташкент — комплекс Хаст-Имам с Кораном Усмана",
+"uz": "Toshkent — Usmon Mushafi saqlanadigan Hazrati Imom majmuasi",
+"en": "Tashkent — the Hast-Imam complex with the Uthman Quran"
+},
+{
+"ru": "Термез — мавзолей аль-Хаким ат-Термизи, Султан Саодат",
+"uz": "Termiz — Hakim at-Termiziy maqbarasi, Sulton Saodat",
+"en": "Termez — the al-Hakim at-Termizi mausoleum, Sultan Saodat"
+},
+{
+"ru": "Самарканд — мавзолей Ходжи Абду Дарун и Ходжа Ахрар",
+"uz": "Samarqand — Xoʻja Abdi Darun va Xoʻja Ahror",
+"en": "Samarkand — Khoja Abdi Darun and Khoja Akhrar"
+}
+],
+"steps": [
+{
+"ru": "Вы пишете даты, город отправления и количество человек",
+"uz": "Siz sana, joʻnash shahri va kishilar sonini yozasiz",
+"en": "You send dates, departure city and group size"
+},
+{
+"ru": "Мы предлагаем маршрут и расчёт",
+"uz": "Biz yoʻnalish va hisob-kitobni taklif qilamiz",
+"en": "We propose a route and a quote"
+},
+{
+"ru": "Подписываем договор",
+"uz": "Shartnoma imzolaymiz",
+"en": "We sign a contract"
+},
+{
+"ru": "Едем: транспорт, жильё, питание и сопровождающий — на нас",
+"uz": "Yoʻlga chiqamiz: transport, turar joy, ovqat va hamroh — bizdan",
+"en": "You travel: transport, stay, meals and escort are on us"
+}
+],
+"faq": [
+{
+"q": {
+"ru": "Можно ли поехать махаллёй или коллективом?",
+"uz": "Mahalla yoki jamoa boʻlib borsa boʻladimi?",
+"en": "Can a neighbourhood or a team travel together?"
+},
+"a": {
+"ru": "Да. Возим группы на автобусах на 30–50 мест; для больших групп собираем колонну. Время программы планируем с учётом намаза.",
+"uz": "Ha. Guruhlarni 30–50 oʻrinli avtobuslarda olib boramiz; katta guruhlar uchun kolonna tuzamiz. Dastur vaqtini namoz vaqtlariga moslab rejalashtiramiz.",
+"en": "Yes. We carry groups in 30–50-seat coaches and form convoys for larger groups. The schedule allows time for prayers."
+}
+},
+{
+"q": {
+"ru": "Сколько это стоит?",
+"uz": "Bu qancha turadi?",
+"en": "How much does it cost?"
+},
+"a": {
+"ru": "Цена по запросу: она зависит от дат, количества человек и уровня услуг. Напишите нам — пришлём расчёт.",
+"uz": "Narx soʻrov boʻyicha: u sana, kishilar soni va xizmat darajasiga bogʻliq. Bizga yozing — hisob-kitobni yuboramiz.",
+"en": "Price on request: it depends on dates, group size and service level. Message us and we will send a quote."
+}
+},
+{
+"q": {
+"ru": "Вы официальная компания?",
+"uz": "Siz rasmiy kompaniyamisiz?",
+"en": "Are you an officially registered company?"
+},
+"a": {
+"ru": "Да. Madina Central Asia — бренд ООО «Vida Consta Moment», лицензия на туристическую деятельность № 345767. Офис — Ташкент, ул. Лашкарбеги, 11. Работаем по договору, оплата наличными, картой, перечислением или по QR-коду.",
+"uz": "Ha. Madina Central Asia — «Vida Consta Moment» MChJ brendi, turistik faoliyat litsenziyasi № 345767. Ofis — Toshkent, Lashkarbegi koʻchasi, 11. Shartnoma asosida ishlaymiz, toʻlov naqd, karta, bank oʻtkazmasi yoki QR-kod orqali.",
+"en": "Yes. Madina Central Asia is a brand of Vida Consta Moment LLC, tourism licence No. 345767. Office: 11 Lashkarbegi street, Tashkent. We work under contract; payment in cash, by card, bank transfer or QR code."
+}
+}
+],
+"waText": {
+"ru": "Здравствуйте! Нужен зиёрат-тур.",
+"uz": "Assalomu alaykum! Ziyorat turi kerak.",
+"en": "Hello! I would like a ziyarat tour."
+},
+"meta": {
+"ru": {
+"title": "Зиёрат-туры по Узбекистану — Бухара, Самарканд, Термез",
+"description": "Зиёрат-туры по святым местам Узбекистана для семей, махаллей и коллективов: Бахауддин Накшбанд, Имам аль-Бухари, Хаст-Имам, Термез. Транспорт, отели, питание."
+},
+"uz": {
+"title": "Oʻzbekiston boʻylab ziyorat turlari — Buxoro, Samarqand, Termiz",
+"description": "Oilalar, mahallalar va jamoalar uchun ziyorat turlari: Bahouddin Naqshband, Imom Buxoriy, Hazrati Imom, Termiz. Transport, mehmonxona, ovqat — bizdan."
+},
+"en": {
+"title": "Pilgrimage (Ziyarat) Tours in Uzbekistan — Bukhara, Samarkand, Termez",
+"description": "Ziyarat tours to the holy places of Uzbekistan for families and groups: Bahauddin Naqshband, Imam al-Bukhari, Hast-Imam, Termez. Transport, hotels and meals included."
+}
+}
+},
+{
+"slug": "maktab-va-talabalar-sayohati",
+"name": {
+"ru": "Поездки для школьников и студентов",
+"uz": "Oʻquvchi va talabalar sayohati",
+"en": "School and student trips"
+},
+"eyebrow": {
+"ru": "Услуги · Школы и вузы",
+"uz": "Xizmatlar · Maktab va OTM",
+"en": "Services · Schools and universities"
+},
+"title": {
+"ru": "Экскурсионные поездки для школьников и студентов по Узбекистану",
+"uz": "Maktab oʻquvchilari va talabalar uchun Oʻzbekiston boʻylab ekskursiyalar",
+"en": "Educational trips across Uzbekistan for school and university groups"
+},
+"answer": {
+"ru": "Madina Central Asia — лицензированное туристическое агентство из Ташкента — организует поездки для школ, лицеев, вузов и учебных центров: однодневные экскурсии в Самарканд, двухдневные поездки в Бухару, выезды в горы Заамина, Чимгана и Чарвака. Транспорт, питание, билеты в музеи, гид и договор со школой или вузом — на нас. Напишите количество учеников и даты — пришлём программу и расчёт.",
+"uz": "Madina Central Asia — Toshkentdagi litsenziyalangan turagentlik — maktablar, litseylar, oliygohlar va oʻquv markazlari uchun sayohatlar tashkil qiladi: Samarqandga bir kunlik ekskursiya, Buxoroga ikki kunlik safar, Zomin, Chimyon va Chorvoq togʻlariga chiqish. Transport, ovqat, muzey chiptalari, gid va maktab yoki OTM bilan shartnoma — bizdan. Oʻquvchilar soni va sanani yozing — dastur va hisob-kitobni yuboramiz.",
+"en": "Madina Central Asia, a licensed Tashkent travel agency, organises trips for schools, lyceums, universities and training centres: one-day excursions to Samarkand, two-day trips to Bukhara, and mountain days in Zomin, Chimgan and Charvak. Transport, meals, museum tickets, a guide and a contract with the school or university are on us. Send the number of students and dates and we will send a programme and quote."
+},
+"listTitle": {
+"ru": "Популярные маршруты",
+"uz": "Ommabop yoʻnalishlar",
+"en": "Popular routes"
+},
+"items": [
+{
+"ru": "Самарканд за один день — Регистан, Гур-Эмир, обсерватория Улугбека",
+"uz": "Bir kunda Samarqand — Registon, Goʻri Amir, Ulugʻbek rasadxonasi",
+"en": "Samarkand in one day — Registan, Gur-e-Amir, Ulugbek's observatory"
+},
+{
+"ru": "Бухара за два дня",
+"uz": "Ikki kunda Buxoro",
+"en": "Bukhara in two days"
+},
+{
+"ru": "Заамин — горы, свежий воздух, активный отдых",
+"uz": "Zomin — togʻlar, toza havo, faol dam olish",
+"en": "Zomin — mountains, fresh air and outdoor activities"
+},
+{
+"ru": "Чимган и Чарвак — однодневный выезд из Ташкента",
+"uz": "Chimyon va Chorvoq — Toshkentdan bir kunlik chiqish",
+"en": "Chimgan and Charvak — a day out from Tashkent"
+},
+{
+"ru": "Ташкент — музеи и метро для приезжих групп из регионов",
+"uz": "Toshkent — viloyatlardan keladigan guruhlar uchun muzeylar va metro",
+"en": "Tashkent — museums and the metro for groups from the regions"
+}
+],
+"steps": [
+{
+"ru": "Вы пишете количество учеников, сопровождающих и даты",
+"uz": "Siz oʻquvchilar, hamrohlar soni va sanani yozasiz",
+"en": "You send the number of students, chaperones and dates"
+},
+{
+"ru": "Мы присылаем программу и расчёт на человека",
+"uz": "Biz dastur va bir kishilik hisob-kitobni yuboramiz",
+"en": "We send a programme and a per-person quote"
+},
+{
+"ru": "Договор со школой, вузом или родительским комитетом",
+"uz": "Maktab, OTM yoki ota-onalar qoʻmitasi bilan shartnoma",
+"en": "A contract with the school, university or parents' committee"
+},
+{
+"ru": "Поездка с нашим гидом и транспортом",
+"uz": "Gidimiz va transportimiz bilan safar",
+"en": "The trip with our guide and transport"
+}
+],
+"faq": [
+{
+"q": {
+"ru": "Работаете ли вы по перечислению с организациями?",
+"uz": "Tashkilotlar bilan pul oʻtkazish orqali ishlaysizmi?",
+"en": "Do you work with organisations by bank transfer?"
+},
+"a": {
+"ru": "Да, заключаем договор с организацией и выставляем счёт; оплата перечислением.",
+"uz": "Ha, tashkilot bilan shartnoma tuzib, hisob-faktura beramiz; toʻlov bank oʻtkazmasi orqali.",
+"en": "Yes, we sign a contract with the organisation and issue an invoice for bank transfer."
+}
+},
+{
+"q": {
+"ru": "Сколько это стоит?",
+"uz": "Bu qancha turadi?",
+"en": "How much does it cost?"
+},
+"a": {
+"ru": "Цена по запросу: она зависит от дат, количества человек и уровня услуг. Напишите нам — пришлём расчёт.",
+"uz": "Narx soʻrov boʻyicha: u sana, kishilar soni va xizmat darajasiga bogʻliq. Bizga yozing — hisob-kitobni yuboramiz.",
+"en": "Price on request: it depends on dates, group size and service level. Message us and we will send a quote."
+}
+},
+{
+"q": {
+"ru": "Вы официальная компания?",
+"uz": "Siz rasmiy kompaniyamisiz?",
+"en": "Are you an officially registered company?"
+},
+"a": {
+"ru": "Да. Madina Central Asia — бренд ООО «Vida Consta Moment», лицензия на туристическую деятельность № 345767. Офис — Ташкент, ул. Лашкарбеги, 11. Работаем по договору, оплата наличными, картой, перечислением или по QR-коду.",
+"uz": "Ha. Madina Central Asia — «Vida Consta Moment» MChJ brendi, turistik faoliyat litsenziyasi № 345767. Ofis — Toshkent, Lashkarbegi koʻchasi, 11. Shartnoma asosida ishlaymiz, toʻlov naqd, karta, bank oʻtkazmasi yoki QR-kod orqali.",
+"en": "Yes. Madina Central Asia is a brand of Vida Consta Moment LLC, tourism licence No. 345767. Office: 11 Lashkarbegi street, Tashkent. We work under contract; payment in cash, by card, bank transfer or QR code."
+}
+}
+],
+"waText": {
+"ru": "Здравствуйте! Нужна поездка для школьников/студентов.",
+"uz": "Assalomu alaykum! Oʻquvchilar/talabalar uchun sayohat kerak.",
+"en": "Hello! We need a trip for a school/student group."
+},
+"meta": {
+"ru": {
+"title": "Экскурсии для школьников и студентов по Узбекистану",
+"description": "Поездки для школ, лицеев и вузов: Самарканд за день, Бухара, Заамин, Чимган. Транспорт, питание, гид, договор и оплата перечислением. Лицензия № 345767."
+},
+"uz": {
+"title": "Oʻquvchi va talabalar uchun ekskursiyalar",
+"description": "Maktab, litsey va OTMlar uchun sayohatlar: bir kunda Samarqand, Buxoro, Zomin, Chimyon. Transport, ovqat, gid, shartnoma va bank oʻtkazmasi. Litsenziya № 345767."
+},
+"en": {
+"title": "School & Student Trips in Uzbekistan | Madina Central Asia",
+"description": "Trips for schools, lyceums and universities: Samarkand in a day, Bukhara, Zomin, Chimgan. Transport, meals, guide, contract and invoice. Licence No. 345767."
+}
+}
+},
+{
+"slug": "mice-konferensiyalar",
+"name": {
+"ru": "MICE: конференции, форумы, инсентив",
+"uz": "MICE: konferensiya, forum, insentiv",
+"en": "MICE: conferences, forums, incentives"
+},
+"eyebrow": {
+"ru": "Услуги · MICE",
+"uz": "Xizmatlar · MICE",
+"en": "Services · MICE"
+},
+"title": {
+"ru": "Организация конференций, форумов и инсентив-поездок в Узбекистане",
+"uz": "Oʻzbekistonda konferensiya, forum va insentiv safarlarni tashkil qilish",
+"en": "Conferences, forums and incentive trips in Uzbekistan"
+},
+"answer": {
+"ru": "Madina Central Asia — лицензированное туристическое агентство и DMC из Ташкента — берёт на себя логистику деловых мероприятий: встречу участников в аэропорту, отели, трансферы, залы, питание, экскурсионную программу и выезды для коллективов от 50 до 200 человек в Заамин, Самарканд, Бухару и Хорезм. Работаем по договору с банками и компаниями, оплата по счёту.",
+"uz": "Madina Central Asia — Toshkentdagi litsenziyalangan turagentlik va DMC — ishbilarmonlik tadbirlari logistikasini oʻz zimmasiga oladi: ishtirokchilarni aeroportda kutib olish, mehmonxonalar, transferlar, zallar, ovqatlanish, ekskursiya dasturi hamda 50–200 kishilik jamoalarni Zomin, Samarqand, Buxoro va Xorazmga olib borish. Banklar va kompaniyalar bilan shartnoma asosida, hisob boʻyicha toʻlov.",
+"en": "Madina Central Asia, a licensed Tashkent travel agency and DMC, handles the logistics of business events: airport meet-and-greet, hotels, transfers, venues, catering, sightseeing and team trips for 50–200 people to Zomin, Samarkand, Bukhara and Khorezm. We work under contract with banks and companies and invoice by bank transfer."
+},
+"listTitle": {
+"ru": "Что берём на себя",
+"uz": "Nimalarni oʻz zimmamizga olamiz",
+"en": "What we take care of"
+},
+"items": [
+{
+"ru": "Встреча и трансферы участников, включая VIP Mercedes Sprinter и автобусы",
+"uz": "Ishtirokchilarni kutib olish va transferlar, jumladan VIP Mercedes Sprinter va avtobuslar",
+"en": "Meet-and-greet and transfers, including VIP Mercedes Sprinter minibuses and coaches"
+},
+{
+"ru": "Размещение в отелях по прямым договорам",
+"uz": "Toʻgʻridan-toʻgʻri shartnomalar asosida mehmonxonalarga joylashtirish",
+"en": "Hotel accommodation on direct contracts"
+},
+{
+"ru": "Залы, кофе-брейки, ужины и гала-ужины",
+"uz": "Zallar, kofe-breyklar, kechki va gala-kechki ovqatlar",
+"en": "Venues, coffee breaks, dinners and gala dinners"
+},
+{
+"ru": "Экскурсии для участников и сопровождающих гидов на 13 языках",
+"uz": "Ishtirokchilar uchun ekskursiyalar va 13 tildagi gidlar",
+"en": "Sightseeing for delegates with guides in 13 languages"
+},
+{
+"ru": "Корпоративные выезды и тимбилдинг для 50–200 человек",
+"uz": "50–200 kishilik korporativ safarlar va timbilding",
+"en": "Corporate retreats and team building for 50–200 people"
+}
+],
+"steps": [
+{
+"ru": "Бриф: даты, число участников, город, формат",
+"uz": "Brif: sana, ishtirokchilar soni, shahar, format",
+"en": "Brief: dates, headcount, city, format"
+},
+{
+"ru": "Смета и программа",
+"uz": "Smeta va dastur",
+"en": "Budget and programme"
+},
+{
+"ru": "Договор и счёт",
+"uz": "Shartnoma va hisob",
+"en": "Contract and invoice"
+},
+{
+"ru": "Проведение и отчёт",
+"uz": "Oʻtkazish va hisobot",
+"en": "Delivery and report"
+}
+],
+"faq": [
+{
+"q": {
+"ru": "С какими клиентами вы работали?",
+"uz": "Qaysi mijozlar bilan ishlagansiz?",
+"en": "Who have you worked with?"
+},
+"a": {
+"ru": "Мы регулярно вывозим филиалы банков и компаний в Заамин, Самарканд и Бухару — группы от 50 до 200 человек. Примеры — в разделе «Кейсы».",
+"uz": "Bank va kompaniyalar filiallarini muntazam ravishda Zomin, Samarqand va Buxoroga olib boramiz — 50 dan 200 kishigacha guruhlar. Misollar — «Keyslar» boʻlimida.",
+"en": "We regularly take bank and company branches to Zomin, Samarkand and Bukhara — groups of 50 to 200 people. See examples in our Cases section."
+}
+},
+{
+"q": {
+"ru": "Сколько это стоит?",
+"uz": "Bu qancha turadi?",
+"en": "How much does it cost?"
+},
+"a": {
+"ru": "Цена по запросу: она зависит от дат, количества человек и уровня услуг. Напишите нам — пришлём расчёт.",
+"uz": "Narx soʻrov boʻyicha: u sana, kishilar soni va xizmat darajasiga bogʻliq. Bizga yozing — hisob-kitobni yuboramiz.",
+"en": "Price on request: it depends on dates, group size and service level. Message us and we will send a quote."
+}
+},
+{
+"q": {
+"ru": "Вы официальная компания?",
+"uz": "Siz rasmiy kompaniyamisiz?",
+"en": "Are you an officially registered company?"
+},
+"a": {
+"ru": "Да. Madina Central Asia — бренд ООО «Vida Consta Moment», лицензия на туристическую деятельность № 345767. Офис — Ташкент, ул. Лашкарбеги, 11. Работаем по договору, оплата наличными, картой, перечислением или по QR-коду.",
+"uz": "Ha. Madina Central Asia — «Vida Consta Moment» MChJ brendi, turistik faoliyat litsenziyasi № 345767. Ofis — Toshkent, Lashkarbegi koʻchasi, 11. Shartnoma asosida ishlaymiz, toʻlov naqd, karta, bank oʻtkazmasi yoki QR-kod orqali.",
+"en": "Yes. Madina Central Asia is a brand of Vida Consta Moment LLC, tourism licence No. 345767. Office: 11 Lashkarbegi street, Tashkent. We work under contract; payment in cash, by card, bank transfer or QR code."
+}
+}
+],
+"waText": {
+"ru": "Здравствуйте! Нужна организация мероприятия.",
+"uz": "Assalomu alaykum! Tadbir tashkil qilish kerak.",
+"en": "Hello! We need help organising an event."
+},
+"meta": {
+"ru": {
+"title": "MICE в Узбекистане — конференции, форумы, корпоративные выезды",
+"description": "Логистика конференций, форумов и инсентив-поездок в Узбекистане: трансферы, отели, залы, питание, экскурсии, выезды для 50–200 человек. Договор и оплата по счёту."
+},
+"uz": {
+"title": "Oʻzbekistonda MICE — konferensiya, forum, korporativ safarlar",
+"description": "Konferensiya, forum va insentiv safarlar logistikasi: transfer, mehmonxona, zal, ovqat, ekskursiya, 50–200 kishilik safarlar. Shartnoma va hisob boʻyicha toʻlov."
+},
+"en": {
+"title": "MICE in Uzbekistan — Conferences, Forums, Incentives",
+"description": "Logistics for conferences, forums and incentive trips in Uzbekistan: transfers, hotels, venues, catering, sightseeing and retreats for 50–200 people. Contract and invoice."
+}
+}
+},
+{
+"slug": "aviachiptalar",
+"name": {
+"ru": "Авиабилеты",
+"uz": "Aviachiptalar",
+"en": "Air tickets"
+},
+"eyebrow": {
+"ru": "Услуги · Авиабилеты",
+"uz": "Xizmatlar · Aviachiptalar",
+"en": "Services · Air tickets"
+},
+"title": {
+"ru": "Авиабилеты из Ташкента — в составе тура и для групп",
+"uz": "Toshkentdan aviachiptalar — tur tarkibida va guruhlar uchun",
+"en": "Air tickets from Tashkent — in a package or for groups"
+},
+"answer": {
+"ru": "Madina Central Asia — лицензированное туристическое агентство из Ташкента — подбирает авиабилеты в составе тура за границу или по Узбекистану, а также групповые билеты для коллективов. Сравниваем прямые рейсы и стыковки, подсказываем по багажу и правилам въезда. Напишите направление, даты и количество пассажиров — пришлём варианты.",
+"uz": "Madina Central Asia — Toshkentdagi litsenziyalangan turagentlik — chet elga yoki Oʻzbekiston boʻylab tur tarkibida aviachiptalarni, shuningdek jamoalar uchun guruh chiptalarini tanlab beradi. Toʻgʻridan-toʻgʻri va ulanadigan reyslarni solishtiramiz, bagaj va kirish qoidalari boʻyicha maslahat beramiz. Yoʻnalish, sana va yoʻlovchilar sonini yozing — variantlarni yuboramiz.",
+"en": "Madina Central Asia, a licensed Tashkent travel agency, finds air tickets as part of holidays abroad or trips across Uzbekistan, plus group tickets for teams. We compare direct and connecting flights and advise on baggage and entry rules. Send the destination, dates and number of passengers and we will send options."
+},
+"listTitle": {
+"ru": "Что подбираем",
+"uz": "Nimalarni tanlab beramiz",
+"en": "What we find"
+},
+"items": [
+{
+"ru": "Перелёты на курорты: Турция, ОАЭ, Египет, Малайзия, Бали, Мальдивы и другие",
+"uz": "Kurortlarga parvozlar: Turkiya, BAA, Misr, Malayziya, Bali, Maldiv va boshqalar",
+"en": "Flights to resorts: Turkey, the UAE, Egypt, Malaysia, Bali, the Maldives and more"
+},
+{
+"ru": "Внутренние рейсы: Нукус, Ургенч, Бухара, Термез",
+"uz": "Ichki reyslar: Nukus, Urganch, Buxoro, Termiz",
+"en": "Domestic flights: Nukus, Urgench, Bukhara, Termez"
+},
+{
+"ru": "Групповые билеты для коллективов",
+"uz": "Jamoalar uchun guruh chiptalari",
+"en": "Group tickets for teams"
+},
+{
+"ru": "Билеты на поезд Afrosiyob в составе поездки",
+"uz": "Safar tarkibida Afrosiyob poyezdiga chiptalar",
+"en": "Afrosiyob train tickets as part of a trip"
+}
+],
+"steps": [
+{
+"ru": "Вы пишете направление, даты и пассажиров",
+"uz": "Siz yoʻnalish, sana va yoʻlovchilarni yozasiz",
+"en": "You send destination, dates and passengers"
+},
+{
+"ru": "Мы присылаем варианты рейсов",
+"uz": "Biz reys variantlarini yuboramiz",
+"en": "We send flight options"
+},
+{
+"ru": "Вы выбираете и оплачиваете",
+"uz": "Siz tanlaysiz va toʻlaysiz",
+"en": "You choose and pay"
+},
+{
+"ru": "Получаете билеты и памятку по поездке",
+"uz": "Chiptalar va safar eslatmasini olasiz",
+"en": "You receive the tickets and a travel memo"
+}
+],
+"faq": [
+{
+"q": {
+"ru": "Можно ли взять билет вместе с отелем?",
+"uz": "Chiptani mehmonxona bilan birga olsa boʻladimi?",
+"en": "Can I book the ticket together with a hotel?"
+},
+"a": {
+"ru": "Да, чаще всего мы собираем перелёт, отель, трансфер и страховку в один пакет — так удобнее и обычно выгоднее.",
+"uz": "Ha, koʻpincha parvoz, mehmonxona, transfer va sugʻurtani bitta paketga yigʻamiz — bu qulayroq va odatda arzonroq chiqadi.",
+"en": "Yes, we usually combine flight, hotel, transfer and insurance in one package — it is easier and often better value."
+}
+},
+{
+"q": {
+"ru": "Сколько это стоит?",
+"uz": "Bu qancha turadi?",
+"en": "How much does it cost?"
+},
+"a": {
+"ru": "Цена по запросу: она зависит от дат, количества человек и уровня услуг. Напишите нам — пришлём расчёт.",
+"uz": "Narx soʻrov boʻyicha: u sana, kishilar soni va xizmat darajasiga bogʻliq. Bizga yozing — hisob-kitobni yuboramiz.",
+"en": "Price on request: it depends on dates, group size and service level. Message us and we will send a quote."
+}
+},
+{
+"q": {
+"ru": "Вы официальная компания?",
+"uz": "Siz rasmiy kompaniyamisiz?",
+"en": "Are you an officially registered company?"
+},
+"a": {
+"ru": "Да. Madina Central Asia — бренд ООО «Vida Consta Moment», лицензия на туристическую деятельность № 345767. Офис — Ташкент, ул. Лашкарбеги, 11. Работаем по договору, оплата наличными, картой, перечислением или по QR-коду.",
+"uz": "Ha. Madina Central Asia — «Vida Consta Moment» MChJ brendi, turistik faoliyat litsenziyasi № 345767. Ofis — Toshkent, Lashkarbegi koʻchasi, 11. Shartnoma asosida ishlaymiz, toʻlov naqd, karta, bank oʻtkazmasi yoki QR-kod orqali.",
+"en": "Yes. Madina Central Asia is a brand of Vida Consta Moment LLC, tourism licence No. 345767. Office: 11 Lashkarbegi street, Tashkent. We work under contract; payment in cash, by card, bank transfer or QR code."
+}
+}
+],
+"waText": {
+"ru": "Здравствуйте! Нужен авиабилет.",
+"uz": "Assalomu alaykum! Aviachipta kerak.",
+"en": "Hello! I need an air ticket."
+},
+"meta": {
+"ru": {
+"title": "Авиабилеты из Ташкента — в составе тура и для групп",
+"description": "Подбор авиабилетов из Ташкента: перелёты на курорты, внутренние рейсы, групповые билеты. Вместе с отелем и трансфером — в одном пакете. Лицензия № 345767."
+},
+"uz": {
+"title": "Toshkentdan aviachiptalar — tur tarkibida va guruhlar uchun",
+"description": "Toshkentdan aviachipta tanlash: kurortlarga parvozlar, ichki reyslar, guruh chiptalari. Mehmonxona va transfer bilan bitta paketda. Litsenziya № 345767."
+},
+"en": {
+"title": "Air Tickets from Tashkent — Packages & Group Fares",
+"description": "Air tickets from Tashkent: flights to resorts, domestic flights and group fares, combined with hotel and transfers in one package. Licence No. 345767."
+}
+}
+}
+]

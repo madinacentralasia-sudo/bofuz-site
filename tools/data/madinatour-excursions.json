@@ -1,0 +1,5954 @@
+{
+"EXCURSIONS": [
+{
+"slug": "toshkent",
+"city": {
+"uz": "Toshkent",
+"ru": "Ташкент",
+"en": "Tashkent"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/excursions/exc-tashkent.jpg",
+"eyebrow": {
+"uz": "Bir kunlik ekskursiya · Toshkent",
+"ru": "Однодневная экскурсия · Ташкент",
+"en": "Day excursion · Tashkent"
+},
+"title": {
+"uz": "Toshkent boʻylab",
+"ru": "Экскурсия",
+"en": "Tashkent"
+},
+"accent": {
+"uz": "bir kunlik ekskursiya.",
+"ru": "по Ташкенту на один день.",
+"en": "city excursion in one day."
+},
+"answer": {
+"uz": "Toshkent boʻylab 5–6 soatlik ekskursiya: Hazrati Imom majmuasi, Chorsu bozori, Amaliy sanʼat muzeyi, Toshkent metrosi va Amir Temur xiyoboni. Gid va avtomobil bilan, mehmonxonadan olib ketamiz. 4 kishigacha guruh uchun $100.",
+"ru": "Обзорная экскурсия по Ташкенту на 5–6 часов: комплекс Хазрати Имам, базар Чорсу, Музей прикладного искусства, Ташкентское метро и площадь Амира Темура. С гидом и машиной, забираем из отеля. $100 за группу до 4 человек.",
+"en": "A 5–6 hour Tashkent city excursion: the Hazrati Imam complex, Chorsu Bazaar, the Museum of Applied Arts, the Tashkent metro and Amir Timur Square. With a guide and a car, hotel pickup included. $100 for a group of up to 4."
+},
+"facts": [
+{
+"n": {
+"uz": "$100",
+"ru": "$100",
+"en": "$100"
+},
+"l": {
+"uz": "4 kishigacha guruh",
+"ru": "группа до 4 человек",
+"en": "group of up to 4"
+}
+},
+{
+"n": {
+"uz": "5–6 soat",
+"ru": "5–6 ч",
+"en": "5–6 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"priceUsd": "100",
+"program": [
+{
+"t": {
+"uz": "Hazrati Imom majmuasi",
+"ru": "Комплекс Хазрати Имам",
+"en": "Hazrati Imam complex"
+},
+"d": {
+"uz": "Baroqxon madrasasi, Tillashayx masjidi va Usmon Qurʼoni.",
+"ru": "Медресе Барак-хана, мечеть Тилля-Шейх и Коран Усмана.",
+"en": "Barak-Khan Madrasah, Tilla-Sheikh Mosque and the Quran of Uthman."
+}
+},
+{
+"t": {
+"uz": "Chorsu bozori",
+"ru": "Базар Чорсу",
+"en": "Chorsu Bazaar"
+},
+"d": {
+"uz": "Koʻk gumbaz ostidagi shaharning eng qadimiy bozori.",
+"ru": "Старейший рынок города под голубым куполом.",
+"en": "The city’s oldest market under its blue dome."
+}
+},
+{
+"t": {
+"uz": "Amaliy sanʼat muzeyi",
+"ru": "Музей прикладного искусства",
+"en": "Museum of Applied Arts"
+},
+"d": {
+"uz": "Qadimiy qasrdagi oʻzbek hunarmandchiligi.",
+"ru": "Узбекские ремёсла в старинном особняке.",
+"en": "Uzbek crafts in a historic mansion."
+}
+},
+{
+"t": {
+"uz": "Toshkent metrosi",
+"ru": "Ташкентское метро",
+"en": "Tashkent metro"
+},
+"d": {
+"uz": "Kosmonavtlar, Alisher Navoiy va Paxtakor bekatlari.",
+"ru": "Станции Космонавтлар, Алишер Навои и Пахтакор.",
+"en": "Kosmonavtlar, Alisher Navoi and Paxtakor stations."
+}
+},
+{
+"t": {
+"uz": "Amir Temur xiyoboni",
+"ru": "Площадь Амира Темура",
+"en": "Amir Timur Square"
+},
+"d": {
+"uz": "Zamonaviy Toshkentning markazi.",
+"ru": "Центр современного Ташкента.",
+"en": "The heart of modern Tashkent."
+}
+}
+],
+"included": [
+{
+"uz": "Butun ekskursiya davomida gid",
+"ru": "Гид на всю экскурсию",
+"en": "Guide for the whole excursion"
+},
+{
+"uz": "Haydovchili avtomobil",
+"ru": "Машина с водителем",
+"en": "Car with driver"
+},
+{
+"uz": "Mehmonxonadan olib ketish",
+"ru": "Встреча в отеле",
+"en": "Hotel pickup"
+},
+{
+"uz": "13 tilda gid",
+"ru": "Гид на 13 языках",
+"en": "Guides in 13 languages"
+}
+],
+"notIncluded": [
+{
+"uz": "Kirish chiptalari",
+"ru": "Входные билеты",
+"en": "Entrance tickets"
+},
+{
+"uz": "Tushlik",
+"ru": "Обед",
+"en": "Lunch"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Toshkent boʻylab ekskursiya qancha turadi?",
+"ru": "Сколько стоит экскурсия по Ташкенту?",
+"en": "How much is the Tashkent excursion?"
+},
+"a": {
+"uz": "4 kishigacha guruh uchun $100: gid va avtomobil.",
+"ru": "$100 за группу до 4 человек: гид и машина.",
+"en": "$100 for a group of up to 4: a guide and a car."
+}
+},
+{
+"q": {
+"uz": "Ekskursiya qancha davom etadi?",
+"ru": "Сколько длится экскурсия?",
+"en": "How long does it take?"
+},
+"a": {
+"uz": "5–6 soat.",
+"ru": "5–6 часов.",
+"en": "5–6 hours."
+}
+},
+{
+"q": {
+"uz": "Gid qaysi tilda gapiradi?",
+"ru": "На каком языке гид?",
+"en": "Which languages does the guide speak?"
+},
+"a": {
+"uz": "13 tilda gidlar bor.",
+"ru": "У нас гиды на 13 языках.",
+"en": "We have guides in 13 languages."
+}
+},
+{
+"q": {
+"uz": "Kirish chiptalari va tushlik kiradimi?",
+"ru": "Входные билеты и обед входят?",
+"en": "Are tickets and lunch included?"
+},
+"a": {
+"uz": "Yoʻq, ularni mehmonlar oʻzlari toʻlaydi.",
+"ru": "Нет, их гости оплачивают сами.",
+"en": "No, guests pay for them separately."
+}
+}
+],
+"related": [
+{
+"to": "/plov-master-class-tashkent",
+"label": {
+"uz": "Toshkentda palov master-klassi",
+"ru": "Мастер-класс по плову в Ташкенте",
+"en": "Plov master class in Tashkent"
+}
+},
+{
+"to": "/tours/chimgan-charvak-day-escape",
+"label": {
+"uz": "Chimyon va Chorvoqqa ekskursiya",
+"ru": "Экскурсия в Чимган и Чарвак",
+"en": "Chimgan & Charvak excursion"
+}
+},
+{
+"to": "/maqolalar/tashkent-metro-excursion",
+"label": {
+"uz": "Toshkent metrosi boʻylab ekskursiya",
+"ru": "Экскурсия по Ташкентскому метро",
+"en": "Tashkent metro excursion"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Toshkent boʻylab ekskursiya kerak.",
+"ru": "Здравствуйте! Интересует экскурсия по Ташкенту.",
+"en": "Hello! I’m interested in a Tashkent city excursion."
+},
+"meta": {
+"uz": {
+"title": "Toshkent boʻylab bir kunlik ekskursiya — gid va avtomobil, $100",
+"description": "Toshkent boʻylab ekskursiya 5–6 soat: Hazrati Imom, Chorsu, Amaliy sanʼat muzeyi, metro, Amir Temur xiyoboni. Gid va avtomobil, 4 kishigacha $100."
+},
+"ru": {
+"title": "Экскурсия по Ташкенту на один день — гид и машина, $100",
+"description": "Обзорная экскурсия по Ташкенту 5–6 часов: Хазрати Имам, Чорсу, Музей прикладного искусства, метро, площадь Амира Темура. Гид и машина, $100 до 4 человек."
+},
+"en": {
+"title": "Tashkent City Excursion in One Day — Guide & Car, $100",
+"description": "A 5–6 hour Tashkent excursion: Hazrati Imam, Chorsu, Museum of Applied Arts, the metro and Amir Timur Square. Guide and car, $100 for up to 4."
+}
+}
+},
+{
+"slug": "toshkent-oila-va-kichik-guruhlar",
+"city": {
+"uz": "Toshkent · oila va kichik guruhlar",
+"ru": "Ташкент · семьи и небольшие компании",
+"en": "Tashkent · families & small groups"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/excursions/exc-family.jpg",
+"eyebrow": {
+"uz": "Ekskursiya · oila va 20 kishigacha guruh",
+"ru": "Экскурсия · семья и компания до 20 человек",
+"en": "Excursion · families and groups up to 20"
+},
+"title": {
+"uz": "Oilalar va kichik guruhlar uchun",
+"ru": "Экскурсия по Ташкенту",
+"en": "Tashkent excursion"
+},
+"accent": {
+"uz": "Toshkent boʻylab ekskursiya.",
+"ru": "для семей и небольших компаний.",
+"en": "for families and small groups."
+},
+"answer": {
+"uz": "Bolali oila yoki doʻstlar va hamkasblar davrasi uchun Toshkent boʻylab ekskursiya — 2 dan 20 kishigacha, guruhda faqat sizning odamlaringiz. Shoshilmasdan, tanaffuslar bilan: Hazrati Imom majmuasi, Chorsu bozori, metro bekatlari, «Tashkent City» bogʻi va xohishga koʻra palovli tushlik. Gid va guruh hajmiga mos avtomobil yoki mikroavtobus, mehmonxonadan olib ketamiz. 4 kishigacha — guruh uchun $100, 5–20 kishi uchun narxni 24 soat ichida aytamiz.",
+"ru": "Экскурсия по Ташкенту для семьи с детьми или компании друзей и коллег — от 2 до 20 человек, в группе только ваши. Спокойный темп и паузы: комплекс Хазрати Имам, базар Чорсу, станции метро, парк «Tashkent City» и по желанию обед с пловом. Гид и машина или микроавтобус под размер группы, встреча в отеле. До 4 человек — $100 за группу, для 5–20 человек цену назовём в течение 24 часов.",
+"en": "A Tashkent excursion for a family with children or a group of friends or colleagues — 2 to 20 people, just your own party. An easy pace with breaks: the Hazrati Imam complex, Chorsu Bazaar, metro stations, Tashkent City Park and, if you like, a plov lunch. A guide and a car or minibus sized to your group, with hotel pickup. Up to 4 people — $100 per group; for 5–20 people we quote within 24 hours."
+},
+"facts": [
+{
+"n": {
+"uz": "$100",
+"ru": "$100",
+"en": "$100"
+},
+"l": {
+"uz": "4 kishigacha guruh",
+"ru": "группа до 4 человек",
+"en": "group of up to 4"
+}
+},
+{
+"n": {
+"uz": "5–20",
+"ru": "5–20",
+"en": "5–20"
+},
+"l": {
+"uz": "kishi — narx 24 soatda",
+"ru": "человек — цена за 24 ч",
+"en": "people — quote in 24 h"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"priceUsd": "100",
+"program": [
+{
+"t": {
+"uz": "Hazrati Imom majmuasi",
+"ru": "Комплекс Хазрати Имам",
+"en": "Hazrati Imam complex"
+},
+"d": {
+"uz": "Baroqxon madrasasi, Tillashayx masjidi va Usmon Qurʼoni.",
+"ru": "Медресе Барак-хана, мечеть Тилля-Шейх и Коран Усмана.",
+"en": "Barak-Khan Madrasah, Tilla-Sheikh Mosque and the Quran of Uthman."
+}
+},
+{
+"t": {
+"uz": "Chorsu bozori",
+"ru": "Базар Чорсу",
+"en": "Chorsu Bazaar"
+},
+"d": {
+"uz": "Non, quruq mevalar va milliy shirinliklar — joyida tatib koʻrish mumkin.",
+"ru": "Лепёшки, сухофрукты и восточные сладости — можно попробовать на месте.",
+"en": "Bread, dried fruit and sweets you can taste on the spot."
+}
+},
+{
+"t": {
+"uz": "Toshkent metrosi",
+"ru": "Ташкентское метро",
+"en": "Tashkent metro"
+},
+"d": {
+"uz": "Kosmonavtlar va Alisher Navoiy bekatlari — chiroyli zallar, bir-ikki bekat yurib koʻrasiz.",
+"ru": "Станции Космонавтлар и Алишер Навои — красивые залы, можно проехать пару остановок.",
+"en": "Kosmonavtlar and Alisher Navoi stations — beautiful halls, and you can ride a stop or two."
+}
+},
+{
+"t": {
+"uz": "Palovli tushlik — xohishga koʻra",
+"ru": "Обед с пловом — по желанию",
+"en": "Plov lunch — optional"
+},
+"d": {
+"uz": "Choyxonada toshkentcha palov, alohida toʻlanadi.",
+"ru": "Ташкентский плов в чайхане, оплачивается отдельно.",
+"en": "Tashkent plov at a teahouse, paid separately."
+}
+},
+{
+"t": {
+"uz": "«Tashkent City» bogʻi",
+"ru": "Парк «Tashkent City»",
+"en": "Tashkent City Park"
+},
+"d": {
+"uz": "Shahar markazidagi yashil bogʻ — kun oxirida dam olib, sayr qilish uchun.",
+"ru": "Зелёный парк в центре — отдохнуть и погулять в конце дня.",
+"en": "A green park in the centre to relax and stroll at the end of the day."
+}
+}
+],
+"included": [
+{
+"uz": "Butun ekskursiya davomida gid",
+"ru": "Гид на всю экскурсию",
+"en": "Guide for the whole excursion"
+},
+{
+"uz": "Guruh hajmiga mos avtomobil yoki mikroavtobus",
+"ru": "Машина или микроавтобус под размер группы",
+"en": "Car or minibus sized to the group"
+},
+{
+"uz": "Mehmonxonadan olib ketish",
+"ru": "Встреча в отеле",
+"en": "Hotel pickup"
+},
+{
+"uz": "13 tilda gid",
+"ru": "Гид на 13 языках",
+"en": "Guides in 13 languages"
+}
+],
+"notIncluded": [
+{
+"uz": "Kirish chiptalari",
+"ru": "Входные билеты",
+"en": "Entrance tickets"
+},
+{
+"uz": "Tushlik",
+"ru": "Обед",
+"en": "Lunch"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Ekskursiya bolalar uchun mosmi?",
+"ru": "Подходит ли экскурсия для детей?",
+"en": "Is the excursion suitable for children?"
+},
+"a": {
+"uz": "Ha. Shoshilmasdan yuramiz, dam olish, yengil ovqatlanish va surat uchun tanaffuslar bor, marshrutni bolalar yoshiga qarab oʻzgartirish mumkin.",
+"ru": "Да. Темп спокойнее, есть паузы на отдых, перекус и фото, а маршрут можно поменять под возраст детей.",
+"en": "Yes. The pace is easy, with breaks for rest, snacks and photos, and the route can be adjusted to the children’s ages."
+}
+},
+{
+"q": {
+"uz": "Ekskursiya qancha turadi?",
+"ru": "Сколько стоит экскурсия?",
+"en": "How much does it cost?"
+},
+"a": {
+"uz": "4 kishigacha — guruh uchun $100 (gid va avtomobil). 5–20 kishi uchun narx odamlar soni va transportga bogʻliq — 24 soat ichida aytamiz.",
+"ru": "До 4 человек — $100 за группу (гид и машина). Для 5–20 человек цена зависит от числа людей и транспорта — назовём в течение 24 часов.",
+"en": "Up to 4 people — $100 per group (guide and car). For 5–20 people it depends on headcount and transport — we quote within 24 hours."
+}
+},
+{
+"q": {
+"uz": "Guruhda begona odamlar boʻladimi?",
+"ru": "Будут ли в группе чужие люди?",
+"en": "Will there be strangers in the group?"
+},
+"a": {
+"uz": "Yoʻq, faqat sizning oilangiz yoki kompaniyangiz.",
+"ru": "Нет, только ваша семья или компания.",
+"en": "No, only your family or your own group."
+}
+},
+{
+"q": {
+"uz": "Marshrutni oʻzgartirsa boʻladimi?",
+"ru": "Можно ли поменять маршрут?",
+"en": "Can we change the route?"
+},
+"a": {
+"uz": "Ha. Nimalar qiziqligini yozing — gid marshrutni shunga moslaydi.",
+"ru": "Да. Напишите, что вам интересно, — гид подстроит маршрут.",
+"en": "Yes. Tell us what interests you and the guide will adapt the route."
+}
+},
+{
+"q": {
+"uz": "Gid qaysi tilda gapiradi?",
+"ru": "На каком языке гид?",
+"en": "Which languages does the guide speak?"
+},
+"a": {
+"uz": "13 tilda gidlar bor.",
+"ru": "У нас гиды на 13 языках.",
+"en": "We have guides in 13 languages."
+}
+}
+],
+"related": [
+{
+"to": "/maqolalar/tashkent-with-kids-one-day",
+"label": {
+"uz": "Toshkentda bolalar bilan qayerga borish mumkin",
+"ru": "Куда пойти с детьми в Ташкенте",
+"en": "Where to go with kids in Tashkent"
+}
+},
+{
+"to": "/maqolalar/tashkent-excursion-small-group",
+"label": {
+"uz": "Doʻstlar va hamkasblar uchun Toshkent ekskursiyasi",
+"ru": "Экскурсия по Ташкенту для компании друзей или коллег",
+"en": "A Tashkent excursion for friends or colleagues"
+}
+},
+{
+"to": "/plov-master-class-tashkent",
+"label": {
+"uz": "Toshkentda palov master-klassi",
+"ru": "Мастер-класс по плову в Ташкенте",
+"en": "Plov master class in Tashkent"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Oila / kichik guruh uchun Toshkent boʻylab ekskursiya kerak.",
+"ru": "Здравствуйте! Нужна экскурсия по Ташкенту для семьи / небольшой компании.",
+"en": "Hello! We need a Tashkent excursion for a family / small group."
+},
+"meta": {
+"uz": {
+"title": "Oilalar va kichik guruhlar uchun Toshkent boʻylab ekskursiya — 2–20 kishi",
+"description": "Bolali oila yoki doʻstlar davrasi uchun Toshkent boʻylab ekskursiya: Hazrati Imom, Chorsu, metro, «Tashkent City», palovli tushlik. Gid va transport, 4 kishigacha $100."
+},
+"ru": {
+"title": "Экскурсия по Ташкенту для семей и небольших компаний — 2–20 человек",
+"description": "Экскурсия по Ташкенту для семьи с детьми или компании друзей: Хазрати Имам, Чорсу, метро, парк «Tashkent City», обед с пловом. Гид и транспорт, $100 до 4 человек."
+},
+"en": {
+"title": "Tashkent Excursion for Families and Small Groups — 2–20 People",
+"description": "A Tashkent excursion for families with kids or groups of friends: Hazrati Imam, Chorsu, the metro, Tashkent City Park and a plov lunch. Guide and transport, $100 for up to 4."
+}
+}
+},
+{
+"slug": "forum-va-korgazma-mehmonlari",
+"city": {
+"uz": "Toshkent · forum va koʻrgazma mehmonlari",
+"ru": "Ташкент · гости форумов и выставок",
+"en": "Tashkent · forum & expo guests"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/guides/guide-business-trip.jpg",
+"eyebrow": {
+"uz": "Ekskursiya · biznes-mehmonlar uchun",
+"ru": "Экскурсия · для деловых гостей",
+"en": "Excursion · for business visitors"
+},
+"title": {
+"uz": "Forum va koʻrgazma ishtirokchilari",
+"ru": "Экскурсии для участников",
+"en": "Excursions for forum"
+},
+"accent": {
+"uz": "uchun ekskursiyalar.",
+"ru": "форумов и выставок.",
+"en": "and expo delegates."
+},
+"answer": {
+"uz": "Toshkentga forum, koʻrgazma yoki konferensiyaga kelganlar uchun ish jadvaliga mos ekskursiyalar: dasturdan keyin kechki Toshkent (2–3 soat), yarim kunlik shahar sayri, «Afrosiyob» tezyurar poyezdida bir kunda Samarqand yoki Buxoro. Mehmonxonadan yoki tadbir joyidan olib ketamiz, vaqtni forum dasturiga moslaymiz, gidlar 13 tilda. Tashkilotchilar uchun — butun delegatsiya uchun ekskursiya: bir nechta avtobus, har birida gid va bitta koordinator. Narxni format va odamlar soniga qarab 24 soat ichida aytamiz.",
+"ru": "Для тех, кто приехал в Ташкент на форум, выставку или конференцию, — экскурсии под деловой график: вечерний Ташкент после программы (2–3 часа), полдня по городу, Самарканд или Бухара за один день на скоростном поезде «Афросиаб». Забираем из отеля или от площадки, время подстраиваем под программу форума, гиды на 13 языках. Для организаторов — экскурсии для всей делегации: несколько автобусов, гид в каждом и один координатор. Цену назовём в течение 24 часов — по формату и числу людей.",
+"en": "For people in Tashkent for a forum, trade fair or conference: excursions that fit a business schedule — Tashkent in the evening after the programme (2–3 hours), a half-day city tour, or Samarkand or Bukhara in a day on the Afrosiyob high-speed train. We pick you up from the hotel or the venue, time everything around the event programme, and have guides in 13 languages. For organisers: excursions for the whole delegation — several coaches, a guide on each and one coordinator. We quote within 24 hours, based on format and headcount."
+},
+"facts": [
+{
+"n": {
+"uz": "2–3 soat",
+"ru": "2–3 ч",
+"en": "2–3 h"
+},
+"l": {
+"uz": "kechki Toshkent",
+"ru": "вечерний Ташкент",
+"en": "Tashkent by evening"
+}
+},
+{
+"n": {
+"uz": "1 kun",
+"ru": "1 день",
+"en": "1 day"
+},
+"l": {
+"uz": "Samarqand yoki Buxoro",
+"ru": "Самарканд или Бухара",
+"en": "Samarkand or Bukhara"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"program": [
+{
+"t": {
+"uz": "Kechki Toshkent — 2–3 soat",
+"ru": "Вечерний Ташкент — 2–3 часа",
+"en": "Tashkent by evening — 2–3 hours"
+},
+"d": {
+"uz": "Forum dasturidan keyin: Amir Temur xiyoboni, «Tashkent City» bogʻi va palovli kechki ovqat.",
+"ru": "После программы форума: площадь Амира Темура, парк «Tashkent City» и ужин с пловом.",
+"en": "After the forum programme: Amir Timur Square, Tashkent City Park and a plov dinner."
+}
+},
+{
+"t": {
+"uz": "Yarim kun Toshkent boʻylab",
+"ru": "Полдня по Ташкенту",
+"en": "Half a day in Tashkent"
+},
+"d": {
+"uz": "Hazrati Imom majmuasi, Chorsu bozori va metro bekatlari — dasturdagi boʻsh yarim kunga.",
+"ru": "Комплекс Хазрати Имам, базар Чорсу и станции метро — на свободные полдня.",
+"en": "The Hazrati Imam complex, Chorsu Bazaar and metro stations — for a free half day."
+}
+},
+{
+"t": {
+"uz": "Bir kunda Samarqand",
+"ru": "Самарканд за один день",
+"en": "Samarkand in a day"
+},
+"d": {
+"uz": "Ertalab «Afrosiyob»da, Registon, Goʻri Amir va Shohi Zinda gid bilan, kechqurun Toshkentga qaytish.",
+"ru": "Утром на «Афросиабе», Регистан, Гур-Эмир и Шахи-Зинда с гидом, вечером обратно в Ташкент.",
+"en": "Morning Afrosiyob train, Registan, Gur-e-Amir and Shah-i-Zinda with a guide, back to Tashkent in the evening."
+}
+},
+{
+"t": {
+"uz": "Bir kunda Buxoro",
+"ru": "Бухара за один день",
+"en": "Bukhara in a day"
+},
+"d": {
+"uz": "Erta poyezd, eski shahar boʻylab piyoda gid bilan sayr, kechki poyezdda qaytish.",
+"ru": "Ранний поезд, прогулка по старому городу с гидом, возвращение вечерним поездом.",
+"en": "An early train, a guided walk through the old town and an evening train back."
+}
+},
+{
+"t": {
+"uz": "Tashkilotchilar uchun: butun delegatsiya",
+"ru": "Для организаторов: вся делегация",
+"en": "For organisers: the whole delegation"
+},
+"d": {
+"uz": "Bir nechta avtobus, har birida gid, bitta koordinator va forum jadvaliga mos vaqt.",
+"ru": "Несколько автобусов, гид в каждом, один координатор и время под расписание форума.",
+"en": "Several coaches, a guide on each, one coordinator and timing that fits the forum schedule."
+}
+}
+],
+"included": [
+{
+"uz": "Gid — 13 tildan birida",
+"ru": "Гид — на одном из 13 языков",
+"en": "A guide in one of 13 languages"
+},
+{
+"uz": "Avtomobil, mikroavtobus yoki avtobus",
+"ru": "Машина, микроавтобус или автобус",
+"en": "Car, minibus or coach"
+},
+{
+"uz": "Mehmonxona yoki tadbir joyidan olib ketish",
+"ru": "Встреча в отеле или у площадки",
+"en": "Pickup from the hotel or venue"
+},
+{
+"uz": "Samarqand va Buxoroga poyezd chiptalarini bron qilish",
+"ru": "Бронь билетов на поезд в Самарканд и Бухару",
+"en": "Booking train tickets to Samarkand and Bukhara"
+}
+],
+"notIncluded": [
+{
+"uz": "Kirish chiptalari",
+"ru": "Входные билеты",
+"en": "Entrance tickets"
+},
+{
+"uz": "Tushlik va kechki ovqat",
+"ru": "Обед и ужин",
+"en": "Lunch and dinner"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Forumdan keyin kechqurun ekskursiya qilsa boʻladimi?",
+"ru": "Можно ли поехать на экскурсию вечером после форума?",
+"en": "Can we do an excursion in the evening after the forum?"
+},
+"a": {
+"uz": "Ha, kechki Toshkent 2–3 soat davom etadi va dastur tugagandan keyin boshlanadi.",
+"ru": "Да, вечерний Ташкент длится 2–3 часа и начинается после окончания программы.",
+"en": "Yes, the evening Tashkent tour takes 2–3 hours and starts after the programme ends."
+}
+},
+{
+"q": {
+"uz": "Tadbir joyidan olib ketasizlarmi?",
+"ru": "Заберёте прямо с площадки?",
+"en": "Can you pick us up at the venue?"
+},
+"a": {
+"uz": "Ha, mehmonxonadan yoki forum/koʻrgazma oʻtadigan joydan.",
+"ru": "Да, из отеля или с места проведения форума или выставки.",
+"en": "Yes, from your hotel or from the forum or expo venue."
+}
+},
+{
+"q": {
+"uz": "Bir kunda Samarqandga borib kelsa boʻladimi?",
+"ru": "Можно ли за один день съездить в Самарканд?",
+"en": "Can we visit Samarkand in one day?"
+},
+"a": {
+"uz": "Ha, «Afrosiyob» tezyurar poyezdida: ertalab ketasiz, kechqurun qaytasiz.",
+"ru": "Да, на скоростном поезде «Афросиаб»: утром туда, вечером обратно.",
+"en": "Yes, on the Afrosiyob high-speed train: there in the morning, back in the evening."
+}
+},
+{
+"q": {
+"uz": "Butun delegatsiya uchun ekskursiya tashkil qilasizlarmi?",
+"ru": "Организуете экскурсию для всей делегации?",
+"en": "Can you organise an excursion for a whole delegation?"
+},
+"a": {
+"uz": "Ha: bir nechta avtobus, har birida gid va bitta koordinator. 194 kishilik guruhlar bilan ishlaganmiz.",
+"ru": "Да: несколько автобусов, гид в каждом и один координатор. Работали с группами по 194 человека.",
+"en": "Yes: several coaches, a guide on each and one coordinator. We have handled groups of 194 people."
+}
+},
+{
+"q": {
+"uz": "Qancha turadi?",
+"ru": "Сколько стоит?",
+"en": "How much does it cost?"
+},
+"a": {
+"uz": "Format va odamlar soniga bogʻliq — 24 soat ichida aytamiz.",
+"ru": "Зависит от формата и числа людей — назовём в течение 24 часов.",
+"en": "It depends on format and headcount — we quote within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/maqolalar/forum-guests-tashkent-free-day",
+"label": {
+"uz": "Forumga keldingizmi: boʻsh kunda nimani koʻrish mumkin",
+"ru": "Приехали на форум: что посмотреть за свободный день",
+"en": "In Tashkent for a forum: what to see on a free day"
+}
+},
+{
+"to": "/maqolalar/business-trip-to-uzbekistan",
+"label": {
+"uz": "Oʻzbekistonga xizmat safari",
+"ru": "Командировка в Узбекистан",
+"en": "A business trip to Uzbekistan"
+}
+},
+{
+"to": "/ekskursiyalar/toshkent-katta-guruhlar",
+"label": {
+"uz": "Katta guruhlar uchun Toshkent ekskursiyasi",
+"ru": "Экскурсия по Ташкенту для больших групп",
+"en": "Tashkent excursion for large groups"
+}
+},
+{
+"to": "/corporate",
+"label": {
+"uz": "Korporativ turlar va MICE",
+"ru": "Корпоративные туры и MICE",
+"en": "Corporate tours and MICE"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Forum/koʻrgazma ishtirokchilari uchun ekskursiya kerak.",
+"ru": "Здравствуйте! Нужна экскурсия для участников форума/выставки.",
+"en": "Hello! We need an excursion for forum / expo delegates."
+},
+"meta": {
+"uz": {
+"title": "Forum va koʻrgazma ishtirokchilari uchun ekskursiyalar — Toshkent, Samarqand, Buxoro",
+"description": "Biznes-mehmonlar uchun ekskursiyalar: dasturdan keyin kechki Toshkent, yarim kunlik sayr, bir kunda Samarqand yoki Buxoro. Mehmonxona yoki tadbir joyidan olib ketamiz. Delegatsiyalar uchun ham."
+},
+"ru": {
+"title": "Экскурсии для участников форумов и выставок в Ташкенте — Самарканд и Бухара за день",
+"description": "Экскурсии под деловой график: вечерний Ташкент после форума, полдня по городу, Самарканд или Бухара за день. Забираем из отеля или с площадки. Для делегаций — автобусы и гиды."
+},
+"en": {
+"title": "Excursions for Forum & Expo Delegates in Tashkent — Samarkand & Bukhara Day Trips",
+"description": "Excursions that fit a business schedule: Tashkent by evening after the forum, a half-day tour, or Samarkand or Bukhara in a day. Pickup from hotel or venue. Delegations welcome."
+}
+}
+},
+{
+"slug": "toshkent-katta-guruhlar",
+"city": {
+"uz": "Toshkent · katta guruhlar",
+"ru": "Ташкент · большие группы",
+"en": "Tashkent · large groups"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/sqb-zomin-group.jpg",
+"eyebrow": {
+"uz": "Ekskursiya · 50–200 kishi",
+"ru": "Экскурсия · 50–200 человек",
+"en": "Excursion · 50–200 people"
+},
+"title": {
+"uz": "Katta guruhlar uchun",
+"ru": "Экскурсия по Ташкенту",
+"en": "Tashkent excursion"
+},
+"accent": {
+"uz": "Toshkent boʻylab ekskursiya.",
+"ru": "для больших групп.",
+"en": "for large groups."
+},
+"answer": {
+"uz": "50 dan 200 kishigacha boʻlgan guruhlar uchun Toshkent boʻylab ekskursiya: bir necha avtobus, har bir avtobusga alohida gid, bitta umumiy marshrut va jadval. Kompaniyalar, konferensiya ishtirokchilari, maktab va universitetlar uchun. Suv va muzeyga kirish chiptalarini narxga qoʻshish mumkin. Narxni guruh hajmi va sanaga qarab 24 soat ichida aytamiz.",
+"ru": "Экскурсия по Ташкенту для групп от 50 до 200 человек: несколько автобусов, отдельный гид в каждом автобусе, один общий маршрут и тайминг. Для компаний, участников конференций, школ и вузов. В цену можно включить воду и входные билеты в музеи. Цену назовём в течение 24 часов — по размеру группы и дате.",
+"en": "A Tashkent excursion for groups of 50 to 200 people: several coaches, a separate guide on each coach, one shared route and timing. For companies, conference delegates, schools and universities. Water and museum tickets can be included. We quote within 24 hours based on group size and date."
+},
+"facts": [
+{
+"n": {
+"uz": "50–200",
+"ru": "50–200",
+"en": "50–200"
+},
+"l": {
+"uz": "kishi bitta ekskursiyada",
+"ru": "человек в одной экскурсии",
+"en": "people on one excursion"
+}
+},
+{
+"n": {
+"uz": "1 gid",
+"ru": "1 гид",
+"en": "1 guide"
+},
+"l": {
+"uz": "har bir avtobusga",
+"ru": "на каждый автобус",
+"en": "per coach"
+}
+},
+{
+"n": {
+"uz": "24 soat",
+"ru": "24 ч",
+"en": "24 h"
+},
+"l": {
+"uz": "ichida narx",
+"ru": "и цена у вас",
+"en": "to get a quote"
+}
+}
+],
+"program": [
+{
+"t": {
+"uz": "Hazrati Imom majmuasi",
+"ru": "Комплекс Хазрати Имам",
+"en": "Hazrati Imam complex"
+},
+"d": {
+"uz": "Baroqxon madrasasi, Tillashayx masjidi va Usmon Qurʼoni.",
+"ru": "Медресе Барак-хана, мечеть Тилля-Шейх и Коран Усмана.",
+"en": "Barak-Khan Madrasah, Tilla-Sheikh Mosque and the Quran of Uthman."
+}
+},
+{
+"t": {
+"uz": "Chorsu bozori",
+"ru": "Базар Чорсу",
+"en": "Chorsu Bazaar"
+},
+"d": {
+"uz": "Koʻk gumbaz ostidagi qadimiy bozor — guruh kichik guruhlarga boʻlinib aylanadi.",
+"ru": "Старинный рынок под голубым куполом — группа гуляет по нему частями, с гидами.",
+"en": "The old market under the blue dome — the group explores it in smaller parts, each with a guide."
+}
+},
+{
+"t": {
+"uz": "Muzey",
+"ru": "Музей",
+"en": "Museum"
+},
+"d": {
+"uz": "Amaliy sanʼat muzeyi yoki guruh uchun mos boshqa muzey — avtobuslar navbat bilan kiradi.",
+"ru": "Музей прикладного искусства или другой музей под группу — автобусы заходят по очереди.",
+"en": "The Museum of Applied Arts or another museum that suits the group — coaches go in by turns."
+}
+},
+{
+"t": {
+"uz": "Amir Temur xiyoboni",
+"ru": "Площадь Амира Темура",
+"en": "Amir Timur Square"
+},
+"d": {
+"uz": "Zamonaviy Toshkentning markazi.",
+"ru": "Центр современного Ташкента.",
+"en": "The heart of modern Tashkent."
+}
+},
+{
+"t": {
+"uz": "Minor masjidi va «Tashkent City»",
+"ru": "Мечеть Минор и «Tashkent City»",
+"en": "Minor Mosque and Tashkent City"
+},
+"d": {
+"uz": "Umumiy guruh surati uchun yaxshi joylar.",
+"ru": "Хорошие места для общего фото группы.",
+"en": "Good spots for a group photo."
+}
+}
+],
+"included": [
+{
+"uz": "Guruh hajmiga qarab avtobuslar",
+"ru": "Автобусы под размер группы",
+"en": "Coaches sized to the group"
+},
+{
+"uz": "Har bir avtobusga gid",
+"ru": "Гид в каждом автобусе",
+"en": "A guide on every coach"
+},
+{
+"uz": "Bitta koordinator va umumiy jadval",
+"ru": "Один координатор и общий тайминг",
+"en": "One coordinator and a shared schedule"
+},
+{
+"uz": "Kelishuv boʻyicha: suv va muzeyga kirish chiptalari",
+"ru": "По договорённости: вода и входные билеты в музеи",
+"en": "On request: water and museum tickets"
+}
+],
+"notIncluded": [
+{
+"uz": "Tushlik (alohida tashkil qilamiz)",
+"ru": "Обед (организуем отдельно)",
+"en": "Lunch (we can arrange it separately)"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "200 kishilik guruh uchun ekskursiya qilasizmi?",
+"ru": "Проводите экскурсию для группы 200 человек?",
+"en": "Can you run an excursion for 200 people?"
+},
+"a": {
+"uz": "Ha. Guruhni avtobuslarga boʻlamiz, har bir avtobusga alohida gid beramiz. Korporativ turlarda bitta safarda 194 kishini olib borganmiz.",
+"ru": "Да. Делим группу по автобусам, в каждом — свой гид. В корпоративных турах мы возили 194 человека за одну поездку.",
+"en": "Yes. We split the group across coaches, each with its own guide. On corporate tours we have taken 194 people on a single trip."
+}
+},
+{
+"q": {
+"uz": "Katta guruh uchun ekskursiya qancha turadi?",
+"ru": "Сколько стоит экскурсия для большой группы?",
+"en": "How much is an excursion for a large group?"
+},
+"a": {
+"uz": "Narx odamlar soni, avtobuslar, muzeylar va sanaga bogʻliq. Yozing — 24 soat ichida aniq narx bilan taklif yuboramiz.",
+"ru": "Цена зависит от числа людей, автобусов, музеев и даты. Напишите — в течение 24 часов пришлём предложение с точной ценой.",
+"en": "It depends on headcount, coaches, museums and the date. Write to us and we’ll send an offer with an exact price within 24 hours."
+}
+},
+{
+"q": {
+"uz": "Gidlar qaysi tilda?",
+"ru": "На каком языке гиды?",
+"en": "Which languages do the guides speak?"
+},
+"a": {
+"uz": "13 tilda gidlar bor — butun guruh uchun bir tilda ham, har xil tillarda ham boʻlishi mumkin.",
+"ru": "У нас гиды на 13 языках — можно на одном языке для всей группы или на разных.",
+"en": "We have guides in 13 languages — one language for everyone or different ones per coach."
+}
+},
+{
+"q": {
+"uz": "Kimlar uchun mos?",
+"ru": "Кому подходит?",
+"en": "Who is it for?"
+},
+"a": {
+"uz": "Kompaniyalar va bank xodimlari, konferensiya va forum ishtirokchilari, maktab va universitetlar.",
+"ru": "Сотрудникам компаний и банков, участникам конференций и форумов, школам и вузам.",
+"en": "Company and bank staff, conference and forum delegates, schools and universities."
+}
+}
+],
+"related": [
+{
+"to": "/corporate",
+"label": {
+"uz": "Korporativ turlar",
+"ru": "Корпоративные туры",
+"en": "Corporate tours"
+}
+},
+{
+"to": "/xizmatlar/mice-konferensiyalar",
+"label": {
+"uz": "MICE va konferensiyalar",
+"ru": "MICE и конференции",
+"en": "MICE & conferences"
+}
+},
+{
+"to": "/maqolalar/tashkent-excursion-large-group",
+"label": {
+"uz": "Katta guruh uchun ekskursiyani qanday tashkil qilish",
+"ru": "Как организовать экскурсию для большой группы",
+"en": "How to organise an excursion for a large group"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Katta guruh uchun Toshkent boʻylab ekskursiya kerak.",
+"ru": "Здравствуйте! Нужна экскурсия по Ташкенту для большой группы.",
+"en": "Hello! We need a Tashkent excursion for a large group."
+},
+"meta": {
+"uz": {
+"title": "Katta guruhlar uchun Toshkent boʻylab ekskursiya — 50–200 kishi",
+"description": "50–200 kishilik guruhlar uchun Toshkent boʻylab ekskursiya: avtobuslar, har bir avtobusga gid, Hazrati Imom, Chorsu, muzey, Amir Temur xiyoboni. Narx 24 soatda."
+},
+"ru": {
+"title": "Экскурсия по Ташкенту для больших групп — 50–200 человек",
+"description": "Экскурсия по Ташкенту для групп 50–200 человек: автобусы, гид в каждом автобусе, Хазрати Имам, Чорсу, музей, площадь Амира Темура. Цена за 24 часа."
+},
+"en": {
+"title": "Tashkent Excursion for Large Groups — 50–200 People",
+"description": "A Tashkent excursion for groups of 50–200: coaches, a guide on every coach, Hazrati Imam, Chorsu, a museum and Amir Timur Square. Quote within 24 hours."
+}
+}
+},
+{
+"slug": "samarqand",
+"city": {
+"uz": "Samarqand",
+"ru": "Самарканд",
+"en": "Samarkand"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/guides/guide-samarkand-1-day.jpg",
+"eyebrow": {
+"uz": "Bir kunlik ekskursiya · Samarqand",
+"ru": "Однодневная экскурсия · Самарканд",
+"en": "Day excursion · Samarkand"
+},
+"title": {
+"uz": "Samarqand boʻylab",
+"ru": "Экскурсия",
+"en": "Samarkand"
+},
+"accent": {
+"uz": "bir kunlik ekskursiya.",
+"ru": "по Самарканду на один день.",
+"en": "excursion in one day."
+},
+"answer": {
+"uz": "Samarqandga ikki xil ekskursiya bor. Agar siz allaqachon Samarqanddasiz — 5–6 soatlik ekskursiya gid, avtomobil va tushlik bilan, 4 kishigacha guruh uchun $120. Agar Toshkentdan bir kunga kelmoqchi boʻlsangiz — Afrosiyob poyezdi chiptalari, gid, mashina, kirish chiptalari va tushlik bilan tayyor tur, kishi boshiga $160.",
+"ru": "Есть два формата экскурсии по Самарканду. Если вы уже в Самарканде — экскурсия на 5–6 часов с гидом, машиной и обедом, $120 за группу до 4 человек. Если едете из Ташкента на один день — готовый тур с билетами на «Афросиаб», гидом, машиной, входными билетами и обедом, $160 с человека.",
+"en": "There are two Samarkand excursion formats. If you are already in Samarkand: a 5–6 hour excursion with guide, car and lunch, $120 for a group of up to 4. If you come from Tashkent for the day: a ready-made tour with Afrosiyob train tickets, guide, car, entrance fees and lunch, $160 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$120",
+"ru": "$120",
+"en": "$120"
+},
+"l": {
+"uz": "Samarqandda, 4 kishigacha",
+"ru": "в Самарканде, до 4 человек",
+"en": "in Samarkand, up to 4"
+}
+},
+{
+"n": {
+"uz": "$160",
+"ru": "$160",
+"en": "$160"
+},
+"l": {
+"uz": "Toshkentdan, kishi boshiga",
+"ru": "из Ташкента, с человека",
+"en": "from Tashkent, per person"
+}
+},
+{
+"n": {
+"uz": "5–6 soat",
+"ru": "5–6 ч",
+"en": "5–6 h"
+},
+"l": {
+"uz": "shahar boʻylab",
+"ru": "по городу",
+"en": "in the city"
+}
+}
+],
+"priceUsd": "120",
+"program": [
+{
+"t": {
+"uz": "Registon maydoni",
+"ru": "Площадь Регистан",
+"en": "Registan Square"
+},
+"d": {
+"uz": "Ulugʻbek, Sherdor va Tillakori madrasalari.",
+"ru": "Медресе Улугбека, Шердор и Тилля-Кари.",
+"en": "The Ulugbek, Sher-Dor and Tilya-Kori madrasahs."
+}
+},
+{
+"t": {
+"uz": "Goʻri Amir",
+"ru": "Гур-Эмир",
+"en": "Gur-e-Amir"
+},
+"d": {
+"uz": "Amir Temur maqbarasi.",
+"ru": "Мавзолей Амира Темура.",
+"en": "The mausoleum of Amir Temur."
+}
+},
+{
+"t": {
+"uz": "Bibixonim masjidi",
+"ru": "Мечеть Биби-Ханым",
+"en": "Bibi-Khanym Mosque"
+},
+"d": {
+"uz": "Ipak yoʻlining eng yirik masjidlaridan biri.",
+"ru": "Одна из крупнейших мечетей Шёлкового пути.",
+"en": "One of the largest mosques of the Silk Road."
+}
+},
+{
+"t": {
+"uz": "Siyob bozori",
+"ru": "Сиабский базар",
+"en": "Siyob Bazaar"
+},
+"d": {
+"uz": "Ziravorlar, non, quruq mevalar.",
+"ru": "Специи, лепёшки, сухофрукты.",
+"en": "Spices, bread, dried fruit."
+}
+},
+{
+"t": {
+"uz": "Shohi Zinda",
+"ru": "Шахи-Зинда",
+"en": "Shah-i-Zinda"
+},
+"d": {
+"uz": "Koʻk koshinli maqbaralar koʻchasi.",
+"ru": "Улица мавзолеев в голубых изразцах.",
+"en": "A street of mausoleums in blue tilework."
+}
+}
+],
+"included": [
+{
+"uz": "Gid (13 tildan birida)",
+"ru": "Гид (на одном из 13 языков)",
+"en": "Guide (one of 13 languages)"
+},
+{
+"uz": "Haydovchili avtomobil",
+"ru": "Машина с водителем",
+"en": "Car with driver"
+},
+{
+"uz": "Tushlik",
+"ru": "Обед",
+"en": "Lunch"
+},
+{
+"uz": "Mehmonxonadan yoki vokzaldan olib ketish",
+"ru": "Встреча в отеле или на вокзале",
+"en": "Pickup at your hotel or the station"
+}
+],
+"notIncluded": [
+{
+"uz": "Kirish chiptalari (Samarqanddagi ekskursiyada)",
+"ru": "Входные билеты (в экскурсии по Самарканду)",
+"en": "Entrance tickets (on the in-city excursion)"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Samarqand boʻylab ekskursiya qancha turadi?",
+"ru": "Сколько стоит экскурсия по Самарканду?",
+"en": "How much is the Samarkand excursion?"
+},
+"a": {
+"uz": "Samarqanddan boshlansa — 4 kishigacha guruh uchun $120. Toshkentdan poyezd bilan bir kunlik tur — kishi boshiga $160.",
+"ru": "Если начинаем в Самарканде — $120 за группу до 4 человек. Тур из Ташкента на поезде на один день — $160 с человека.",
+"en": "Starting in Samarkand: $120 for a group of up to 4. A one-day tour from Tashkent by train: $160 per person."
+}
+},
+{
+"q": {
+"uz": "Toshkentdan bir kunda borib kelsa boʻladimi?",
+"ru": "Можно ли съездить из Ташкента за один день?",
+"en": "Can I do it as a day trip from Tashkent?"
+},
+"a": {
+"uz": "Ha, Afrosiyob tezyurar poyezdida taxminan 2–2,5 soat. Ertalab ketib, kechqurun qaytasiz.",
+"ru": "Да, на скоростном поезде «Афросиаб» около 2–2,5 часа. Утром уезжаете, вечером возвращаетесь.",
+"en": "Yes — about 2–2.5 hours on the Afrosiyob high-speed train. Leave in the morning, return in the evening."
+}
+},
+{
+"q": {
+"uz": "Qayerdan olib ketasizlar?",
+"ru": "Откуда забираете?",
+"en": "Where do you pick us up?"
+},
+"a": {
+"uz": "Samarqanddagi mehmonxonadan yoki, poyezdda kelsangiz, vokzaldan.",
+"ru": "Из отеля в Самарканде или с вокзала, если вы приезжаете поездом.",
+"en": "From your hotel in Samarkand, or from the station if you arrive by train."
+}
+}
+],
+"related": [
+{
+"to": "/tours/samarkand-in-one-day",
+"label": {
+"uz": "Toshkentdan Samarqandga bir kunlik tur",
+"ru": "Тур в Самарканд из Ташкента на день",
+"en": "Samarkand day trip from Tashkent"
+}
+},
+{
+"to": "/maqolalar/samarkand-in-1-day",
+"label": {
+"uz": "Samarqandda 1 kunda nimalarni koʻrish mumkin",
+"ru": "Что увидеть в Самарканде за 1 день",
+"en": "What to see in Samarkand in 1 day"
+}
+},
+{
+"to": "/maqolalar/samarkand-excursion-from-tashkent",
+"label": {
+"uz": "Toshkentdan Samarqandga ekskursiya",
+"ru": "Экскурсия в Самарканд из Ташкента",
+"en": "Samarkand excursion from Tashkent"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Samarqand boʻylab ekskursiya kerak.",
+"ru": "Здравствуйте! Интересует экскурсия по Самарканду.",
+"en": "Hello! I’m interested in a Samarkand excursion."
+},
+"meta": {
+"uz": {
+"title": "Samarqand boʻylab bir kunlik ekskursiya — gid, avtomobil, tushlik",
+"description": "Samarqand boʻylab ekskursiya: Registon, Goʻri Amir, Bibixonim, Siyob bozori, Shohi Zinda. Samarqandda $120 (4 kishigacha) yoki Toshkentdan poyezd bilan $160."
+},
+"ru": {
+"title": "Экскурсия по Самарканду на один день — гид, машина, обед",
+"description": "Экскурсия по Самарканду: Регистан, Гур-Эмир, Биби-Ханым, Сиабский базар, Шахи-Зинда. В Самарканде $120 до 4 человек или из Ташкента на поезде $160."
+},
+"en": {
+"title": "Samarkand Excursion in One Day — Guide, Car, Lunch",
+"description": "Samarkand excursion: Registan, Gur-e-Amir, Bibi-Khanym, Siyob Bazaar, Shah-i-Zinda. $120 in Samarkand for up to 4, or $160 as a day trip by train from Tashkent."
+}
+}
+},
+{
+"slug": "buxoro",
+"city": {
+"uz": "Buxoro",
+"ru": "Бухара",
+"en": "Bukhara"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/guides/guide-bukhara-1-day.jpg",
+"eyebrow": {
+"uz": "Ekskursiya · Buxoro",
+"ru": "Экскурсия · Бухара",
+"en": "Excursion · Bukhara"
+},
+"title": {
+"uz": "Buxoro boʻylab",
+"ru": "Экскурсия",
+"en": "Bukhara"
+},
+"accent": {
+"uz": "ekskursiya.",
+"ru": "по Бухаре.",
+"en": "old-town excursion."
+},
+"answer": {
+"uz": "Buxoro boʻylab piyoda ekskursiya: Labi Hovuz, savdo gumbazlari, Poyi Kalon majmuasi, Ark qalʼasi, Bolo Hovuz va Ismoil Somoniy maqbarasi. Eski shahar ixcham — asosiy joylar bir kunda koʻriladi. Narxi guruh hajmi va tilga qarab — 24 soat ichida aytamiz. Toshkentdan kelayotganlar uchun 2 kunlik tayyor tur ham bor.",
+"ru": "Пешеходная экскурсия по Бухаре: Ляби-Хауз, торговые купола, ансамбль Пои-Калян, крепость Арк, Боло-Хауз и мавзолей Саманидов. Старый город компактный — главное видно за один день. Цена зависит от размера группы и языка — назовём в течение 24 часов. Для тех, кто едет из Ташкента, есть готовый тур на 2 дня.",
+"en": "A walking excursion through Bukhara: Lyabi-Hauz, the trading domes, the Poi-Kalon ensemble, the Ark Fortress, Bolo-Hauz and the Samanid Mausoleum. The old town is compact — the highlights fit into one day. The price depends on group size and language; we quote within 24 hours. Coming from Tashkent? There is also a ready-made two-day tour."
+},
+"facts": [
+{
+"n": {
+"uz": "1 kun",
+"ru": "1 день",
+"en": "1 day"
+},
+"l": {
+"uz": "eski shahar",
+"ru": "старый город",
+"en": "old town"
+}
+},
+{
+"n": {
+"uz": "24 soat",
+"ru": "24 ч",
+"en": "24 h"
+},
+"l": {
+"uz": "ichida narx",
+"ru": "и цена у вас",
+"en": "to get a quote"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"program": [
+{
+"t": {
+"uz": "Labi Hovuz",
+"ru": "Ляби-Хауз",
+"en": "Lyabi-Hauz"
+},
+"d": {
+"uz": "Nodir Devonbegi madrasasi va xonaqosi, Magʻoki Attori masjidi.",
+"ru": "Медресе и ханака Надир-Диванбеги, мечеть Магоки-Аттари.",
+"en": "Nadir Divan-Begi madrasah and khanaqah, Magoki-Attori Mosque."
+}
+},
+{
+"t": {
+"uz": "Savdo gumbazlari",
+"ru": "Торговые купола",
+"en": "Trading domes"
+},
+"d": {
+"uz": "Toqi Zargaron, Toqi Sarrofon, Toqi Telpakfurushon.",
+"ru": "Токи-Заргарон, Токи-Саррафон, Токи-Тельпак-Фурушон.",
+"en": "Toqi Zargaron, Toqi Sarrofon, Toqi Telpak Furushon."
+}
+},
+{
+"t": {
+"uz": "Poyi Kalon",
+"ru": "Пои-Калян",
+"en": "Poi-Kalon"
+},
+"d": {
+"uz": "Minorai Kalon, Kalon masjidi, Mir Arab madrasasi.",
+"ru": "Минарет Калян, мечеть Калян, медресе Мири-Араб.",
+"en": "Kalon Minaret, Kalon Mosque, Mir-i-Arab Madrasah."
+}
+},
+{
+"t": {
+"uz": "Ark va Bolo Hovuz",
+"ru": "Арк и Боло-Хауз",
+"en": "The Ark and Bolo-Hauz"
+},
+"d": {
+"uz": "Buxoro amirlarining qalʼasi va yogʻoch ustunli masjid.",
+"ru": "Крепость бухарских эмиров и мечеть с деревянными колоннами.",
+"en": "The Emirs’ fortress and the mosque of wooden columns."
+}
+},
+{
+"t": {
+"uz": "Ismoil Somoniy maqbarasi",
+"ru": "Мавзолей Саманидов",
+"en": "Samanid Mausoleum"
+},
+"d": {
+"uz": "Markaziy Osiyodagi eng qadimiy yodgorliklardan biri.",
+"ru": "Один из древнейших памятников Центральной Азии.",
+"en": "One of the oldest monuments in Central Asia."
+}
+}
+],
+"included": [
+{
+"uz": "Gid (13 tildan birida)",
+"ru": "Гид (на одном из 13 языков)",
+"en": "Guide (one of 13 languages)"
+},
+{
+"uz": "Dastur sizning vaqtingizga moslanadi",
+"ru": "Программа под ваше время",
+"en": "A programme fitted to your schedule"
+},
+{
+"uz": "Kerak boʻlsa — avtomobil va transfer",
+"ru": "По запросу — машина и трансфер",
+"en": "Car and transfers on request"
+}
+],
+"notIncluded": [
+{
+"uz": "Kirish chiptalari",
+"ru": "Входные билеты",
+"en": "Entrance tickets"
+},
+{
+"uz": "Tushlik",
+"ru": "Обед",
+"en": "Lunch"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Buxoro boʻylab ekskursiya qancha turadi?",
+"ru": "Сколько стоит экскурсия по Бухаре?",
+"en": "How much is the Bukhara excursion?"
+},
+"a": {
+"uz": "Narx guruh hajmi va gid tiliga bogʻliq. Yozing — 24 soat ichida aniq narxni aytamiz.",
+"ru": "Цена зависит от размера группы и языка гида. Напишите — назовём точную цену в течение 24 часов.",
+"en": "It depends on group size and the guide’s language. Write to us and we will quote within 24 hours."
+}
+},
+{
+"q": {
+"uz": "Buxoro uchun bir kun yetarlimi?",
+"ru": "Хватит ли одного дня на Бухару?",
+"en": "Is one day enough for Bukhara?"
+},
+"a": {
+"uz": "Asosiy joylar uchun — ha. Lekin bir kecha qolsangiz, kechki va ertalabki Buxoroni ham koʻrasiz.",
+"ru": "Для главных мест — да. Но если остаться на ночь, увидите и вечернюю, и утреннюю Бухару.",
+"en": "For the highlights, yes. Stay one night and you also get Bukhara in the evening and early morning."
+}
+},
+{
+"q": {
+"uz": "Toshkentdan qanday boriladi?",
+"ru": "Как добраться из Ташкента?",
+"en": "How do I get there from Tashkent?"
+},
+"a": {
+"uz": "Afrosiyob tezyurar poyezdida taxminan 4 soat. 2 kunlik turimizda poyezd, mehmonxona va gid bor.",
+"ru": "На скоростном поезде «Афросиаб» около 4 часов. В нашем туре на 2 дня уже есть поезд, гостиница и гид.",
+"en": "About 4 hours on the Afrosiyob high-speed train. Our two-day tour includes the train, a guesthouse and a guide."
+}
+}
+],
+"related": [
+{
+"to": "/tours/bukhara-in-two-days",
+"label": {
+"uz": "Buxoroga 2 kunlik tur",
+"ru": "Тур в Бухару на 2 дня",
+"en": "Two-day Bukhara tour"
+}
+},
+{
+"to": "/plov-master-class-bukhara",
+"label": {
+"uz": "Buxoroda palov master-klassi",
+"ru": "Мастер-класс по плову в Бухаре",
+"en": "Plov master class in Bukhara"
+}
+},
+{
+"to": "/maqolalar/bukhara-old-town-excursion",
+"label": {
+"uz": "Buxoro eski shahri boʻylab ekskursiya",
+"ru": "Экскурсия по старой Бухаре",
+"en": "Bukhara old-town excursion"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Buxoro boʻylab ekskursiya kerak.",
+"ru": "Здравствуйте! Интересует экскурсия по Бухаре.",
+"en": "Hello! I’m interested in a Bukhara excursion."
+},
+"meta": {
+"uz": {
+"title": "Buxoro boʻylab ekskursiya — gid bilan eski shahar",
+"description": "Buxoro boʻylab ekskursiya: Labi Hovuz, savdo gumbazlari, Poyi Kalon, Ark, Bolo Hovuz, Somoniylar maqbarasi. 13 tilda gid, narx 24 soatda."
+},
+"ru": {
+"title": "Экскурсия по Бухаре — старый город с гидом",
+"description": "Экскурсия по Бухаре: Ляби-Хауз, торговые купола, Пои-Калян, Арк, Боло-Хауз, мавзолей Саманидов. Гид на 13 языках, цена за 24 часа."
+},
+"en": {
+"title": "Bukhara Excursion — the Old Town with a Guide",
+"description": "Bukhara excursion: Lyabi-Hauz, the trading domes, Poi-Kalon, the Ark, Bolo-Hauz and the Samanid Mausoleum. Guides in 13 languages, quote within 24 hours."
+}
+}
+},
+{
+"slug": "toshkent-kulolchilik-master-klassi",
+"kind": "masterclass",
+"city": {
+"uz": "Kulolchilik master-klassi",
+"ru": "Гончарный мастер-класс",
+"en": "Pottery master class"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/excursions/exc-choose.jpg",
+"eyebrow": {
+"uz": "Master-klass · Toshkent",
+"ru": "Мастер-класс · Ташкент",
+"en": "Master class · Tashkent"
+},
+"title": {
+"uz": "Toshkentda",
+"ru": "Гончарный",
+"en": "Pottery"
+},
+"accent": {
+"uz": "kulolchilik master-klassi.",
+"ru": "мастер-класс в Ташкенте.",
+"en": "master class in Tashkent."
+},
+"answer": {
+"uz": "Usta kulol bilan 2,5 soatlik master-klass: loyni tayyorlaysiz, charxda yoki qoʻlda oʻz buyumingizni yasaysiz va uni naqsh bilan bezaysiz. Barcha materiallar va asboblar bizdan. Narxi — kishi boshiga $61 dan.",
+"ru": "Мастер-класс с гончаром на 2,5 часа: готовите глину, лепите своё изделие на гончарном круге или руками и украшаете его узором. Все материалы и инструменты — наши. Цена — от $61 с человека.",
+"en": "A 2.5-hour class with a master potter: prepare the clay, shape your own piece on the wheel or by hand and decorate it. All materials and tools are provided. From $61 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$61",
+"ru": "$61",
+"en": "$61"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "2,5 soat",
+"ru": "2,5 ч",
+"en": "2.5 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda tarjimon-gid",
+"ru": "языков гида-переводчика",
+"en": "guide-interpreter languages"
+}
+}
+],
+"priceUsd": "61",
+"program": [
+{
+"t": {
+"uz": "Hunar bilan tanishuv",
+"ru": "Знакомство с ремеслом",
+"en": "Meet the craft"
+},
+"d": {
+"uz": "Usta oʻzbek kulolchiligi tarixi va maktablari haqida soʻzlab beradi.",
+"ru": "Мастер рассказывает об истории и школах узбекской керамики.",
+"en": "The master tells you about the history and schools of Uzbek ceramics."
+}
+},
+{
+"t": {
+"uz": "Loy va charx",
+"ru": "Глина и гончарный круг",
+"en": "Clay and the wheel"
+},
+"d": {
+"uz": "Loyni tayyorlaysiz va usta yordamida charxda buyum yasaysiz.",
+"ru": "Готовите глину и с помощью мастера работаете на гончарном круге.",
+"en": "You prepare the clay and work on the wheel with the master’s help."
+}
+},
+{
+"t": {
+"uz": "Bezak",
+"ru": "Декор",
+"en": "Decoration"
+},
+"d": {
+"uz": "Buyumni quritib, oʻz didingizga koʻra naqsh bilan bezaysiz.",
+"ru": "Подсушиваете изделие и украшаете его узором на свой вкус.",
+"en": "You dry the piece and decorate it to your taste."
+}
+},
+{
+"t": {
+"uz": "Choy va suhbat",
+"ru": "Чай и беседа",
+"en": "Tea and conversation"
+},
+"d": {
+"uz": "Master-klassdan soʻng usta bilan choy ichib, suhbatlashasiz.",
+"ru": "После мастер-класса — чай и разговор с мастером.",
+"en": "After the class — tea and a chat with the master."
+}
+}
+],
+"included": [
+{
+"uz": "Usta kulol bilan master-klass",
+"ru": "Мастер-класс с гончаром",
+"en": "Class with a master potter"
+},
+{
+"uz": "Barcha materiallar va asboblar",
+"ru": "Все материалы и инструменты",
+"en": "All materials and tools"
+},
+{
+"uz": "Choy",
+"ru": "Чай",
+"en": "Tea"
+}
+],
+"notIncluded": [
+{
+"uz": "Mehmonxonadan olib kelish va olib ketish",
+"ru": "Трансфер из отеля и обратно",
+"en": "Hotel transfers"
+},
+{
+"uz": "Buyumni sirlash va kuydirish",
+"ru": "Глазурь и обжиг изделия",
+"en": "Glazing and firing of the piece"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $61 dan.",
+"ru": "От $61 с человека.",
+"en": "From $61 per person."
+}
+},
+{
+"q": {
+"uz": "Master-klass qayerda oʻtadi?",
+"ru": "Где проходит мастер-класс?",
+"en": "Where does the class take place?"
+},
+"a": {
+"uz": "Toshkentda. Aniq manzilni bron tasdiqlangandan keyin WhatsApp yoki Telegram orqali yuboramiz.",
+"ru": "В Ташкенте. Точный адрес пришлём в WhatsApp или Telegram после подтверждения брони.",
+"en": "In Tashkent. We send the exact address on WhatsApp or Telegram once the booking is confirmed."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке проходит?",
+"en": "In which language?"
+},
+"a": {
+"uz": "Kerak boʻlsa, 13 tildan birida tarjimon-gid beramiz.",
+"ru": "При необходимости дадим гида-переводчика на одном из 13 языков.",
+"en": "If needed, we provide a guide-interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/plov-master-class-tashkent",
+"label": {
+"uz": "Toshkentda palov master-klassi",
+"ru": "Мастер-класс по плову в Ташкенте",
+"en": "Plov master class in Tashkent"
+}
+},
+{
+"to": "/ekskursiyalar/toshkent",
+"label": {
+"uz": "Toshkent boʻylab bir kunlik ekskursiya",
+"ru": "Экскурсия по Ташкенту на один день",
+"en": "Tashkent city excursion"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Kulolchilik master-klassi kerak.",
+"ru": "Здравствуйте! Интересует гончарный мастер-класс.",
+"en": "Hello! I’m interested in the pottery master class."
+},
+"meta": {
+"uz": {
+"title": "Toshkentda kulolchilik master-klassi — $61 dan",
+"description": "Usta kulol bilan 2,5 soatlik master-klass: loy, charx, bezak. Barcha materiallar bizdan. Kishi boshiga $61 dan."
+},
+"ru": {
+"title": "Гончарный мастер-класс в Ташкенте — от $61",
+"description": "Мастер-класс с гончаром на 2,5 часа: глина, гончарный круг, декор. Все материалы включены. От $61 с человека."
+},
+"en": {
+"title": "Pottery Master Class in Tashkent — from $61",
+"description": "A 2.5-hour class with a master potter: clay, the wheel and decoration. All materials included. From $61 per person."
+}
+}
+},
+{
+"slug": "toshkent-suzani-master-klassi",
+"kind": "masterclass",
+"city": {
+"uz": "Soʻzana master-klassi",
+"ru": "Мастер-класс по сюзане",
+"en": "Suzani master class"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/excursions/exc-family.jpg",
+"eyebrow": {
+"uz": "Master-klass · Toshkent",
+"ru": "Мастер-класс · Ташкент",
+"en": "Master class · Tashkent"
+},
+"title": {
+"uz": "Toshkentda",
+"ru": "Мастер-класс",
+"en": "Suzani"
+},
+"accent": {
+"uz": "soʻzana master-klassi.",
+"ru": "по сюзане в Ташкенте.",
+"en": "embroidery class in Tashkent."
+},
+"answer": {
+"uz": "Hunarmand oila uyida 2 soatlik soʻzana master-klassi: naqshlar maʼnosini bilib olasiz va oʻzingiz kichik buyum tikasiz — u sizda esdalik boʻlib qoladi. Narxi — kishi boshiga $61 dan.",
+"ru": "Мастер-класс по сюзане на 2 часа в доме семьи мастериц: узнаёте, что означают узоры, и сами вышиваете небольшую вещь — она остаётся вам на память. Цена — от $61 с человека.",
+"en": "A 2-hour suzani class in an artisan family’s home: learn what the patterns mean and embroider a small piece yourself — it is yours to keep. From $61 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$61",
+"ru": "$61",
+"en": "$61"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "2 soat",
+"ru": "2 ч",
+"en": "2 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda tarjimon-gid",
+"ru": "языков гида-переводчика",
+"en": "guide-interpreter languages"
+}
+}
+],
+"priceUsd": "61",
+"program": [
+{
+"t": {
+"uz": "Hunarmand oila uyida",
+"ru": "В доме мастериц",
+"en": "In the artisans’ home"
+},
+"d": {
+"uz": "Sizni oʻzbek oilasi uyida kutib oladi.",
+"ru": "Вас встречают в доме узбекской семьи.",
+"en": "An Uzbek family welcomes you into their home."
+}
+},
+{
+"t": {
+"uz": "Soʻzana tarixi",
+"ru": "История сюзане",
+"en": "The story of suzani"
+},
+"d": {
+"uz": "Naqshlar va ranglar nimani anglatishini bilib olasiz.",
+"ru": "Узнаёте, что означают узоры и цвета.",
+"en": "You learn what the patterns and colours mean."
+}
+},
+{
+"t": {
+"uz": "Oʻzingiz tikasiz",
+"ru": "Вышиваете сами",
+"en": "You embroider"
+},
+"d": {
+"uz": "Usta yordamida kichik buyum tikasiz va uni olib ketasiz.",
+"ru": "С помощью мастерицы вышиваете небольшую вещь и забираете её с собой.",
+"en": "With the artisan’s help you embroider a small piece and take it home."
+}
+},
+{
+"t": {
+"uz": "Choy",
+"ru": "Чай",
+"en": "Tea"
+},
+"d": {
+"uz": "Oila bilan choy va suhbat.",
+"ru": "Чай и разговор с семьёй.",
+"en": "Tea and conversation with the family."
+}
+}
+],
+"included": [
+{
+"uz": "Hunarmand bilan master-klass",
+"ru": "Мастер-класс с мастерицей",
+"en": "Class with an artisan"
+},
+{
+"uz": "Mato, ip va igna",
+"ru": "Ткань, нитки и игла",
+"en": "Fabric, thread and needle"
+},
+{
+"uz": "Tikkan buyumingiz sizda qoladi",
+"ru": "Вышитая вещь остаётся вам",
+"en": "Your embroidered piece is yours to keep"
+},
+{
+"uz": "Choy",
+"ru": "Чай",
+"en": "Tea"
+}
+],
+"notIncluded": [
+{
+"uz": "Mehmonxonadan olib kelish va olib ketish",
+"ru": "Трансфер из отеля и обратно",
+"en": "Hotel transfers"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $61 dan.",
+"ru": "От $61 с человека.",
+"en": "From $61 per person."
+}
+},
+{
+"q": {
+"uz": "Master-klass qayerda oʻtadi?",
+"ru": "Где проходит мастер-класс?",
+"en": "Where does the class take place?"
+},
+"a": {
+"uz": "Toshkentda. Aniq manzilni bron tasdiqlangandan keyin WhatsApp yoki Telegram orqali yuboramiz.",
+"ru": "В Ташкенте. Точный адрес пришлём в WhatsApp или Telegram после подтверждения брони.",
+"en": "In Tashkent. We send the exact address on WhatsApp or Telegram once the booking is confirmed."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке проходит?",
+"en": "In which language?"
+},
+"a": {
+"uz": "Kerak boʻlsa, 13 tildan birida tarjimon-gid beramiz.",
+"ru": "При необходимости дадим гида-переводчика на одном из 13 языков.",
+"en": "If needed, we provide a guide-interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/plov-master-class-tashkent",
+"label": {
+"uz": "Toshkentda palov master-klassi",
+"ru": "Мастер-класс по плову в Ташкенте",
+"en": "Plov master class in Tashkent"
+}
+},
+{
+"to": "/ekskursiyalar/toshkent",
+"label": {
+"uz": "Toshkent boʻylab bir kunlik ekskursiya",
+"ru": "Экскурсия по Ташкенту на один день",
+"en": "Tashkent city excursion"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Soʻzana master-klassi kerak.",
+"ru": "Здравствуйте! Интересует мастер-класс по сюзане.",
+"en": "Hello! I’m interested in the suzani master class."
+},
+"meta": {
+"uz": {
+"title": "Toshkentda soʻzana master-klassi — $61 dan",
+"description": "Hunarmand oila uyida 2 soatlik soʻzana master-klassi: naqshlar tarixi va oʻzingiz tikkan buyum. Kishi boshiga $61 dan."
+},
+"ru": {
+"title": "Мастер-класс по сюзане в Ташкенте — от $61",
+"description": "Мастер-класс по вышивке сюзане на 2 часа в доме семьи мастериц: история узоров и своя вышивка на память. От $61 с человека."
+},
+"en": {
+"title": "Suzani Embroidery Class in Tashkent — from $61",
+"description": "A 2-hour suzani class in an artisan family’s home: the story of the patterns and your own embroidered piece. From $61 per person."
+}
+}
+},
+{
+"slug": "toshkent-non-yopish-va-chorsu",
+"kind": "masterclass",
+"city": {
+"uz": "Non yopish va Chorsu",
+"ru": "Лепёшка и базар Чорсу",
+"en": "Bread baking & Chorsu"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/experiences/tashkent-tandir.jpg",
+"credit": "An Uzbek woman baking bread in a tandoor — Wikimedia Commons, CC BY-SA 4.0",
+"eyebrow": {
+"uz": "Master-klass · Toshkent",
+"ru": "Мастер-класс · Ташкент",
+"en": "Master class · Tashkent"
+},
+"title": {
+"uz": "Tandirda non yopish",
+"ru": "Печём лепёшку",
+"en": "Bake Uzbek bread"
+},
+"accent": {
+"uz": "va Chorsu bozori.",
+"ru": "и базар Чорсу.",
+"en": "and explore Chorsu Bazaar."
+},
+"answer": {
+"uz": "2,5 soat: Chorsu bozorini aylanib, quruq meva va yongʻoqlarni tatib koʻrasiz, keyin novvoy bilan xamir qorib, tandirda non yopasiz. Yopgan noningizni olib ketasiz. Narxi — kishi boshiga $65 dan.",
+"ru": "2,5 часа: гуляете по базару Чорсу и пробуете сухофрукты и орехи, затем с пекарем замешиваете тесто и печёте лепёшку в тандыре. Свою лепёшку забираете с собой. Цена — от $65 с человека.",
+"en": "2.5 hours: walk Chorsu Bazaar tasting dried fruit and nuts, then knead the dough with a baker and bake bread in a tandoor. You take your bread with you. From $65 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$65",
+"ru": "$65",
+"en": "$65"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "2,5 soat",
+"ru": "2,5 ч",
+"en": "2.5 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda tarjimon-gid",
+"ru": "языков гида-переводчика",
+"en": "guide-interpreter languages"
+}
+}
+],
+"priceUsd": "65",
+"program": [
+{
+"t": {
+"uz": "Chorsu bozori",
+"ru": "Базар Чорсу",
+"en": "Chorsu Bazaar"
+},
+"d": {
+"uz": "Koʻk gumbaz ostidagi bozor: quruq meva, yongʻoq va ziravorlarni tatib koʻrasiz.",
+"ru": "Базар под голубым куполом: пробуете сухофрукты, орехи и пряности.",
+"en": "The bazaar under the blue dome: taste dried fruit, nuts and spices."
+}
+},
+{
+"t": {
+"uz": "Novvoyxona",
+"ru": "Пекарня",
+"en": "The bakery"
+},
+"d": {
+"uz": "Novvoy bilan xamir qorib, non shaklini berasiz va naqsh bosasiz.",
+"ru": "С пекарем замешиваете тесто, формируете лепёшку и ставите узор.",
+"en": "With a baker you knead the dough, shape the bread and stamp its pattern."
+}
+},
+{
+"t": {
+"uz": "Tandir",
+"ru": "Тандыр",
+"en": "The tandoor"
+},
+"d": {
+"uz": "Nonni tandirga yopasiz va issiq holda olasiz.",
+"ru": "Лепите лепёшку на стенку тандыра и достаёте её горячей.",
+"en": "You slap the bread onto the tandoor wall and take it out hot."
+}
+},
+{
+"t": {
+"uz": "Issiq non bilan choy",
+"ru": "Чай с горячей лепёшкой",
+"en": "Tea with hot bread"
+},
+"d": {
+"uz": "Oʻzingiz yopgan non bilan choy ichasiz.",
+"ru": "Пьёте чай с лепёшкой, которую испекли сами.",
+"en": "Tea with the bread you baked yourself."
+}
+}
+],
+"included": [
+{
+"uz": "Novvoy bilan master-klass",
+"ru": "Мастер-класс с пекарем",
+"en": "Class with a baker"
+},
+{
+"uz": "Xamir va barcha masalliqlar",
+"ru": "Тесто и все ингредиенты",
+"en": "Dough and all ingredients"
+},
+{
+"uz": "Chorsu bozorida tatib koʻrish",
+"ru": "Дегустация на базаре Чорсу",
+"en": "Tastings at Chorsu Bazaar"
+},
+{
+"uz": "Yopgan noningiz sizda qoladi",
+"ru": "Испечённая лепёшка — ваша",
+"en": "The bread you bake is yours"
+}
+],
+"notIncluded": [
+{
+"uz": "Mehmonxonadan olib kelish va olib ketish",
+"ru": "Трансфер из отеля и обратно",
+"en": "Hotel transfers"
+},
+{
+"uz": "Bozordagi xaridlar",
+"ru": "Покупки на базаре",
+"en": "Shopping at the bazaar"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $65 dan.",
+"ru": "От $65 с человека.",
+"en": "From $65 per person."
+}
+},
+{
+"q": {
+"uz": "Master-klass qayerda oʻtadi?",
+"ru": "Где проходит мастер-класс?",
+"en": "Where does the class take place?"
+},
+"a": {
+"uz": "Toshkentda. Aniq manzilni bron tasdiqlangandan keyin WhatsApp yoki Telegram orqali yuboramiz.",
+"ru": "В Ташкенте. Точный адрес пришлём в WhatsApp или Telegram после подтверждения брони.",
+"en": "In Tashkent. We send the exact address on WhatsApp or Telegram once the booking is confirmed."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке проходит?",
+"en": "In which language?"
+},
+"a": {
+"uz": "Kerak boʻlsa, 13 tildan birida tarjimon-gid beramiz.",
+"ru": "При необходимости дадим гида-переводчика на одном из 13 языков.",
+"en": "If needed, we provide a guide-interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/plov-master-class-tashkent",
+"label": {
+"uz": "Toshkentda palov master-klassi",
+"ru": "Мастер-класс по плову в Ташкенте",
+"en": "Plov master class in Tashkent"
+}
+},
+{
+"to": "/ekskursiyalar/toshkent",
+"label": {
+"uz": "Toshkent boʻylab bir kunlik ekskursiya",
+"ru": "Экскурсия по Ташкенту на один день",
+"en": "Tashkent city excursion"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Non yopish master-klassi va Chorsu kerak.",
+"ru": "Здравствуйте! Интересует мастер-класс по лепёшке и Чорсу.",
+"en": "Hello! I’m interested in the bread baking class and Chorsu."
+},
+"meta": {
+"uz": {
+"title": "Toshkentda non yopish master-klassi va Chorsu bozori — $65 dan",
+"description": "Chorsu bozorida tatib koʻrish va novvoy bilan tandirda non yopish, 2,5 soat. Kishi boshiga $65 dan."
+},
+"ru": {
+"title": "Мастер-класс по лепёшке в тандыре и базар Чорсу — от $65",
+"description": "Дегустация на базаре Чорсу и выпечка лепёшки в тандыре с пекарем, 2,5 часа. От $65 с человека."
+},
+"en": {
+"title": "Uzbek Bread Baking Class & Chorsu Bazaar — from $65",
+"description": "Tastings at Chorsu Bazaar and baking bread in a tandoor with a baker, 2.5 hours. From $65 per person."
+}
+}
+},
+{
+"slug": "toshkent-norin-master-klassi",
+"kind": "masterclass",
+"city": {
+"uz": "Norin master-klassi",
+"ru": "Мастер-класс по норину",
+"en": "Norin cooking class"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/experiences/village-plov.jpg",
+"eyebrow": {
+"uz": "Master-klass · Toshkent",
+"ru": "Мастер-класс · Ташкент",
+"en": "Master class · Tashkent"
+},
+"title": {
+"uz": "Toshkentda",
+"ru": "Мастер-класс",
+"en": "Norin"
+},
+"accent": {
+"uz": "norin master-klassi.",
+"ru": "по норину в Ташкенте.",
+"en": "cooking class in Tashkent."
+},
+"answer": {
+"uz": "Norin — Toshkentning milliy taomi: ingichka kesilgan xamir va goʻsht. Master-klassda xamir yoyasiz, ingichka kesasiz, goʻsht bilan aralashtirasiz va tayyor norinni choy bilan tatib koʻrasiz. Hammasi halol. Narxi — kishi boshiga $25 dan.",
+"ru": "Норин — национальное блюдо Ташкента: тонко нарезанное тесто с мясом. На мастер-классе раскатываете тесто, тонко его режете, смешиваете с мясом и пробуете готовый норин с чаем. Всё халяль. Цена — от $25 с человека.",
+"en": "Norin is Tashkent’s signature dish: finely cut noodles with meat. You roll the dough, cut it thin, mix it with the meat and taste the finished norin with tea. Everything is halal. From $25 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$25",
+"ru": "$25",
+"en": "$25"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "3–4 soat",
+"ru": "3–4 ч",
+"en": "3–4 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda tarjimon-gid",
+"ru": "языков гида-переводчика",
+"en": "guide-interpreter languages"
+}
+}
+],
+"priceUsd": "25",
+"program": [
+{
+"t": {
+"uz": "Norin haqida",
+"ru": "О норине",
+"en": "About norin"
+},
+"d": {
+"uz": "Taom tarixi va uni qachon tayyorlashlari.",
+"ru": "История блюда и когда его готовят.",
+"en": "The dish’s history and when it is served."
+}
+},
+{
+"t": {
+"uz": "Xamir",
+"ru": "Тесто",
+"en": "The dough"
+},
+"d": {
+"uz": "Xamirni yupqa yoyib, ingichka kesasiz.",
+"ru": "Тонко раскатываете тесто и режете его лапшой.",
+"en": "You roll the dough thin and cut it into fine noodles."
+}
+},
+{
+"t": {
+"uz": "Goʻsht bilan",
+"ru": "С мясом",
+"en": "With the meat"
+},
+"d": {
+"uz": "Xamirni qaynatilgan goʻsht bilan aralashtirasiz.",
+"ru": "Смешиваете тесто с отварным мясом.",
+"en": "You mix the noodles with boiled meat."
+}
+},
+{
+"t": {
+"uz": "Tatib koʻrish",
+"ru": "Дегустация",
+"en": "Tasting"
+},
+"d": {
+"uz": "Tayyor norinni choy bilan tatib koʻrasiz.",
+"ru": "Пробуете готовый норин с чаем.",
+"en": "You taste the finished norin with tea."
+}
+}
+],
+"included": [
+{
+"uz": "Oshpaz bilan master-klass",
+"ru": "Мастер-класс с поваром",
+"en": "Class with a cook"
+},
+{
+"uz": "Barcha masalliqlar (halol)",
+"ru": "Все продукты (халяль)",
+"en": "All ingredients (halal)"
+},
+{
+"uz": "Tatib koʻrish va choy",
+"ru": "Дегустация и чай",
+"en": "Tasting and tea"
+}
+],
+"notIncluded": [
+{
+"uz": "Mehmonxonadan olib kelish va olib ketish",
+"ru": "Трансфер из отеля и обратно",
+"en": "Hotel transfers"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $25 dan.",
+"ru": "От $25 с человека.",
+"en": "From $25 per person."
+}
+},
+{
+"q": {
+"uz": "Master-klass qayerda oʻtadi?",
+"ru": "Где проходит мастер-класс?",
+"en": "Where does the class take place?"
+},
+"a": {
+"uz": "Toshkentda. Aniq manzilni bron tasdiqlangandan keyin WhatsApp yoki Telegram orqali yuboramiz.",
+"ru": "В Ташкенте. Точный адрес пришлём в WhatsApp или Telegram после подтверждения брони.",
+"en": "In Tashkent. We send the exact address on WhatsApp or Telegram once the booking is confirmed."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке проходит?",
+"en": "In which language?"
+},
+"a": {
+"uz": "Kerak boʻlsa, 13 tildan birida tarjimon-gid beramiz.",
+"ru": "При необходимости дадим гида-переводчика на одном из 13 языков.",
+"en": "If needed, we provide a guide-interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/plov-master-class-tashkent",
+"label": {
+"uz": "Toshkentda palov master-klassi",
+"ru": "Мастер-класс по плову в Ташкенте",
+"en": "Plov master class in Tashkent"
+}
+},
+{
+"to": "/ekskursiyalar/toshkent",
+"label": {
+"uz": "Toshkent boʻylab bir kunlik ekskursiya",
+"ru": "Экскурсия по Ташкенту на один день",
+"en": "Tashkent city excursion"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Norin master-klassi kerak.",
+"ru": "Здравствуйте! Интересует мастер-класс по норину.",
+"en": "Hello! I’m interested in the norin cooking class."
+},
+"meta": {
+"uz": {
+"title": "Toshkentda norin master-klassi — $25 dan",
+"description": "Toshkentning milliy taomi norinni oʻzingiz tayyorlang va tatib koʻring. Halol masalliqlar. Kishi boshiga $25 dan."
+},
+"ru": {
+"title": "Мастер-класс по норину в Ташкенте — от $25",
+"description": "Приготовьте норин — национальное блюдо Ташкента — и попробуйте его с чаем. Продукты халяль. От $25 с человека."
+},
+"en": {
+"title": "Norin Cooking Class in Tashkent — from $25",
+"description": "Make norin, Tashkent’s signature noodle dish, and taste it with tea. Halal ingredients. From $25 per person."
+}
+}
+},
+{
+"slug": "toshkent-oshxona-master-klassi-choy-marosimi",
+"kind": "masterclass",
+"city": {
+"uz": "Oshxona master-klassi va choy marosimi",
+"ru": "Кулинарный мастер-класс и чайная церемония",
+"en": "Cooking class & tea ceremony"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/experiences/village-plov.jpg",
+"eyebrow": {
+"uz": "Master-klass · Toshkent",
+"ru": "Мастер-класс · Ташкент",
+"en": "Master class · Tashkent"
+},
+"title": {
+"uz": "Oʻzbek taomlari",
+"ru": "Узбекская кухня",
+"en": "Uzbek cooking class"
+},
+"accent": {
+"uz": "va choy marosimi.",
+"ru": "и чайная церемония.",
+"en": "with a tea ceremony."
+},
+"answer": {
+"uz": "4 soatlik master-klass: oshpaz bilan oʻzbek milliy taomini tayyorlaysiz, oʻzbekona choy marosimini koʻrasiz va oʻzingiz tayyorlagan taom bilan dasturxon atrofida tushlik qilasiz. Hammasi halol. Narxi — kishi boshiga $54 dan.",
+"ru": "Мастер-класс на 4 часа: с поваром готовите узбекское национальное блюдо, знакомитесь с узбекской чайной церемонией и обедаете за дастарханом тем, что приготовили сами. Всё халяль. Цена — от $54 с человека.",
+"en": "A 4-hour class: cook a national Uzbek dish with a chef, take part in an Uzbek tea ceremony and have lunch at the dastarkhan with the food you made. Everything is halal. From $54 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$54",
+"ru": "$54",
+"en": "$54"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "4 soat",
+"ru": "4 ч",
+"en": "4 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda tarjimon-gid",
+"ru": "языков гида-переводчика",
+"en": "guide-interpreter languages"
+}
+}
+],
+"priceUsd": "54",
+"program": [
+{
+"t": {
+"uz": "Masalliqlar",
+"ru": "Продукты",
+"en": "Ingredients"
+},
+"d": {
+"uz": "Oʻzbek oshxonasining asosiy masalliqlari va ziravorlari bilan tanishasiz.",
+"ru": "Знакомитесь с главными продуктами и пряностями узбекской кухни.",
+"en": "You get to know the key ingredients and spices of Uzbek cuisine."
+}
+},
+{
+"t": {
+"uz": "Taom tayyorlash",
+"ru": "Готовим",
+"en": "Cooking"
+},
+"d": {
+"uz": "Oshpaz bilan birga milliy taomni boshidan oxirigacha tayyorlaysiz.",
+"ru": "Вместе с поваром готовите национальное блюдо от начала до конца.",
+"en": "You cook a national dish from start to finish with the chef."
+}
+},
+{
+"t": {
+"uz": "Choy marosimi",
+"ru": "Чайная церемония",
+"en": "Tea ceremony"
+},
+"d": {
+"uz": "Oʻzbekona choy quyish odobi va uning maʼnosi.",
+"ru": "Как по-узбекски наливают чай и что это значит.",
+"en": "How tea is poured the Uzbek way and what it means."
+}
+},
+{
+"t": {
+"uz": "Dasturxon",
+"ru": "Дастархан",
+"en": "Dastarkhan"
+},
+"d": {
+"uz": "Oʻzingiz tayyorlagan taom bilan tushlik.",
+"ru": "Обед тем, что приготовили сами.",
+"en": "Lunch with the food you cooked."
+}
+}
+],
+"included": [
+{
+"uz": "Oshpaz bilan master-klass",
+"ru": "Мастер-класс с поваром",
+"en": "Class with a chef"
+},
+{
+"uz": "Barcha masalliqlar (halol)",
+"ru": "Все продукты (халяль)",
+"en": "All ingredients (halal)"
+},
+{
+"uz": "Choy marosimi",
+"ru": "Чайная церемония",
+"en": "Tea ceremony"
+},
+{
+"uz": "Tushlik",
+"ru": "Обед",
+"en": "Lunch"
+}
+],
+"notIncluded": [
+{
+"uz": "Mehmonxonadan olib kelish va olib ketish",
+"ru": "Трансфер из отеля и обратно",
+"en": "Hotel transfers"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $54 dan.",
+"ru": "От $54 с человека.",
+"en": "From $54 per person."
+}
+},
+{
+"q": {
+"uz": "Master-klass qayerda oʻtadi?",
+"ru": "Где проходит мастер-класс?",
+"en": "Where does the class take place?"
+},
+"a": {
+"uz": "Toshkentda. Aniq manzilni bron tasdiqlangandan keyin WhatsApp yoki Telegram orqali yuboramiz.",
+"ru": "В Ташкенте. Точный адрес пришлём в WhatsApp или Telegram после подтверждения брони.",
+"en": "In Tashkent. We send the exact address on WhatsApp or Telegram once the booking is confirmed."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке проходит?",
+"en": "In which language?"
+},
+"a": {
+"uz": "Kerak boʻlsa, 13 tildan birida tarjimon-gid beramiz.",
+"ru": "При необходимости дадим гида-переводчика на одном из 13 языков.",
+"en": "If needed, we provide a guide-interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/plov-master-class-tashkent",
+"label": {
+"uz": "Toshkentda palov master-klassi",
+"ru": "Мастер-класс по плову в Ташкенте",
+"en": "Plov master class in Tashkent"
+}
+},
+{
+"to": "/ekskursiyalar/toshkent",
+"label": {
+"uz": "Toshkent boʻylab bir kunlik ekskursiya",
+"ru": "Экскурсия по Ташкенту на один день",
+"en": "Tashkent city excursion"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Oshxona master-klassi va choy marosimi kerak.",
+"ru": "Здравствуйте! Интересует кулинарный мастер-класс с чайной церемонией.",
+"en": "Hello! I’m interested in the cooking class with a tea ceremony."
+},
+"meta": {
+"uz": {
+"title": "Toshkentda oshxona master-klassi va choy marosimi — $54 dan",
+"description": "Oshpaz bilan oʻzbek taomini tayyorlang, choy marosimi va tushlik. Halol, 4 soat. Kishi boshiga $54 dan."
+},
+"ru": {
+"title": "Кулинарный мастер-класс и чайная церемония в Ташкенте — от $54",
+"description": "Готовим узбекское блюдо с поваром, чайная церемония и обед. Халяль, 4 часа. От $54 с человека."
+},
+"en": {
+"title": "Uzbek Cooking Class & Tea Ceremony in Tashkent — from $54",
+"description": "Cook an Uzbek dish with a chef, then a tea ceremony and lunch. Halal, 4 hours. From $54 per person."
+}
+}
+},
+{
+"slug": "toshkent-keramika-bezash-master-klassi",
+"kind": "masterclass",
+"city": {
+"uz": "Keramika bezash master-klassi",
+"ru": "Роспись керамики",
+"en": "Ceramics painting class"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/excursions/exc-choose.jpg",
+"eyebrow": {
+"uz": "Master-klass · Toshkent",
+"ru": "Мастер-класс · Ташкент",
+"en": "Master class · Tashkent"
+},
+"title": {
+"uz": "Gʻijduvon uslubida",
+"ru": "Роспись керамики",
+"en": "Ceramics painting"
+},
+"accent": {
+"uz": "keramika bezash.",
+"ru": "в гиждуванском стиле.",
+"en": "in the Gijduvan style."
+},
+"answer": {
+"uz": "1,5 soatlik master-klass: Gʻijduvon keramikasining naqshlari bilan tanishasiz va usta yordamida oʻz likopchangizni boʻyaysiz. Boʻyoqlar va likopcha bizdan. Narxi — kishi boshiga $49 dan.",
+"ru": "Мастер-класс на 1,5 часа: знакомитесь с узорами гиждуванской керамики и с мастером расписываете свою тарелку. Краски и тарелка — наши. Цена — от $49 с человека.",
+"en": "A 1.5-hour class: learn the patterns of Gijduvan ceramics and paint your own plate with a master. Paints and plate provided. From $49 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$49",
+"ru": "$49",
+"en": "$49"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "1,5 soat",
+"ru": "1,5 ч",
+"en": "1.5 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda tarjimon-gid",
+"ru": "языков гида-переводчика",
+"en": "guide-interpreter languages"
+}
+}
+],
+"priceUsd": "49",
+"program": [
+{
+"t": {
+"uz": "Gʻijduvon keramikasi",
+"ru": "Гиждуванская керамика",
+"en": "Gijduvan ceramics"
+},
+"d": {
+"uz": "Bu maktabning ranglari va naqshlari haqida.",
+"ru": "О цветах и узорах этой школы.",
+"en": "The colours and patterns of this school."
+}
+},
+{
+"t": {
+"uz": "Naqsh tanlash",
+"ru": "Выбор узора",
+"en": "Choose a pattern"
+},
+"d": {
+"uz": "Usta bilan oʻz likopchangiz uchun naqsh tanlaysiz.",
+"ru": "С мастером выбираете узор для своей тарелки.",
+"en": "With the master you choose a pattern for your plate."
+}
+},
+{
+"t": {
+"uz": "Boʻyash",
+"ru": "Роспись",
+"en": "Painting"
+},
+"d": {
+"uz": "Likopchani oʻzingiz boʻyaysiz.",
+"ru": "Расписываете тарелку сами.",
+"en": "You paint the plate yourself."
+}
+}
+],
+"included": [
+{
+"uz": "Usta bilan master-klass",
+"ru": "Мастер-класс с мастером",
+"en": "Class with a master"
+},
+{
+"uz": "Likopcha va boʻyoqlar",
+"ru": "Тарелка и краски",
+"en": "Plate and paints"
+},
+{
+"uz": "Choy",
+"ru": "Чай",
+"en": "Tea"
+}
+],
+"notIncluded": [
+{
+"uz": "Mehmonxonadan olib kelish va olib ketish",
+"ru": "Трансфер из отеля и обратно",
+"en": "Hotel transfers"
+},
+{
+"uz": "Kuydirish va joʻnatish",
+"ru": "Обжиг и отправка",
+"en": "Firing and shipping"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $49 dan.",
+"ru": "От $49 с человека.",
+"en": "From $49 per person."
+}
+},
+{
+"q": {
+"uz": "Master-klass qayerda oʻtadi?",
+"ru": "Где проходит мастер-класс?",
+"en": "Where does the class take place?"
+},
+"a": {
+"uz": "Toshkentda. Aniq manzilni bron tasdiqlangandan keyin WhatsApp yoki Telegram orqali yuboramiz.",
+"ru": "В Ташкенте. Точный адрес пришлём в WhatsApp или Telegram после подтверждения брони.",
+"en": "In Tashkent. We send the exact address on WhatsApp or Telegram once the booking is confirmed."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке проходит?",
+"en": "In which language?"
+},
+"a": {
+"uz": "Kerak boʻlsa, 13 tildan birida tarjimon-gid beramiz.",
+"ru": "При необходимости дадим гида-переводчика на одном из 13 языков.",
+"en": "If needed, we provide a guide-interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/plov-master-class-tashkent",
+"label": {
+"uz": "Toshkentda palov master-klassi",
+"ru": "Мастер-класс по плову в Ташкенте",
+"en": "Plov master class in Tashkent"
+}
+},
+{
+"to": "/ekskursiyalar/toshkent",
+"label": {
+"uz": "Toshkent boʻylab bir kunlik ekskursiya",
+"ru": "Экскурсия по Ташкенту на один день",
+"en": "Tashkent city excursion"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Keramika bezash master-klassi kerak.",
+"ru": "Здравствуйте! Интересует мастер-класс по росписи керамики.",
+"en": "Hello! I’m interested in the ceramics painting class."
+},
+"meta": {
+"uz": {
+"title": "Toshkentda Gʻijduvon uslubida keramika bezash — $49 dan",
+"description": "Usta bilan Gʻijduvon naqshlarida oʻz likopchangizni boʻyang, 1,5 soat. Kishi boshiga $49 dan."
+},
+"ru": {
+"title": "Роспись керамики в гиждуванском стиле в Ташкенте — от $49",
+"description": "Распишите свою тарелку гиждуванскими узорами с мастером, 1,5 часа. От $49 с человека."
+},
+"en": {
+"title": "Gijduvan-Style Ceramics Painting in Tashkent — from $49",
+"description": "Paint your own plate in Gijduvan patterns with a master, 1.5 hours. From $49 per person."
+}
+}
+},
+{
+"slug": "toshkent-piyoda-ekskursiya",
+"kind": "walking",
+"city": {
+"uz": "Toshkent boʻylab piyoda ekskursiya",
+"ru": "Пешеходная экскурсия по Ташкенту",
+"en": "Tashkent walking tour"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/excursions/exc-metro.jpg",
+"eyebrow": {
+"uz": "Piyoda ekskursiya · Toshkent",
+"ru": "Пешеходная экскурсия · Ташкент",
+"en": "Walking tour · Tashkent"
+},
+"title": {
+"uz": "Toshkent boʻylab",
+"ru": "Пешеходная экскурсия:",
+"en": "Tashkent walking tour:"
+},
+"accent": {
+"uz": "piyoda: metro, Chorsu, Hazrati Imom.",
+"ru": "метро, Чорсу, Хазрати Имам.",
+"en": "metro, Chorsu, Hazrati Imam."
+},
+"answer": {
+"uz": "4 soatlik piyoda ekskursiya gid bilan: Hazrati Imom majmuasi, Chorsu bozori, Koʻkaldosh madrasasi va Toshkent metrosining eng chiroyli bekatlari. Mashina kerak emas — uchrashuv joyiga oʻzingiz kelasiz. Narxi — kishi boshiga $17 dan.",
+"ru": "Пешеходная экскурсия с гидом на 4 часа: комплекс Хазрати Имам, базар Чорсу, медресе Кукельдаш и самые красивые станции Ташкентского метро. Машина не нужна — приходите к месту встречи сами. Цена — от $17 с человека.",
+"en": "A 4-hour walking tour with a guide: the Hazrati Imam complex, Chorsu Bazaar, Kukeldash Madrasah and the most beautiful stations of the Tashkent metro. No car needed — just come to the meeting point. From $17 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$17",
+"ru": "$17",
+"en": "$17"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "4 soat",
+"ru": "4 ч",
+"en": "4 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"priceUsd": "17",
+"program": [
+{
+"t": {
+"uz": "Hazrati Imom majmuasi",
+"ru": "Комплекс Хазрати Имам",
+"en": "Hazrati Imam complex"
+},
+"d": {
+"uz": "Baroqxon madrasasi, Tillashayx masjidi va Usmon Qurʼoni.",
+"ru": "Медресе Барак-хана, мечеть Тилля-Шейх и Коран Усмана.",
+"en": "Barak-Khan Madrasah, Tilla-Sheikh Mosque and the Quran of Uthman."
+}
+},
+{
+"t": {
+"uz": "Koʻkaldosh madrasasi",
+"ru": "Медресе Кукельдаш",
+"en": "Kukeldash Madrasah"
+},
+"d": {
+"uz": "XVI asrda qurilgan madrasa.",
+"ru": "Медресе XVI века.",
+"en": "A 16th-century madrasah."
+}
+},
+{
+"t": {
+"uz": "Chorsu bozori",
+"ru": "Базар Чорсу",
+"en": "Chorsu Bazaar"
+},
+"d": {
+"uz": "Koʻk gumbaz ostidagi shaharning eng qadimiy bozori.",
+"ru": "Старейший рынок города под голубым куполом.",
+"en": "The city’s oldest market under its blue dome."
+}
+},
+{
+"t": {
+"uz": "Toshkent metrosi",
+"ru": "Ташкентское метро",
+"en": "Tashkent metro"
+},
+"d": {
+"uz": "Kosmonavtlar, Alisher Navoiy va boshqa chiroyli bekatlar.",
+"ru": "Станции Космонавтлар, Алишер Навои и другие.",
+"en": "Kosmonavtlar, Alisher Navoi and other stations."
+}
+}
+],
+"included": [
+{
+"uz": "Butun ekskursiya davomida gid",
+"ru": "Гид на всю экскурсию",
+"en": "Guide for the whole tour"
+},
+{
+"uz": "13 tilda gid",
+"ru": "Гид на 13 языках",
+"en": "Guides in 13 languages"
+}
+],
+"notIncluded": [
+{
+"uz": "Metro chiptasi",
+"ru": "Билеты на метро",
+"en": "Metro tickets"
+},
+{
+"uz": "Ovqat",
+"ru": "Еда",
+"en": "Food"
+},
+{
+"uz": "Mehmonxonadan olib kelish va olib ketish",
+"ru": "Трансфер из отеля и обратно",
+"en": "Hotel transfers"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $17 dan.",
+"ru": "От $17 с человека.",
+"en": "From $17 per person."
+}
+},
+{
+"q": {
+"uz": "Qayerda uchrashamiz?",
+"ru": "Где встречаемся?",
+"en": "Where do we meet?"
+},
+"a": {
+"uz": "Uchrashuv joyini bron tasdiqlangandan keyin yuboramiz.",
+"ru": "Место встречи пришлём после подтверждения брони.",
+"en": "We send the meeting point once the booking is confirmed."
+}
+},
+{
+"q": {
+"uz": "Gid qaysi tilda gapiradi?",
+"ru": "На каком языке гид?",
+"en": "Which languages does the guide speak?"
+},
+"a": {
+"uz": "13 tilda gidlar bor.",
+"ru": "У нас гиды на 13 языках.",
+"en": "We have guides in 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/plov-master-class-tashkent",
+"label": {
+"uz": "Toshkentda palov master-klassi",
+"ru": "Мастер-класс по плову в Ташкенте",
+"en": "Plov master class in Tashkent"
+}
+},
+{
+"to": "/ekskursiyalar/toshkent",
+"label": {
+"uz": "Toshkent boʻylab bir kunlik ekskursiya",
+"ru": "Экскурсия по Ташкенту на один день",
+"en": "Tashkent city excursion"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Toshkent boʻylab piyoda ekskursiya kerak.",
+"ru": "Здравствуйте! Интересует пешеходная экскурсия по Ташкенту.",
+"en": "Hello! I’m interested in the Tashkent walking tour."
+},
+"meta": {
+"uz": {
+"title": "Toshkent boʻylab piyoda ekskursiya — $17 dan",
+"description": "Gid bilan 4 soat: Hazrati Imom, Koʻkaldosh, Chorsu va Toshkent metrosi. Kishi boshiga $17 dan."
+},
+"ru": {
+"title": "Пешеходная экскурсия по Ташкенту — от $17",
+"description": "4 часа с гидом: Хазрати Имам, Кукельдаш, Чорсу и Ташкентское метро. От $17 с человека."
+},
+"en": {
+"title": "Tashkent Walking Tour — from $17 | Madina Central Asia",
+"description": "4 hours with a guide: Hazrati Imam, Kukeldash, Chorsu and the Tashkent metro. From $17 per person."
+}
+}
+},
+{
+"slug": "toshkent-chorsu-va-palov",
+"kind": "experience",
+"city": {
+"uz": "Chorsu bozori va palov master-klassi",
+"ru": "Базар Чорсу и мастер-класс по плову",
+"en": "Chorsu Bazaar & plov cooking class"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/experiences/village-plov.jpg",
+"credit": "Приготовление узбекского плова — Игорь Улитин, Wikimedia Commons, CC BY-SA 4.0",
+"eyebrow": {
+"uz": "Taassurot · Toshkent",
+"ru": "Впечатление · Ташкент",
+"en": "Experience · Tashkent"
+},
+"title": {
+"uz": "Chorsu bozori",
+"ru": "Базар Чорсу",
+"en": "Chorsu Bazaar"
+},
+"accent": {
+"uz": "va palov master-klassi.",
+"ru": "и мастер-класс по плову.",
+"en": "& plov cooking class."
+},
+"answer": {
+"uz": "Eski Toshkentda yarim kun: gid bilan koʻk gumbaz ostidagi Chorsu bozorida sayr qilasiz, non va quruq mevalarni tatib koʻrasiz, keyin oshpaz bilan qozonda palov damlaysiz. Palov bilan birga — birinchi taom, salatlar, quruq mevalar, mavsumiy meva va sabzavotlar. Hammasi halol. Narxi — kishi boshiga $59 dan.",
+"ru": "Полдня в старом Ташкенте: с гидом гуляете по базару Чорсу под голубым куполом, пробуете лепёшки и сухофрукты, затем готовите плов в казане с поваром. К плову — первое блюдо, салаты, сухофрукты, сезонные фрукты и овощи. Всё халяль. Цена — от $59 с человека.",
+"en": "Half a day in old Tashkent: walk through Chorsu Bazaar under its blue dome with a guide, taste bread and dried fruit, then cook plov in a kazan with a chef. The plov comes with a first course, salads, dried fruit, seasonal fruit and vegetables. Everything is halal. From $59 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$59",
+"ru": "$59",
+"en": "$59"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "4 soat",
+"ru": "4 ч",
+"en": "4 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"priceUsd": "59",
+"program": [
+{
+"t": {
+"uz": "Chorsu bozori",
+"ru": "Базар Чорсу",
+"en": "Chorsu Bazaar"
+},
+"d": {
+"uz": "Gid bilan sayr, non, quruq mevalar va ziravorlar.",
+"ru": "Прогулка с гидом, лепёшки, сухофрукты, специи.",
+"en": "A guided walk, bread, dried fruit and spices."
+}
+},
+{
+"t": {
+"uz": "Zirvak",
+"ru": "Зирвак",
+"en": "Zirvak"
+},
+"d": {
+"uz": "Goʻsht, piyoz va sabzi — palovning asosi.",
+"ru": "Мясо, лук и морковь, основа плова.",
+"en": "Meat, onion and carrot — the base of plov."
+}
+},
+{
+"t": {
+"uz": "Qozonda palov",
+"ru": "Плов в казане",
+"en": "Plov in a kazan"
+},
+"d": {
+"uz": "Guruch solish va damlash sirlari.",
+"ru": "Секреты закладки риса и томления.",
+"en": "The secrets of adding the rice and steaming."
+}
+},
+{
+"t": {
+"uz": "Dasturxon",
+"ru": "Дастархан",
+"en": "Dastarkhan"
+},
+"d": {
+"uz": "Palov bilan tushlik, birinchi taom, salatlar, mevalar va choy.",
+"ru": "Обед пловом, первое блюдо, салаты, фрукты и чай.",
+"en": "Plov lunch, a first course, salads, fruit and tea."
+}
+}
+],
+"included": [
+{
+"uz": "Chorsuda gid",
+"ru": "Гид на Чорсу",
+"en": "Guide at Chorsu"
+},
+{
+"uz": "Oshpaz bilan master-klass",
+"ru": "Мастер-класс с поваром",
+"en": "Class with a chef"
+},
+{
+"uz": "Masalliqlar (halol)",
+"ru": "Продукты (халяль)",
+"en": "Ingredients (halal)"
+},
+{
+"uz": "Tushlik: palov, birinchi taom, salatlar, quruq mevalar, mavsumiy meva va sabzavotlar",
+"ru": "Обед: плов, первое блюдо, салаты, сухофрукты, сезонные фрукты и овощи",
+"en": "Lunch: plov, a first course, salads, dried fruit, seasonal fruit and vegetables"
+},
+{
+"uz": "Choy",
+"ru": "Чай",
+"en": "Tea"
+}
+],
+"notIncluded": [
+{
+"uz": "Mehmonxonadan transfer — soʻrov boʻyicha",
+"ru": "Трансфер из отеля — по запросу",
+"en": "Hotel transfer — on request"
+},
+{
+"uz": "Bozordagi xaridlar",
+"ru": "Покупки на базаре",
+"en": "Bazaar purchases"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $59 dan.",
+"ru": "От $59 с человека.",
+"en": "From $59 per person."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке?",
+"en": "In which language?"
+},
+"a": {
+"uz": "13 tildan birida gid yoki tarjimon beramiz.",
+"ru": "Дадим гида или переводчика на одном из 13 языков.",
+"en": "We provide a guide or interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/plov-master-class-tashkent",
+"label": {
+"uz": "Toshkentda palov master-klassi",
+"ru": "Мастер-класс по плову в Ташкенте",
+"en": "Plov master class in Tashkent"
+}
+},
+{
+"to": "/ekskursiyalar/toshkent",
+"label": {
+"uz": "Toshkent boʻylab ekskursiya",
+"ru": "Экскурсия по Ташкенту",
+"en": "Tashkent city excursion"
+}
+},
+{
+"to": "/ekskursiyalar",
+"label": {
+"uz": "Barcha ekskursiya va taassurotlar",
+"ru": "Все экскурсии и впечатления",
+"en": "All excursions and experiences"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Toshkentda Chorsu va palov master-klassi qiziqtiryapti.",
+"ru": "Здравствуйте! Интересует Чорсу и мастер-класс по плову в Ташкенте.",
+"en": "Hello! I’m interested in Chorsu and the plov cooking class in Tashkent."
+},
+"meta": {
+"uz": {
+"title": "Chorsu bozori va palov master-klassi — $59 dan",
+"description": "Chorsu bozorida gid bilan sayr va oshpaz bilan qozonda palov, 4 soat. Halol tushlik va choy. Kishi boshiga $59 dan."
+},
+"ru": {
+"title": "Базар Чорсу и мастер-класс по плову — от $59",
+"description": "Базар Чорсу с гидом и плов в казане с поваром, 4 часа. Халяльный обед и чай. От $59 с человека."
+},
+"en": {
+"title": "Chorsu Bazaar & plov cooking class — from $59",
+"description": "Chorsu Bazaar with a guide and plov in a kazan with a chef, 4 hours. Halal lunch and tea. From $59 per person."
+}
+}
+},
+{
+"slug": "buxoro-gastro-tur",
+"kind": "experience",
+"city": {
+"uz": "Buxoro bo‘ylab gastro-tur",
+"ru": "Гастротур по Бухаре",
+"en": "Bukhara food tour"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/guides/guide-bukhara-1-day.jpg",
+"credit": "",
+"eyebrow": {
+"uz": "Taassurot · Buxoro",
+"ru": "Впечатление · Бухара",
+"en": "Experience · Bukhara"
+},
+"title": {
+"uz": "Buxoro boʻylab",
+"ru": "Гастротур",
+"en": "Bukhara"
+},
+"accent": {
+"uz": "gastro-tur.",
+"ru": "по Бухаре.",
+"en": "food tour."
+},
+"answer": {
+"uz": "Gid bilan eski Buxoro boʻylab piyoda sayr qilib, yoʻl-yoʻlakay asosiy taomlarni tatib koʻrasiz: tandirdan chiqqan issiq non, choyxonada Buxoro palovi va Labi Hovuz yonida shirinliklar bilan choy. Taom va sayr bir turda, mashinasiz. Hammasi halol. Narxi — kishi boshiga $44 dan.",
+"ru": "Пешком по старой Бухаре с гидом и по пути пробуете главное: горячую лепёшку из тандыра, бухарский плов в чайхане и чай со сладостями у Ляби-Хауза. Еда и прогулка в одном туре, без машины. Всё халяль. Цена — от $44 с человека.",
+"en": "Walk through old Bukhara with a guide and taste the highlights along the way: hot bread from a tandoor, Bukhara plov in a teahouse and tea with sweets by Lyabi-Hauz. Food and a walk in one tour, without a car. Everything is halal. From $44 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$44",
+"ru": "$44",
+"en": "$44"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "4 soat",
+"ru": "4 ч",
+"en": "4 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"priceUsd": "44",
+"program": [
+{
+"t": {
+"uz": "Labi Hovuz",
+"ru": "Ляби-Хауз",
+"en": "Lyabi-Hauz"
+},
+"d": {
+"uz": "Eski shahar markazida gid bilan uchrashuv.",
+"ru": "Встреча с гидом в центре старого города.",
+"en": "Meet your guide in the centre of the old town."
+}
+},
+{
+"t": {
+"uz": "Tandir",
+"ru": "Тандыр",
+"en": "Tandoor"
+},
+"d": {
+"uz": "Tandirdan chiqqan issiq non.",
+"ru": "Горячая лепёшка прямо из печи.",
+"en": "Hot bread straight from the oven."
+}
+},
+{
+"t": {
+"uz": "Savdo gumbazlari",
+"ru": "Торговые купола",
+"en": "Trading domes"
+},
+"d": {
+"uz": "Qadimiy savdo rastalari boʻylab sayr.",
+"ru": "Прогулка по старым торговым рядам.",
+"en": "Walk through the old trading arcades."
+}
+},
+{
+"t": {
+"uz": "Choyxona",
+"ru": "Чайхана",
+"en": "Teahouse"
+},
+"d": {
+"uz": "Buxoro palovi bilan tushlik.",
+"ru": "Обед бухарским пловом.",
+"en": "Bukhara plov for lunch."
+}
+},
+{
+"t": {
+"uz": "Choy va shirinliklar",
+"ru": "Чай и сладости",
+"en": "Tea and sweets"
+},
+"d": {
+"uz": "Labi Hovuz yonida shirinliklar bilan choy.",
+"ru": "Чай со сладостями у Ляби-Хауза.",
+"en": "Tea with sweets by Lyabi-Hauz."
+}
+}
+],
+"included": [
+{
+"uz": "Butun sayr davomida gid",
+"ru": "Гид на всю прогулку",
+"en": "Guide for the entire walk"
+},
+{
+"uz": "Dastur boʻyicha degustatsiyalar",
+"ru": "Дегустации по программе",
+"en": "Tastings on the programme"
+},
+{
+"uz": "Palov bilan tushlik",
+"ru": "Обед пловом",
+"en": "Plov lunch"
+},
+{
+"uz": "Choy va shirinliklar",
+"ru": "Чай и сладости",
+"en": "Tea and sweets"
+}
+],
+"notIncluded": [
+{
+"uz": "Muzeylarga kirish chiptalari",
+"ru": "Входные билеты в музеи",
+"en": "Museum entrance tickets"
+},
+{
+"uz": "Mehmonxonadan transfer — soʻrov boʻyicha",
+"ru": "Трансфер из отеля — по запросу",
+"en": "Hotel transfer — on request"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $44 dan.",
+"ru": "От $44 с человека.",
+"en": "From $44 per person."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке?",
+"en": "In which language?"
+},
+"a": {
+"uz": "13 tildan birida gid yoki tarjimon beramiz.",
+"ru": "Дадим гида или переводчика на одном из 13 языков.",
+"en": "We provide a guide or interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/plov-master-class-bukhara",
+"label": {
+"uz": "Buxoroda palov master-klassi",
+"ru": "Мастер-класс по плову в Бухаре",
+"en": "Plov master class in Bukhara"
+}
+},
+{
+"to": "/ekskursiyalar/buxoro",
+"label": {
+"uz": "Buxoro boʻylab ekskursiya",
+"ru": "Экскурсия по Бухаре",
+"en": "Bukhara old-town excursion"
+}
+},
+{
+"to": "/ekskursiyalar",
+"label": {
+"uz": "Barcha ekskursiya va taassurotlar",
+"ru": "Все экскурсии и впечатления",
+"en": "All excursions and experiences"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Buxoro boʻylab gastro-tur qiziqtiryapti.",
+"ru": "Здравствуйте! Интересует гастротур по Бухаре.",
+"en": "Hello! I’m interested in the Bukhara food tour."
+},
+"meta": {
+"uz": {
+"title": "Buxoro bo‘ylab gastro-tur — $44 dan | Madina Central Asia",
+"description": "Eski Buxoroda gid bilan piyoda gastro-tur: tandir noni, Buxoro palovi, choy va shirinliklar. 4 soat, halol, $44 dan."
+},
+"ru": {
+"title": "Гастротур по Бухаре — от $44 | Madina Central Asia",
+"description": "Пеший гастротур по старой Бухаре с гидом: лепёшка из тандыра, бухарский плов, чай и сладости. 4 часа, халяль, от $44."
+},
+"en": {
+"title": "Bukhara food tour — from $44 | Madina Central Asia",
+"description": "A guided walking food tour of old Bukhara: tandoor bread, Bukhara plov, tea and sweets. 4 hours, halal, from $44."
+}
+}
+},
+{
+"slug": "samarqand-non-master-klassi",
+"kind": "experience",
+"city": {
+"uz": "Samarqand noni master-klassi",
+"ru": "Мастер-класс по самаркандской лепёшке",
+"en": "Samarkand bread baking class"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/experiences/samarkand-bread.jpg",
+"credit": "Samarkand naan at Siyob Bazaar — Wikimedia Commons, CC BY-SA 3.0",
+"eyebrow": {
+"uz": "Taassurot · Samarqand",
+"ru": "Впечатление · Самарканд",
+"en": "Experience · Samarkand"
+},
+"title": {
+"uz": "Samarqand nonini",
+"ru": "Испеките самаркандскую",
+"en": "Bake Samarkand bread"
+},
+"accent": {
+"uz": "oʻzingiz yoping.",
+"ru": "лепёшку сами.",
+"en": "yourself."
+},
+"answer": {
+"uz": "Samarqand noni — Oʻzbekistonning eng mashhur noni: katta, qalin va uzoq vaqt qotmaydi. 2 soatlik master-klassda novvoy bilan xamirga shakl berasiz, chekich bilan naqsh bosasiz va nonni tandirga yopasiz. Yopgan noningizni olib ketasiz. Narxi — kishi boshiga $25 dan.",
+"ru": "Самаркандская лепёшка — самая знаменитая в Узбекистане: большая, плотная и долго не черствеет. На мастер-классе за 2 часа вы с пекарем формируете лепёшку, ставите узор чекичем и печёте её в тандыре. Свою лепёшку забираете с собой. Цена — от $25 с человека.",
+"en": "Samarkand bread is Uzbekistan’s most famous loaf: big, dense and slow to go stale. In a 2-hour class you shape the dough with a baker, stamp the pattern with a chekich and bake it in a tandoor. You take your bread with you. From $25 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$25",
+"ru": "$25",
+"en": "$25"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "2 soat",
+"ru": "2 ч",
+"en": "2 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"priceUsd": "25",
+"program": [
+{
+"t": {
+"uz": "Novvoyxona",
+"ru": "Пекарня",
+"en": "The bakery"
+},
+"d": {
+"uz": "Samarqand noni nega mashhur ekanini bilib olasiz.",
+"ru": "Узнаёте, чем знаменита самаркандская лепёшка.",
+"en": "Find out why Samarkand bread is so famous."
+}
+},
+{
+"t": {
+"uz": "Xamir va chekich",
+"ru": "Тесто и чекич",
+"en": "Dough and chekich"
+},
+"d": {
+"uz": "Xamirga shakl berib, chekich bilan naqsh bosasiz.",
+"ru": "Формируете лепёшку и ставите узор чекичем.",
+"en": "Shape the loaf and stamp its pattern with a chekich."
+}
+},
+{
+"t": {
+"uz": "Tandir",
+"ru": "Тандыр",
+"en": "The tandoor"
+},
+"d": {
+"uz": "Nonni tandirga yopasiz va issiq holda olasiz.",
+"ru": "Лепите лепёшку в тандыр и достаёте горячей.",
+"en": "Slap the bread into the tandoor and take it out hot."
+}
+},
+{
+"t": {
+"uz": "Choy",
+"ru": "Чай",
+"en": "Tea"
+},
+"d": {
+"uz": "Issiq non bilan choy.",
+"ru": "Чай с горячей лепёшкой.",
+"en": "Tea with hot bread."
+}
+}
+],
+"included": [
+{
+"uz": "Novvoy bilan master-klass",
+"ru": "Мастер-класс с пекарем",
+"en": "Class with a baker"
+},
+{
+"uz": "Barcha masalliqlar",
+"ru": "Все ингредиенты",
+"en": "All ingredients"
+},
+{
+"uz": "Yopgan noningiz sizda qoladi",
+"ru": "Испечённая лепёшка — ваша",
+"en": "The bread you bake is yours"
+},
+{
+"uz": "Choy",
+"ru": "Чай",
+"en": "Tea"
+}
+],
+"notIncluded": [
+{
+"uz": "Mehmonxonadan transfer — soʻrov boʻyicha",
+"ru": "Трансфер из отеля — по запросу",
+"en": "Hotel transfer — on request"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $25 dan.",
+"ru": "От $25 с человека.",
+"en": "From $25 per person."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке?",
+"en": "In which language?"
+},
+"a": {
+"uz": "13 tildan birida gid yoki tarjimon beramiz.",
+"ru": "Дадим гида или переводчика на одном из 13 языков.",
+"en": "We provide a guide or interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/ekskursiyalar",
+"label": {
+"uz": "Barcha ekskursiya va taassurotlar",
+"ru": "Все экскурсии и впечатления",
+"en": "All excursions and experiences"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Samarqandda non master-klassi kerak.",
+"ru": "Здравствуйте! Интересует мастер-класс по лепёшке в Самарканде.",
+"en": "Hello! I’m interested in the bread class in Samarkand."
+},
+"meta": {
+"uz": {
+"title": "Samarqand noni master-klassi — $25 dan | Madina Central Asia",
+"description": "Samarqandda novvoy bilan tandirda non yoping, 2 soat. Noningiz sizda qoladi. Kishi boshiga $25 dan."
+},
+"ru": {
+"title": "Мастер-класс по самаркандской лепёшке — от $25",
+"description": "Испеките самаркандскую лепёшку в тандыре с пекарем, 2 часа. Лепёшка остаётся вам. От $25 с человека."
+},
+"en": {
+"title": "Samarkand bread baking class — from $25",
+"description": "Bake Samarkand bread in a tandoor with a baker, 2 hours. The bread is yours. From $25 per person."
+}
+}
+},
+{
+"slug": "samarqand-pichoq-yasash",
+"kind": "experience",
+"city": {
+"uz": "Oʻz pichogʻingizni yasang",
+"ru": "Кузнечный мастер-класс: свой нож",
+"en": "Forge your own knife"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/experiences/knife.jpg",
+"credit": "Museum-workshop of the history of blacksmith craft of Bukhara — Umid1108, Wikimedia Commons, CC BY-SA 4.0",
+"eyebrow": {
+"uz": "Taassurot · Samarqand",
+"ru": "Впечатление · Самарканд",
+"en": "Experience · Samarkand"
+},
+"title": {
+"uz": "Samarqandda",
+"ru": "Выкуйте свой нож",
+"en": "Forge your own knife"
+},
+"accent": {
+"uz": "oʻz pichogʻingizni yasang.",
+"ru": "в Самарканде.",
+"en": "in Samarkand."
+},
+"answer": {
+"uz": "Usta temirchi bilan 2,5 soat: temirni qizdirasiz, bolgʻa bilan shakl berasiz, charxlaysiz va oʻzbek pichogʻini oʻz qoʻlingiz bilan yasaysiz. Pichoq sizda esdalik boʻlib qoladi. Narxi — kishi boshiga $73 dan.",
+"ru": "2,5 часа с мастером-кузнецом: нагреваете металл, придаёте форму молотом, затачиваете и своими руками делаете узбекский нож. Нож остаётся вам на память. Цена — от $73 с человека.",
+"en": "2.5 hours with a master blacksmith: heat the steel, shape it with a hammer, sharpen it and make an Uzbek knife with your own hands. The knife is yours to keep. From $73 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$73",
+"ru": "$73",
+"en": "$73"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "2,5 soat",
+"ru": "2,5 ч",
+"en": "2.5 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"priceUsd": "73",
+"program": [
+{
+"t": {
+"uz": "Temirchilik ustaxonasi",
+"ru": "Кузница",
+"en": "The forge"
+},
+"d": {
+"uz": "Oʻzbek pichogʻi tarixi va uning turlari.",
+"ru": "История узбекского ножа и его виды.",
+"en": "The story of the Uzbek knife and its types."
+}
+},
+{
+"t": {
+"uz": "Olov va bolgʻa",
+"ru": "Огонь и молот",
+"en": "Fire and hammer"
+},
+"d": {
+"uz": "Usta yordamida temirni qizdirib, shakl berasiz.",
+"ru": "С мастером нагреваете металл и придаёте ему форму.",
+"en": "With the master you heat the steel and shape it."
+}
+},
+{
+"t": {
+"uz": "Charxlash",
+"ru": "Заточка",
+"en": "Sharpening"
+},
+"d": {
+"uz": "Tigʻni charxlab, pardozlaysiz.",
+"ru": "Затачиваете и доводите клинок.",
+"en": "You sharpen and finish the blade."
+}
+}
+],
+"included": [
+{
+"uz": "Usta temirchi bilan master-klass",
+"ru": "Мастер-класс с кузнецом",
+"en": "Class with a master blacksmith"
+},
+{
+"uz": "Barcha materiallar va asboblar",
+"ru": "Все материалы и инструменты",
+"en": "All materials and tools"
+},
+{
+"uz": "Himoya vositalari",
+"ru": "Защитная экипировка",
+"en": "Safety gear"
+},
+{
+"uz": "Yasagan pichogʻingiz",
+"ru": "Ваш нож",
+"en": "Your knife"
+}
+],
+"notIncluded": [
+{
+"uz": "Mehmonxonadan transfer — soʻrov boʻyicha",
+"ru": "Трансфер из отеля — по запросу",
+"en": "Hotel transfer — on request"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $73 dan.",
+"ru": "От $73 с человека.",
+"en": "From $73 per person."
+}
+},
+{
+"q": {
+"uz": "Pichoqni samolyotda olib ketsa boʻladimi?",
+"ru": "Можно ли везти нож в самолёте?",
+"en": "Can I take the knife on a plane?"
+},
+"a": {
+"uz": "Faqat bagajda: qoʻl yukida pichoq olib boʻlmaydi.",
+"ru": "Только в багаже: в ручной клади ножи провозить нельзя.",
+"en": "Only in checked luggage: knives are not allowed in hand luggage."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке?",
+"en": "In which language?"
+},
+"a": {
+"uz": "13 tildan birida gid yoki tarjimon beramiz.",
+"ru": "Дадим гида или переводчика на одном из 13 языков.",
+"en": "We provide a guide or interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/ekskursiyalar",
+"label": {
+"uz": "Barcha ekskursiya va taassurotlar",
+"ru": "Все экскурсии и впечатления",
+"en": "All excursions and experiences"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Samarqandda pichoq yasash master-klassi kerak.",
+"ru": "Здравствуйте! Интересует кузнечный мастер-класс в Самарканде.",
+"en": "Hello! I’m interested in the knife-making class in Samarkand."
+},
+"meta": {
+"uz": {
+"title": "Oʻz pichogʻingizni yasang — $73 dan | Madina Central Asia",
+"description": "Usta temirchi bilan 2,5 soatda oʻzbek pichogʻini yasang va olib keting. Kishi boshiga $73 dan."
+},
+"ru": {
+"title": "Кузнечный мастер-класс: свой нож — от $73",
+"description": "Выкуйте узбекский нож с мастером за 2,5 часа и заберите его с собой. От $73 с человека."
+},
+"en": {
+"title": "Forge your own knife — from $73 | Madina Central Asia",
+"description": "Forge an Uzbek knife with a master in 2.5 hours and take it home. From $73 per person."
+}
+}
+},
+{
+"slug": "konigil-qogoz-va-ipak-gilam",
+"kind": "experience",
+"city": {
+"uz": "Konigil: tut qogʻozi va ipak gilam",
+"ru": "Конигиль: бумага из шелковицы и ковры",
+"en": "Konigil: mulberry paper & silk carpets"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/experiences/konigil-paper.jpg",
+"credit": "Molí paperer Meros (Konigil, Samarcanda) — Enric, Wikimedia Commons, CC BY-SA 4.0",
+"eyebrow": {
+"uz": "Taassurot · Samarqand",
+"ru": "Впечатление · Самарканд",
+"en": "Experience · Samarkand"
+},
+"title": {
+"uz": "Tut poʻstlogʻidan qogʻoz",
+"ru": "Бумага из коры шелковицы",
+"en": "Paper from mulberry bark"
+},
+"accent": {
+"uz": "va ipak gilam.",
+"ru": "и шёлковые ковры.",
+"en": "and silk carpets."
+},
+"answer": {
+"uz": "Samarqand yonidagi Konigil qishlogʻida mashhur Samarqand qogʻozi bugun ham tut poʻstlogʻidan qoʻlda, suv tegirmonida tayyorlanadi. 2–2,5 soatda qogʻoz qanday tugʻilishini koʻrasiz va ipak gilam toʻqiladigan ustaxonaga kirasiz. Narxi — kishi boshiga $26 dan.",
+"ru": "В кишлаке Конигиль под Самаркандом знаменитую самаркандскую бумагу до сих пор делают вручную из коры шелковицы на водяной мельнице. За 2–2,5 часа вы увидите, как рождается бумага, и зайдёте в мастерскую шёлковых ковров. Цена — от $26 с человека.",
+"en": "In Konigil village near Samarkand, the famous Samarkand paper is still made by hand from mulberry bark at a water mill. In 2–2.5 hours you see how the paper is born and visit a silk carpet workshop. From $26 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$26",
+"ru": "$26",
+"en": "$26"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "2–2,5 soat",
+"ru": "2–2,5 ч",
+"en": "2–2.5 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"priceUsd": "26",
+"program": [
+{
+"t": {
+"uz": "Konigil va suv tegirmoni",
+"ru": "Конигиль и водяная мельница",
+"en": "Konigil and the water mill"
+},
+"d": {
+"uz": "Qadimiy usulda ishlaydigan tegirmon.",
+"ru": "Мельница, работающая по старинной технологии.",
+"en": "A mill that still works the old way."
+}
+},
+{
+"t": {
+"uz": "Poʻstloqdan varaqqacha",
+"ru": "От коры до листа",
+"en": "From bark to sheet"
+},
+"d": {
+"uz": "Tut poʻstlogʻi qanday qilib silliq qogʻozga aylanishini koʻrasiz.",
+"ru": "Смотрите, как кора шелковицы превращается в гладкий лист.",
+"en": "Watch mulberry bark turn into a smooth sheet."
+}
+},
+{
+"t": {
+"uz": "Ipak gilam",
+"ru": "Шёлковый ковёр",
+"en": "Silk carpets"
+},
+"d": {
+"uz": "Gilam toʻquvchilar ustaxonasi.",
+"ru": "Мастерская ковровщиц.",
+"en": "The carpet weavers’ workshop."
+}
+}
+],
+"included": [
+{
+"uz": "Gid",
+"ru": "Гид",
+"en": "Guide"
+},
+{
+"uz": "Ustaxonalarga kirish",
+"ru": "Вход в мастерские",
+"en": "Workshop entry"
+}
+],
+"notIncluded": [
+{
+"uz": "Mehmonxonadan transfer — soʻrov boʻyicha",
+"ru": "Трансфер из отеля — по запросу",
+"en": "Hotel transfer — on request"
+},
+{
+"uz": "Xaridlar",
+"ru": "Покупки",
+"en": "Shopping"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $26 dan.",
+"ru": "От $26 с человека.",
+"en": "From $26 per person."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке?",
+"en": "In which language?"
+},
+"a": {
+"uz": "13 tildan birida gid yoki tarjimon beramiz.",
+"ru": "Дадим гида или переводчика на одном из 13 языков.",
+"en": "We provide a guide or interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/ekskursiyalar",
+"label": {
+"uz": "Barcha ekskursiya va taassurotlar",
+"ru": "Все экскурсии и впечатления",
+"en": "All excursions and experiences"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Konigil va ipak gilam kerak.",
+"ru": "Здравствуйте! Интересует Конигиль и шёлковые ковры.",
+"en": "Hello! I’m interested in Konigil and the silk carpets."
+},
+"meta": {
+"uz": {
+"title": "Konigil: tut qogʻozi va ipak gilam — $26 dan",
+"description": "Konigilda tut poʻstlogʻidan Samarqand qogʻozi va ipak gilam ustaxonasi, 2–2,5 soat. Kishi boshiga $26 dan."
+},
+"ru": {
+"title": "Конигиль: бумага из шелковицы и ковры — от $26",
+"description": "Самаркандская бумага из коры шелковицы в Конигиле и мастерская шёлковых ковров, 2–2,5 часа. От $26 с человека."
+},
+"en": {
+"title": "Konigil: mulberry paper & silk carpets — from $26",
+"description": "Samarkand mulberry paper in Konigil and a silk carpet workshop, 2–2.5 hours. From $26 per person."
+}
+}
+},
+{
+"slug": "samarqand-qishloqda-palov",
+"kind": "experience",
+"city": {
+"uz": "Samarqand qishlogʻida palov",
+"ru": "Плов в кишлаке под Самаркандом",
+"en": "Village plov near Samarkand"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/experiences/village-plov.jpg",
+"credit": "Приготовление узбекского плова — Игорь Улитин, Wikimedia Commons, CC BY-SA 4.0",
+"eyebrow": {
+"uz": "Taassurot · Samarqand",
+"ru": "Впечатление · Самарканд",
+"en": "Experience · Samarkand"
+},
+"title": {
+"uz": "Qishloqda",
+"ru": "Плов в кишлаке",
+"en": "Cook plov in a village"
+},
+"accent": {
+"uz": "palov damlang.",
+"ru": "под Самаркандом.",
+"en": "near Samarkand."
+},
+"answer": {
+"uz": "5,5 soatlik kun: Samarqand yaqinidagi qishloqni aylanasiz, oila hovlisida qozonda palov damlaysiz va dasturxon atrofida oʻzingiz tayyorlagan palovni yeysiz. Hammasi halol. Narxi — kishi boshiga $48 dan.",
+"ru": "День на 5,5 часа: гуляете по кишлаку под Самаркандом, во дворе у семьи готовите плов в казане и едите его за дастарханом. Всё халяль. Цена — от $48 с человека.",
+"en": "A 5.5-hour day: walk a village near Samarkand, cook plov in a kazan in a family courtyard and eat it at the dastarkhan. Everything is halal. From $48 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$48",
+"ru": "$48",
+"en": "$48"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "5,5 soat",
+"ru": "5,5 ч",
+"en": "5.5 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"priceUsd": "48",
+"program": [
+{
+"t": {
+"uz": "Qishloq sayri",
+"ru": "Прогулка по кишлаку",
+"en": "Village walk"
+},
+"d": {
+"uz": "Bogʻlar, hovlilar va qishloq hayoti.",
+"ru": "Сады, дворы и жизнь кишлака.",
+"en": "Orchards, courtyards and village life."
+}
+},
+{
+"t": {
+"uz": "Zirvak",
+"ru": "Зирвак",
+"en": "Zirvak"
+},
+"d": {
+"uz": "Goʻsht, piyoz va sabzi — palovning asosi.",
+"ru": "Мясо, лук и морковь — основа плова.",
+"en": "Meat, onion and carrot — the base of plov."
+}
+},
+{
+"t": {
+"uz": "Qozonda palov",
+"ru": "Плов в казане",
+"en": "Plov in a kazan"
+},
+"d": {
+"uz": "Guruch solish va damlash sirlari.",
+"ru": "Секреты закладки риса и томления.",
+"en": "The secrets of adding the rice and steaming."
+}
+},
+{
+"t": {
+"uz": "Oila dasturxoni",
+"ru": "Семейный дастархан",
+"en": "Family dastarkhan"
+},
+"d": {
+"uz": "Oʻzingiz damlagan palov bilan tushlik.",
+"ru": "Обед пловом, который приготовили сами.",
+"en": "Lunch with the plov you cooked."
+}
+}
+],
+"included": [
+{
+"uz": "Oila bilan master-klass",
+"ru": "Мастер-класс с семьёй",
+"en": "Class with a family"
+},
+{
+"uz": "Masalliqlar (halol)",
+"ru": "Продукты (халяль)",
+"en": "Ingredients (halal)"
+},
+{
+"uz": "Tushlik va choy",
+"ru": "Обед и чай",
+"en": "Lunch and tea"
+}
+],
+"notIncluded": [
+{
+"uz": "Mehmonxonadan transfer — soʻrov boʻyicha",
+"ru": "Трансфер из отеля — по запросу",
+"en": "Hotel transfer — on request"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $48 dan.",
+"ru": "От $48 с человека.",
+"en": "From $48 per person."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке?",
+"en": "In which language?"
+},
+"a": {
+"uz": "13 tildan birida gid yoki tarjimon beramiz.",
+"ru": "Дадим гида или переводчика на одном из 13 языков.",
+"en": "We provide a guide or interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/ekskursiyalar",
+"label": {
+"uz": "Barcha ekskursiya va taassurotlar",
+"ru": "Все экскурсии и впечатления",
+"en": "All excursions and experiences"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Samarqand qishlogʻida palov kerak.",
+"ru": "Здравствуйте! Интересует плов в кишлаке под Самаркандом.",
+"en": "Hello! I’m interested in the village plov near Samarkand."
+},
+"meta": {
+"uz": {
+"title": "Samarqand qishlogʻida palov — $48 dan | Madina Central Asia",
+"description": "Samarqand qishlogʻida oila bilan qozonda palov damlang va tushlik qiling, 5,5 soat. Halol. $48 dan."
+},
+"ru": {
+"title": "Плов в кишлаке под Самаркандом — от $48",
+"description": "Приготовьте плов в казане с семьёй в кишлаке под Самаркандом и пообедайте, 5,5 часа. Халяль. От $48."
+},
+"en": {
+"title": "Village plov near Samarkand — from $48 | Madina Central Asia",
+"description": "Cook plov in a kazan with a village family near Samarkand and have lunch, 5.5 hours. Halal. From $48."
+}
+}
+},
+{
+"slug": "buxoro-suzani-master-klassi",
+"kind": "experience",
+"city": {
+"uz": "Buxoroda soʻzana master-klassi",
+"ru": "Мастер-класс по сюзане в Бухаре",
+"en": "Suzani class in Bukhara"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/experiences/bukhara-suzani.jpg",
+"credit": "Suzani (detail), probably Bukhara, 1800s — Daderot, Wikimedia Commons, public domain",
+"eyebrow": {
+"uz": "Taassurot · Buxoro",
+"ru": "Впечатление · Бухара",
+"en": "Experience · Bukhara"
+},
+"title": {
+"uz": "Buxoroda",
+"ru": "Сюзане",
+"en": "Suzani embroidery"
+},
+"accent": {
+"uz": "soʻzana tiking.",
+"ru": "в Бухаре.",
+"en": "in Bukhara."
+},
+"answer": {
+"uz": "Buxoro soʻzanalari dunyo muzeylarida saqlanadi. 2,5 soatlik master-klassda usta ayol bilan naqshlarning maʼnosini bilib olasiz va kichik buyum tikasiz — u sizda qoladi. Narxi — kishi boshiga $69 dan.",
+"ru": "Бухарские сюзане хранятся в музеях мира. На мастер-классе за 2,5 часа вы с мастерицей узнаёте смысл узоров и вышиваете небольшую вещь — она остаётся вам. Цена — от $69 с человека.",
+"en": "Bukhara suzanis are kept in museums around the world. In a 2.5-hour class you learn the meaning of the patterns with an artisan and embroider a small piece to keep. From $69 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$69",
+"ru": "$69",
+"en": "$69"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "2,5 soat",
+"ru": "2,5 ч",
+"en": "2.5 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"priceUsd": "69",
+"program": [
+{
+"t": {
+"uz": "Naqshlar tili",
+"ru": "Язык узоров",
+"en": "The language of patterns"
+},
+"d": {
+"uz": "Anor, gul va oy naqshlari nimani anglatadi.",
+"ru": "Что означают гранаты, цветы и луны.",
+"en": "What pomegranates, flowers and moons mean."
+}
+},
+{
+"t": {
+"uz": "Tikish",
+"ru": "Вышивка",
+"en": "Embroidery"
+},
+"d": {
+"uz": "Usta yordamida oʻz buyumingizni tikasiz.",
+"ru": "С мастерицей вышиваете свою вещь.",
+"en": "You embroider your own piece with the artisan."
+}
+},
+{
+"t": {
+"uz": "Choy",
+"ru": "Чай",
+"en": "Tea"
+},
+"d": {
+"uz": "Ustaxonada choy va suhbat.",
+"ru": "Чай и беседа в мастерской.",
+"en": "Tea and conversation in the workshop."
+}
+}
+],
+"included": [
+{
+"uz": "Usta bilan master-klass",
+"ru": "Мастер-класс с мастерицей",
+"en": "Class with an artisan"
+},
+{
+"uz": "Mato, ip va igna",
+"ru": "Ткань, нитки и игла",
+"en": "Fabric, thread and needle"
+},
+{
+"uz": "Tikkan buyumingiz",
+"ru": "Ваша вышивка",
+"en": "Your embroidered piece"
+},
+{
+"uz": "Choy",
+"ru": "Чай",
+"en": "Tea"
+}
+],
+"notIncluded": [
+{
+"uz": "Mehmonxonadan transfer — soʻrov boʻyicha",
+"ru": "Трансфер из отеля — по запросу",
+"en": "Hotel transfer — on request"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $69 dan.",
+"ru": "От $69 с человека.",
+"en": "From $69 per person."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке?",
+"en": "In which language?"
+},
+"a": {
+"uz": "13 tildan birida gid yoki tarjimon beramiz.",
+"ru": "Дадим гида или переводчика на одном из 13 языков.",
+"en": "We provide a guide or interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/ekskursiyalar",
+"label": {
+"uz": "Barcha ekskursiya va taassurotlar",
+"ru": "Все экскурсии и впечатления",
+"en": "All excursions and experiences"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Buxoroda soʻzana master-klassi kerak.",
+"ru": "Здравствуйте! Интересует мастер-класс по сюзане в Бухаре.",
+"en": "Hello! I’m interested in the suzani class in Bukhara."
+},
+"meta": {
+"uz": {
+"title": "Buxoroda soʻzana master-klassi — $69 dan",
+"description": "Buxoroda usta bilan soʻzana tiking, 2,5 soat. Buyumingiz sizda qoladi. Kishi boshiga $69 dan."
+},
+"ru": {
+"title": "Мастер-класс по сюзане в Бухаре — от $69",
+"description": "Вышейте сюзане с мастерицей в Бухаре, 2,5 часа. Вышивка остаётся вам. От $69 с человека."
+},
+"en": {
+"title": "Suzani class in Bukhara — from $69 | Madina Central Asia",
+"description": "Embroider a suzani with an artisan in Bukhara, 2.5 hours. The piece is yours. From $69 per person."
+}
+}
+},
+{
+"slug": "buxoro-folklor-shou",
+"kind": "experience",
+"city": {
+"uz": "Nodir Devonbegida folklor shou",
+"ru": "Фольклорное шоу в Надир-Диван-Беги",
+"en": "Folklore show at Nadir Divan-Begi"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/experiences/bukhara-show.jpg",
+"credit": "Madrasah of Nadir Devanbegi, Bukhara — Umid1108, Wikimedia Commons, CC BY-SA 4.0",
+"eyebrow": {
+"uz": "Taassurot · Buxoro",
+"ru": "Впечатление · Бухара",
+"en": "Experience · Bukhara"
+},
+"title": {
+"uz": "Buxoroda",
+"ru": "Фольклорное шоу",
+"en": "Folklore & fashion show"
+},
+"accent": {
+"uz": "folklor va liboslar shousi.",
+"ru": "и показ мод в Бухаре.",
+"en": "in Bukhara."
+},
+"answer": {
+"uz": "Labi Hovuz yonidagi XVII asr Nodir Devonbegi madrasasi hovlisida 1 soatlik kechki shou: Fargʻona, Xorazm va Buxoro raqslari, jonli musiqa va oʻzbek liboslari namoyishi. Shou bahordan kuzgacha, mavsumda oʻtadi. Narxi — kishi boshiga $45 dan, kechki ovqat bilan — $59 dan.",
+"ru": "Вечернее шоу на 1 час во дворе медресе Надир-Диван-Беги XVII века у Ляби-Хауза: танцы Ферганы, Хорезма и Бухары, живая музыка и показ узбекской одежды. Шоу идёт в сезон, с весны до осени. Цена — от $45 с человека, с ужином — от $59.",
+"en": "A 1-hour evening show in the courtyard of the 17th-century Nadir Divan-Begi Madrasah by Lyabi Hauz: dances of Fergana, Khorezm and Bukhara, live music and a show of Uzbek clothing. It runs in season, from spring to autumn. From $45 per person, from $59 with dinner."
+},
+"facts": [
+{
+"n": {
+"uz": "$45",
+"ru": "$45",
+"en": "$45"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "1 soat",
+"ru": "1 ч",
+"en": "1 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"priceUsd": "45",
+"program": [
+{
+"t": {
+"uz": "Madrasa hovlisi",
+"ru": "Двор медресе",
+"en": "The madrasah courtyard"
+},
+"d": {
+"uz": "Darvozasida afsonaviy Semurgʻ qushlari tasvirlangan madrasa.",
+"ru": "Медресе с легендарными птицами Симург на портале.",
+"en": "A madrasah with the legendary Simurgh birds on its portal."
+}
+},
+{
+"t": {
+"uz": "Raqslar",
+"ru": "Танцы",
+"en": "Dances"
+},
+"d": {
+"uz": "Turli viloyatlarning raqslari jonli musiqa ostida.",
+"ru": "Танцы разных регионов под живую музыку.",
+"en": "Dances from different regions to live music."
+}
+},
+{
+"t": {
+"uz": "Liboslar",
+"ru": "Наряды",
+"en": "Fashion"
+},
+"d": {
+"uz": "Oʻzbek dizaynerlari liboslari namoyishi.",
+"ru": "Показ одежды узбекских дизайнеров.",
+"en": "A show of Uzbek designers’ clothing."
+}
+}
+],
+"included": [
+{
+"uz": "Shou chiptasi",
+"ru": "Билет на шоу",
+"en": "Show ticket"
+},
+{
+"uz": "Joyni oldindan band qilish",
+"ru": "Бронь места заранее",
+"en": "Advance seat booking"
+}
+],
+"notIncluded": [
+{
+"uz": "Kechki ovqat — $59 dan variantda",
+"ru": "Ужин — в варианте от $59",
+"en": "Dinner — in the from-$59 option"
+},
+{
+"uz": "Mehmonxonadan transfer — soʻrov boʻyicha",
+"ru": "Трансфер из отеля — по запросу",
+"en": "Hotel transfer — on request"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $45 dan.",
+"ru": "От $45 с человека.",
+"en": "From $45 per person."
+}
+},
+{
+"q": {
+"uz": "Shou qachon oʻtadi?",
+"ru": "Когда проходит шоу?",
+"en": "When is the show on?"
+},
+"a": {
+"uz": "Turistik mavsumda, bahordan kuzgacha, kechqurun. Sanani bron vaqtida tasdiqlaymiz.",
+"ru": "В туристический сезон, с весны до осени, вечером. Дату подтвердим при брони.",
+"en": "In the tourist season, spring to autumn, in the evening. We confirm the date when you book."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке?",
+"en": "In which language?"
+},
+"a": {
+"uz": "13 tildan birida gid yoki tarjimon beramiz.",
+"ru": "Дадим гида или переводчика на одном из 13 языков.",
+"en": "We provide a guide or interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/ekskursiyalar",
+"label": {
+"uz": "Barcha ekskursiya va taassurotlar",
+"ru": "Все экскурсии и впечатления",
+"en": "All excursions and experiences"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Buxorodagi folklor shou kerak.",
+"ru": "Здравствуйте! Интересует фольклорное шоу в Бухаре.",
+"en": "Hello! I’m interested in the folklore show in Bukhara."
+},
+"meta": {
+"uz": {
+"title": "Nodir Devonbegida folklor shou — $45 dan",
+"description": "Nodir Devonbegi madrasasida raqslar, jonli musiqa va liboslar shousi, 1 soat. $45 dan, kechki ovqat bilan $59 dan."
+},
+"ru": {
+"title": "Фольклорное шоу в Надир-Диван-Беги — от $45",
+"description": "Танцы, живая музыка и показ мод в медресе Надир-Диван-Беги, 1 час. От $45, с ужином от $59."
+},
+"en": {
+"title": "Folklore show at Nadir Divan-Begi — from $45",
+"description": "Dances, live music and a fashion show at Nadir Divan-Begi Madrasah, 1 hour. From $45, from $59 with dinner."
+}
+}
+},
+{
+"slug": "xiva-non-master-klassi",
+"kind": "experience",
+"city": {
+"uz": "Xivada non master-klassi",
+"ru": "Мастер-класс по лепёшке в Хиве",
+"en": "Bread baking class in Khiva"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/experiences/khiva-bread.jpg",
+"credit": "Uzbek bread, obi non, lepyoshka in tandyr oven — Benjamin Goetzinger, Wikimedia Commons, CC BY-SA 4.0",
+"eyebrow": {
+"uz": "Taassurot · Xiva",
+"ru": "Впечатление · Хива",
+"en": "Experience · Khiva"
+},
+"title": {
+"uz": "Xivada",
+"ru": "Лепёшка в тандыре",
+"en": "Bake bread in a tandoor"
+},
+"accent": {
+"uz": "tandirda non yoping.",
+"ru": "в Хиве.",
+"en": "in Khiva."
+},
+"answer": {
+"uz": "Ichan Qalʼa yonidagi hovlida 1 soatlik master-klass: Xorazm nonining sirlari, xamir, tandir va issiq non bilan choy. Qisqa, lekin eng esda qoladigan Xiva taassuroti. Narxi — kishi boshiga $18 dan.",
+"ru": "Мастер-класс на 1 час во дворике у Ичан-Калы: секреты хорезмской лепёшки, тесто, тандыр и чай с горячим хлебом. Коротко, но запоминается сильнее всего в Хиве. Цена — от $18 с человека.",
+"en": "A 1-hour class in a courtyard by Itchan Kala: the secrets of Khorezm bread, the dough, the tandoor and tea with hot bread. Short, but one of the most memorable things in Khiva. From $18 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$18",
+"ru": "$18",
+"en": "$18"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "1 soat",
+"ru": "1 ч",
+"en": "1 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"priceUsd": "18",
+"program": [
+{
+"t": {
+"uz": "Xorazm noni",
+"ru": "Хорезмская лепёшка",
+"en": "Khorezm bread"
+},
+"d": {
+"uz": "Non tarixi va odatlari.",
+"ru": "История и обычаи лепёшки.",
+"en": "The bread’s history and customs."
+}
+},
+{
+"t": {
+"uz": "Xamir va tandir",
+"ru": "Тесто и тандыр",
+"en": "Dough and tandoor"
+},
+"d": {
+"uz": "Nonni oʻzingiz yasab, tandirga yopasiz.",
+"ru": "Сами формируете лепёшку и печёте в тандыре.",
+"en": "Shape the bread yourself and bake it in the tandoor."
+}
+},
+{
+"t": {
+"uz": "Choy",
+"ru": "Чай",
+"en": "Tea"
+},
+"d": {
+"uz": "Issiq non bilan choy.",
+"ru": "Чай с горячей лепёшкой.",
+"en": "Tea with hot bread."
+}
+}
+],
+"included": [
+{
+"uz": "Novvoy bilan master-klass",
+"ru": "Мастер-класс с пекарем",
+"en": "Class with a baker"
+},
+{
+"uz": "Masalliqlar",
+"ru": "Ингредиенты",
+"en": "Ingredients"
+},
+{
+"uz": "Choy",
+"ru": "Чай",
+"en": "Tea"
+}
+],
+"notIncluded": [
+{
+"uz": "Mehmonxonadan transfer — soʻrov boʻyicha",
+"ru": "Трансфер из отеля — по запросу",
+"en": "Hotel transfer — on request"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $18 dan.",
+"ru": "От $18 с человека.",
+"en": "From $18 per person."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке?",
+"en": "In which language?"
+},
+"a": {
+"uz": "13 tildan birida gid yoki tarjimon beramiz.",
+"ru": "Дадим гида или переводчика на одном из 13 языков.",
+"en": "We provide a guide or interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/ekskursiyalar",
+"label": {
+"uz": "Barcha ekskursiya va taassurotlar",
+"ru": "Все экскурсии и впечатления",
+"en": "All excursions and experiences"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Xivada non master-klassi kerak.",
+"ru": "Здравствуйте! Интересует мастер-класс по лепёшке в Хиве.",
+"en": "Hello! I’m interested in the bread class in Khiva."
+},
+"meta": {
+"uz": {
+"title": "Xivada non master-klassi — $18 dan | Madina Central Asia",
+"description": "Ichan Qalʼa yonida Xorazm nonini tandirda yoping, 1 soat. Kishi boshiga $18 dan."
+},
+"ru": {
+"title": "Мастер-класс по лепёшке в Хиве — от $18",
+"description": "Испеките хорезмскую лепёшку в тандыре у Ичан-Калы, 1 час. От $18 с человека."
+},
+"en": {
+"title": "Bread baking class in Khiva — from $18 | Madina Central Asia",
+"description": "Bake Khorezm bread in a tandoor by Itchan Kala, 1 hour. From $18 per person."
+}
+}
+},
+{
+"slug": "xiva-yogoch-oymakorligi",
+"kind": "experience",
+"city": {
+"uz": "Xivada yogʻoch oʻymakorligi",
+"ru": "Резьба по дереву в Хиве",
+"en": "Woodcarving in Khiva"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/experiences/khiva-woodcarving.jpg",
+"credit": "Master woodcarver Nasrullo ata — Sinchalak Musulmon, Wikimedia Commons, CC BY-SA 4.0",
+"eyebrow": {
+"uz": "Taassurot · Xiva",
+"ru": "Впечатление · Хива",
+"en": "Experience · Khiva"
+},
+"title": {
+"uz": "Xivada",
+"ru": "Резьба по дереву",
+"en": "Woodcarving"
+},
+"accent": {
+"uz": "yogʻochga naqsh oʻying.",
+"ru": "в Хиве.",
+"en": "in Khiva."
+},
+"answer": {
+"uz": "Xorazm oʻymakorligi — Juma masjidining oʻymakor ustunlarini yaratgan hunar. 1,5–2,5 soatlik master-klassda usta yordamida yogʻochga oʻz naqshingizni oʻyasiz va uni olib ketasiz. Narxi — kishi boshiga $18 dan.",
+"ru": "Хорезмская резьба — ремесло, создавшее резные колонны Джума-мечети. На мастер-классе за 1,5–2,5 часа вы с мастером вырезаете свой узор на дереве и забираете его с собой. Цена — от $18 с человека.",
+"en": "Khorezm woodcarving is the craft behind the carved columns of the Juma Mosque. In a 1.5–2.5-hour class you carve your own pattern into wood with a master and take it home. From $18 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$18",
+"ru": "$18",
+"en": "$18"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "1,5–2,5 soat",
+"ru": "1,5–2,5 ч",
+"en": "1.5–2.5 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"priceUsd": "18",
+"program": [
+{
+"t": {
+"uz": "Hunar bilan tanishuv",
+"ru": "Знакомство с ремеслом",
+"en": "Meet the craft"
+},
+"d": {
+"uz": "Asboblar va yogʻoch turlari.",
+"ru": "Инструменты и породы дерева.",
+"en": "The tools and the woods."
+}
+},
+{
+"t": {
+"uz": "Naqsh tanlash",
+"ru": "Выбор узора",
+"en": "Choose a pattern"
+},
+"d": {
+"uz": "Xorazm naqshlaridan birini tanlaysiz.",
+"ru": "Выбираете один из хорезмских узоров.",
+"en": "You pick a Khorezm pattern."
+}
+},
+{
+"t": {
+"uz": "Oʻymakorlik",
+"ru": "Резьба",
+"en": "Carving"
+},
+"d": {
+"uz": "Usta yordamida naqshni oʻyasiz.",
+"ru": "Вырезаете узор с мастером.",
+"en": "You carve the pattern with the master."
+}
+}
+],
+"included": [
+{
+"uz": "Usta bilan master-klass",
+"ru": "Мастер-класс с мастером",
+"en": "Class with a master"
+},
+{
+"uz": "Yogʻoch va asboblar",
+"ru": "Дерево и инструменты",
+"en": "Wood and tools"
+},
+{
+"uz": "Oʻygan buyumingiz",
+"ru": "Ваше изделие",
+"en": "Your carved piece"
+}
+],
+"notIncluded": [
+{
+"uz": "Mehmonxonadan transfer — soʻrov boʻyicha",
+"ru": "Трансфер из отеля — по запросу",
+"en": "Hotel transfer — on request"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $18 dan.",
+"ru": "От $18 с человека.",
+"en": "From $18 per person."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке?",
+"en": "In which language?"
+},
+"a": {
+"uz": "13 tildan birida gid yoki tarjimon beramiz.",
+"ru": "Дадим гида или переводчика на одном из 13 языков.",
+"en": "We provide a guide or interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/ekskursiyalar",
+"label": {
+"uz": "Barcha ekskursiya va taassurotlar",
+"ru": "Все экскурсии и впечатления",
+"en": "All excursions and experiences"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Xivada yogʻoch oʻymakorligi master-klassi kerak.",
+"ru": "Здравствуйте! Интересует резьба по дереву в Хиве.",
+"en": "Hello! I’m interested in the woodcarving class in Khiva."
+},
+"meta": {
+"uz": {
+"title": "Xivada yogʻoch oʻymakorligi — $18 dan | Madina Central Asia",
+"description": "Xivada usta bilan yogʻochga Xorazm naqshini oʻying va olib keting. Kishi boshiga $18 dan."
+},
+"ru": {
+"title": "Резьба по дереву в Хиве — от $18 | Madina Central Asia",
+"description": "Вырежьте хорезмский узор на дереве с мастером в Хиве и заберите с собой. От $18 с человека."
+},
+"en": {
+"title": "Woodcarving in Khiva — from $18 | Madina Central Asia",
+"description": "Carve a Khorezm pattern into wood with a master in Khiva and take it home. From $18 per person."
+}
+}
+},
+{
+"slug": "xiva-shivit-oshi",
+"kind": "experience",
+"city": {
+"uz": "Xivada shivit oshi master-klassi",
+"ru": "Шивит-оши: мастер-класс в Хиве",
+"en": "Shivit oshi class in Khiva"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/experiences/khiva-shivit.jpg",
+"credit": "Shivit oshi — Jamshid Nurkulov, Wikimedia Commons, CC BY-SA 4.0",
+"eyebrow": {
+"uz": "Taassurot · Xiva",
+"ru": "Впечатление · Хива",
+"en": "Experience · Khiva"
+},
+"title": {
+"uz": "Shivit oshi:",
+"ru": "Шивит-оши:",
+"en": "Shivit oshi:"
+},
+"accent": {
+"uz": "Xivaning yashil ugrasi.",
+"ru": "зелёная лапша Хивы.",
+"en": "Khiva’s green noodles."
+},
+"answer": {
+"uz": "Shivit oshi — Xorazmning yashil ugrasi: xamirga shivit qoʻshiladi, ustiga goʻsht va sabzavotli qayla, yoniga qatiq. 2 soatlik master-klassda oshpaz bilan tayyorlab, tatib koʻrasiz. Hammasi halol. Narxi — kishi boshiga $32 dan.",
+"ru": "Шивит-оши — зелёная лапша Хорезма: в тесто добавляют укроп, сверху — мясная подлива с овощами, рядом — катык. На мастер-классе за 2 часа готовите её с поваром и пробуете. Всё халяль. Цена — от $32 с человека.",
+"en": "Shivit oshi is Khorezm’s green noodle dish: dill goes into the dough, topped with a meat and vegetable stew and served with yogurt. In a 2-hour class you cook it with a chef and taste it. Everything is halal. From $32 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$32",
+"ru": "$32",
+"en": "$32"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "2 soat",
+"ru": "2 ч",
+"en": "2 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"priceUsd": "32",
+"program": [
+{
+"t": {
+"uz": "Yashil xamir",
+"ru": "Зелёное тесто",
+"en": "Green dough"
+},
+"d": {
+"uz": "Xamirga shivit qoʻshib, ugra kesasiz.",
+"ru": "Добавляете укроп в тесто и режете лапшу.",
+"en": "Add dill to the dough and cut the noodles."
+}
+},
+{
+"t": {
+"uz": "Qayla",
+"ru": "Подлива",
+"en": "The stew"
+},
+"d": {
+"uz": "Goʻsht va sabzavotli qayla tayyorlaysiz.",
+"ru": "Готовите мясную подливу с овощами.",
+"en": "Cook the meat and vegetable stew."
+}
+},
+{
+"t": {
+"uz": "Tatib koʻrish",
+"ru": "Дегустация",
+"en": "Tasting"
+},
+"d": {
+"uz": "Qatiq bilan tatib koʻrasiz.",
+"ru": "Пробуете с катыком.",
+"en": "Taste it with yogurt."
+}
+}
+],
+"included": [
+{
+"uz": "Oshpaz bilan master-klass",
+"ru": "Мастер-класс с поваром",
+"en": "Class with a chef"
+},
+{
+"uz": "Masalliqlar (halol)",
+"ru": "Продукты (халяль)",
+"en": "Ingredients (halal)"
+},
+{
+"uz": "Tatib koʻrish va choy",
+"ru": "Дегустация и чай",
+"en": "Tasting and tea"
+}
+],
+"notIncluded": [
+{
+"uz": "Mehmonxonadan transfer — soʻrov boʻyicha",
+"ru": "Трансфер из отеля — по запросу",
+"en": "Hotel transfer — on request"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $32 dan.",
+"ru": "От $32 с человека.",
+"en": "From $32 per person."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке?",
+"en": "In which language?"
+},
+"a": {
+"uz": "13 tildan birida gid yoki tarjimon beramiz.",
+"ru": "Дадим гида или переводчика на одном из 13 языков.",
+"en": "We provide a guide or interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/ekskursiyalar",
+"label": {
+"uz": "Barcha ekskursiya va taassurotlar",
+"ru": "Все экскурсии и впечатления",
+"en": "All excursions and experiences"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Xivada shivit oshi master-klassi kerak.",
+"ru": "Здравствуйте! Интересует мастер-класс по шивит-оши в Хиве.",
+"en": "Hello! I’m interested in the shivit oshi class in Khiva."
+},
+"meta": {
+"uz": {
+"title": "Xivada shivit oshi master-klassi — $32 dan",
+"description": "Xivada oshpaz bilan shivit oshi tayyorlang va tatib koʻring, 2 soat. Halol. $32 dan."
+},
+"ru": {
+"title": "Шивит-оши: мастер-класс в Хиве — от $32",
+"description": "Приготовьте шивит-оши с поваром в Хиве и попробуйте, 2 часа. Халяль. От $32."
+},
+"en": {
+"title": "Shivit oshi class in Khiva — from $32 | Madina Central Asia",
+"description": "Cook shivit oshi with a chef in Khiva and taste it, 2 hours. Halal. From $32."
+}
+}
+},
+{
+"slug": "kopkari-buzkashi",
+"kind": "experience",
+"city": {
+"uz": "Koʻpkari (uloq) tomoshasi",
+"ru": "Кокпари (улак, бузкаши)",
+"en": "Kupkari (buzkashi) game"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/experiences/kupkari.jpg",
+"credit": "Buzkashi or Ulak tartysh players — Janylj, Wikimedia Commons, CC BY-SA 4.0",
+"eyebrow": {
+"uz": "Taassurot · Toshkent · Samarqand",
+"ru": "Впечатление · Ташкент · Самарканд",
+"en": "Experience · Tashkent · Samarkand"
+},
+"title": {
+"uz": "Koʻpkari:",
+"ru": "Кокпари:",
+"en": "Kupkari:"
+},
+"accent": {
+"uz": "chavandozlar oʻyini.",
+"ru": "конная игра кочевников.",
+"en": "the horsemen’s game."
+},
+"answer": {
+"uz": "Koʻpkari (uloq, buzkashi) — chavandozlar uloq uchun kurashadigan qadimiy otliq oʻyin. 6 soatlik safar: Toshkent yoki Samarqanddan oʻyin oʻtadigan joyga borasiz, gid bilan tomosha qilasiz va mahalliy hayotni koʻrasiz. Joy va sana oʻyinlar jadvaliga bogʻliq. Narxi — kishi boshiga $203 dan.",
+"ru": "Кокпари (улак, бузкаши) — древняя конная игра, где всадники борются за тушу козла. Поездка на 6 часов: из Ташкента или Самарканда едете туда, где проходит игра, смотрите её с гидом и видите местную жизнь. Место и дата зависят от расписания игр. Цена — от $203 с человека.",
+"en": "Kupkari (ulak, buzkashi) is an ancient horseback game where riders fight for a goat carcass. A 6-hour trip from Tashkent or Samarkand to wherever the game is held, watched with a guide, with a look at local life. The place and date depend on the game schedule. From $203 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$203",
+"ru": "$203",
+"en": "$203"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "6 soat",
+"ru": "6 ч",
+"en": "6 h"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"priceUsd": "203",
+"program": [
+{
+"t": {
+"uz": "Yoʻlga chiqish",
+"ru": "Выезд",
+"en": "Departure"
+},
+"d": {
+"uz": "Mehmonxonadan olib ketamiz.",
+"ru": "Забираем из отеля.",
+"en": "Hotel pickup."
+}
+},
+{
+"t": {
+"uz": "Koʻpkari",
+"ru": "Кокпари",
+"en": "The game"
+},
+"d": {
+"uz": "Chavandozlar oʻyinini yaqindan tomosha qilasiz.",
+"ru": "Смотрите игру всадников вблизи.",
+"en": "Watch the riders up close."
+}
+},
+{
+"t": {
+"uz": "Qaytish",
+"ru": "Возвращение",
+"en": "Return"
+},
+"d": {
+"uz": "Mehmonxonangizga olib kelamiz.",
+"ru": "Привозим в отель.",
+"en": "Back to your hotel."
+}
+}
+],
+"included": [
+{
+"uz": "Gid",
+"ru": "Гид",
+"en": "Guide"
+},
+{
+"uz": "Transport va mehmonxonadan olib ketish",
+"ru": "Транспорт и встреча в отеле",
+"en": "Transport and hotel pickup"
+}
+],
+"notIncluded": [
+{
+"uz": "Ovqat",
+"ru": "Еда",
+"en": "Food"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $203 dan.",
+"ru": "От $203 с человека.",
+"en": "From $203 per person."
+}
+},
+{
+"q": {
+"uz": "Koʻpkari har kuni boʻladimi?",
+"ru": "Кокпари бывает каждый день?",
+"en": "Is there a game every day?"
+},
+"a": {
+"uz": "Yoʻq, oʻyinlar jadval boʻyicha oʻtadi. Sanani bron vaqtida aniqlab beramiz.",
+"ru": "Нет, игры проходят по расписанию. Дату уточним при брони.",
+"en": "No, games follow a schedule. We confirm the date when you book."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке?",
+"en": "In which language?"
+},
+"a": {
+"uz": "13 tildan birida gid yoki tarjimon beramiz.",
+"ru": "Дадим гида или переводчика на одном из 13 языков.",
+"en": "We provide a guide or interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/ekskursiyalar",
+"label": {
+"uz": "Barcha ekskursiya va taassurotlar",
+"ru": "Все экскурсии и впечатления",
+"en": "All excursions and experiences"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Koʻpkari tomoshasi kerak.",
+"ru": "Здравствуйте! Интересует поездка на кокпари.",
+"en": "Hello! I’m interested in the kupkari trip."
+},
+"meta": {
+"uz": {
+"title": "Koʻpkari (uloq) tomoshasi — $203 dan | Madina Central Asia",
+"description": "Toshkent yoki Samarqanddan koʻpkari (uloq) tomoshasiga 6 soatlik safar, gid va transport bilan. $203 dan."
+},
+"ru": {
+"title": "Кокпари (улак, бузкаши) — от $203 | Madina Central Asia",
+"description": "Поездка на кокпари (улак) из Ташкента или Самарканда на 6 часов, с гидом и транспортом. От $203."
+},
+"en": {
+"title": "Kupkari (buzkashi) game — from $203 | Madina Central Asia",
+"description": "A 6-hour trip from Tashkent or Samarkand to watch kupkari (buzkashi), with guide and transport. From $203."
+}
+}
+},
+{
+"slug": "aydarkol-otov-lageri",
+"kind": "experience",
+"city": {
+"uz": "Oʻtov lageri va Aydarkoʻl",
+"ru": "Юрты и Айдаркуль: ночь в пустыне",
+"en": "Yurt camp & Aydarkul"
+},
+"image": "ASSET:/_.._/central-asia-vista/src/assets/experiences/aydarkul-yurt.jpg",
+"credit": "View of Yurt Camp Aidar, Uzbekistan — Benjamin Goetzinger, Wikimedia Commons, CC BY-SA 4.0",
+"eyebrow": {
+"uz": "Taassurot · Aydarkoʻl",
+"ru": "Впечатление · Айдаркуль",
+"en": "Experience · Aydarkul"
+},
+"title": {
+"uz": "Qizilqumda",
+"ru": "Ночь в юрте",
+"en": "A night in a yurt"
+},
+"accent": {
+"uz": "oʻtovda tunang.",
+"ru": "в Кызылкуме.",
+"en": "in the Kyzylkum."
+},
+"answer": {
+"uz": "2 kunlik sarguzasht: Samarqand yoki Buxorodan Nurota orqali Aydarkoʻlga borasiz, tuyada sayr qilasiz, gulxan atrofida oqinning qoʻshiqlarini tinglaysiz va oʻtovda yulduzlar ostida tunaysiz. Narxi — kishi boshiga $234 dan.",
+"ru": "Приключение на 2 дня: из Самарканда или Бухары через Нурату едете к озеру Айдаркуль, катаетесь на верблюде, слушаете песни акына у костра и ночуете в юрте под звёздами. Цена — от $234 с человека.",
+"en": "A 2-day adventure: from Samarkand or Bukhara via Nurata to Lake Aydarkul, a camel ride, an akyn’s songs by the campfire and a night in a yurt under the stars. From $234 per person."
+},
+"facts": [
+{
+"n": {
+"uz": "$234",
+"ru": "$234",
+"en": "$234"
+},
+"l": {
+"uz": "kishi boshiga",
+"ru": "с человека",
+"en": "per person"
+}
+},
+{
+"n": {
+"uz": "2 kun",
+"ru": "2 дня",
+"en": "2 days"
+},
+"l": {
+"uz": "davomiyligi",
+"ru": "длительность",
+"en": "duration"
+}
+},
+{
+"n": {
+"uz": "13",
+"ru": "13",
+"en": "13"
+},
+"l": {
+"uz": "tilda gid",
+"ru": "языков гидов",
+"en": "guide languages"
+}
+}
+],
+"priceUsd": "234",
+"program": [
+{
+"t": {
+"uz": "Nurota",
+"ru": "Нурата",
+"en": "Nurata"
+},
+"d": {
+"uz": "Yoʻlda Nurota chashmasi va qadimiy qalʼa xarobalari.",
+"ru": "По дороге — источник Нураты и руины древней крепости.",
+"en": "On the way: the Nurata spring and ancient fortress ruins."
+}
+},
+{
+"t": {
+"uz": "Aydarkoʻl",
+"ru": "Айдаркуль",
+"en": "Lake Aydarkul"
+},
+"d": {
+"uz": "Choʻl ichidagi koʻl boʻyida dam olish.",
+"ru": "Отдых на озере посреди пустыни.",
+"en": "Rest by a lake in the middle of the desert."
+}
+},
+{
+"t": {
+"uz": "Oʻtov lageri",
+"ru": "Юрточный лагерь",
+"en": "Yurt camp"
+},
+"d": {
+"uz": "Tuyada sayr, gulxan, oqin qoʻshiqlari va oʻtovda tunash.",
+"ru": "Верблюды, костёр, песни акына и ночь в юрте.",
+"en": "Camels, campfire, akyn songs and a night in a yurt."
+}
+},
+{
+"t": {
+"uz": "Qaytish",
+"ru": "Возвращение",
+"en": "Return"
+},
+"d": {
+"uz": "Nonushtadan soʻng Samarqand yoki Buxoroga qaytish.",
+"ru": "После завтрака — обратно в Самарканд или Бухару.",
+"en": "After breakfast, back to Samarkand or Bukhara."
+}
+}
+],
+"included": [
+{
+"uz": "Transport",
+"ru": "Транспорт",
+"en": "Transport"
+},
+{
+"uz": "Oʻtovda tunash",
+"ru": "Ночь в юрте",
+"en": "Night in a yurt"
+},
+{
+"uz": "Tushlik, kechki ovqat, nonushta",
+"ru": "Обед, ужин, завтрак",
+"en": "Lunch, dinner, breakfast"
+},
+{
+"uz": "Tuyada qisqa sayr",
+"ru": "Короткая прогулка на верблюде",
+"en": "A short camel ride"
+},
+{
+"uz": "Gulxan va oqin qoʻshiqlari",
+"ru": "Костёр и песни акына",
+"en": "Campfire and akyn songs"
+}
+],
+"notIncluded": [
+{
+"uz": "Koʻlgacha tuyada uzoq sayr",
+"ru": "Долгая поездка на верблюде к озеру",
+"en": "A long camel ride to the lake"
+}
+],
+"faq": [
+{
+"q": {
+"uz": "Narxi qancha?",
+"ru": "Сколько стоит?",
+"en": "How much is it?"
+},
+"a": {
+"uz": "Kishi boshiga $234 dan.",
+"ru": "От $234 с человека.",
+"en": "From $234 per person."
+}
+},
+{
+"q": {
+"uz": "Qaysi tilda oʻtadi?",
+"ru": "На каком языке?",
+"en": "In which language?"
+},
+"a": {
+"uz": "13 tildan birida gid yoki tarjimon beramiz.",
+"ru": "Дадим гида или переводчика на одном из 13 языков.",
+"en": "We provide a guide or interpreter in one of 13 languages."
+}
+},
+{
+"q": {
+"uz": "Qanday bron qilaman?",
+"ru": "Как забронировать?",
+"en": "How do I book?"
+},
+"a": {
+"uz": "WhatsApp yoki Telegram'da sana va odamlar sonini yozing — vaqt va narxni 24 soat ichida tasdiqlaymiz.",
+"ru": "Напишите в WhatsApp или Telegram дату и число людей — подтвердим время и цену в течение 24 часов.",
+"en": "Send the date and number of people on WhatsApp or Telegram — we confirm the time and price within 24 hours."
+}
+}
+],
+"related": [
+{
+"to": "/ekskursiyalar",
+"label": {
+"uz": "Barcha ekskursiya va taassurotlar",
+"ru": "Все экскурсии и впечатления",
+"en": "All excursions and experiences"
+}
+}
+],
+"waText": {
+"uz": "Assalomu alaykum! Oʻtov lageri va Aydarkoʻl kerak.",
+"ru": "Здравствуйте! Интересуют юрты и Айдаркуль.",
+"en": "Hello! I’m interested in the yurt camp and Aydarkul."
+},
+"meta": {
+"uz": {
+"title": "Oʻtov lageri va Aydarkoʻl — $234 dan | Madina Central Asia",
+"description": "2 kun: Nurota, Aydarkoʻl, tuyada sayr, gulxan va oʻtovda tunash. Samarqand yoki Buxorodan. $234 dan."
+},
+"ru": {
+"title": "Юрты и Айдаркуль: ночь в пустыне — от $234",
+"description": "2 дня: Нурата, Айдаркуль, верблюды, костёр и ночь в юрте. Из Самарканда или Бухары. От $234."
+},
+"en": {
+"title": "Yurt camp & Aydarkul — from $234 | Madina Central Asia",
+"description": "2 days: Nurata, Aydarkul, camels, a campfire and a night in a yurt. From Samarkand or Bukhara. From $234."
+}
+}
+}
+]
+}
