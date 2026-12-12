@@ -5,6 +5,7 @@ import json, os, sys, html, urllib.parse, datetime, shutil
 sys.path.insert(0, os.path.dirname(__file__))
 from content import *
 from content2 import *
+from content3 import *
 
 HERE = os.path.dirname(__file__)
 ROOT = os.path.abspath(os.path.join(HERE, ".."))
@@ -28,6 +29,10 @@ for it in ITEMS:
         PAGES["item:" + it["id"]] = "excursions/" + EXC_SLUG.get(it["id"], it["id"]) + "/"
 for s in SERVICES:
     PAGES["svc:" + s] = "services/" + s + "/"
+PAGES["guides"] = "guides/"
+for g in GUIDES:
+    PAGES["guide:" + g["slug"]] = "guides/" + g["slug"] + "/"
+GUIDE = {g["slug"]: g for g in GUIDES}
 
 def url(key, lang):
     return PREFIX[lang] + PAGES[key]
@@ -87,7 +92,7 @@ def head(lang, key, title, meta, image="hero-samarkand-tiles.jpg", extra_ld=(), 
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{e(title)}</title>
+{''.join(f'<meta name="{k}" content="{v}">' + chr(10) for k, v in VERIFY.items()) if key == "home" else ""}<title>{e(title)}</title>
 <meta name="description" content="{e(meta)}">
 {robots}
 <meta property="og:type" content="website">
@@ -138,7 +143,7 @@ def header(lang, key):
     <p class="mnav-h">{e(UI2['nav_excursions'][lang])}</p>{exc_links}
     <p class="mnav-h">{e(UI2['nav_tours'][lang])}</p><a href="{url('tours', lang)}">{e(UI2['all_tours'][lang])}</a>
     <p class="mnav-h">{e(GROUPS_NAV[lang])}</p>{grp_links}
-    <p class="mnav-h">BOF</p><a href="{url('about', lang)}">{e(UI['nav_about'][lang])}</a><a href="{url('faq', lang)}">{e(UI2['nav_faq'][lang])}</a><a href="{url('contacts', lang)}">{e(UI['nav_contacts'][lang])}</a>
+    <p class="mnav-h">BOF</p><a href="{url('about', lang)}">{e(UI['nav_about'][lang])}</a><a href="{url('faq', lang)}">{e(UI2['nav_faq'][lang])}</a><a href="{url('guides', lang)}">{e(GUIDES_PAGE['name'][lang])}</a><a href="{url('contacts', lang)}">{e(UI['nav_contacts'][lang])}</a>
    </div>
   </details>
  </div>
@@ -162,7 +167,7 @@ def footer(lang, credits=()):
   </div>
   <nav aria-label="{e(UI2['nav_excursions'][lang])}"><p class="foot-h">{e(UI2['nav_excursions'][lang])}</p>{col([(city_name(c, lang), url('city:' + c, lang)) for c in CITY_ORDER] + [(UI2['nav_all'][lang], url('excursions', lang))])}</nav>
   <nav aria-label="{e(UI2['nav_tours'][lang])}"><p class="foot-h">{e(UI2['nav_tours'][lang])}</p>{col([(it['name'][lang], url('item:' + it['id'], lang)) for it in TOUR_ITEMS])}</nav>
-  <nav aria-label="BOF"><p class="foot-h">BOF</p>{col([(UI['nav_corporate'][lang], url('corporate', lang))] + [(SERVICES[s]['name'][lang], url('svc:' + s, lang)) for s in SERVICES] + [(UI['nav_about'][lang], url('about', lang)), (UI2['nav_faq'][lang], url('faq', lang)), (UI['nav_contacts'][lang], url('contacts', lang))])}</nav>
+  <nav aria-label="BOF"><p class="foot-h">BOF</p>{col([(UI['nav_corporate'][lang], url('corporate', lang))] + [(SERVICES[s]['name'][lang], url('svc:' + s, lang)) for s in SERVICES] + [(UI['nav_about'][lang], url('about', lang)), (UI2['nav_faq'][lang], url('faq', lang)), (GUIDES_PAGE['name'][lang], url('guides', lang)), (UI['nav_contacts'][lang], url('contacts', lang))])}</nav>
  </div>
  <div class="wrap foot-bottom">{cr}<p class="muted small">© {datetime.date.today().year} bofuz.uz. {e(UI['partner'][lang])}. {e(UI['price_note'][lang])}</p></div>
 </footer>
@@ -480,6 +485,7 @@ def page_service(lang, s):
  <div class="detail-main">
   <h2>{e(m['listTitle'][lang])}</h2><ul class="yes">{''.join(f'<li>{e(x[lang])}</li>' for x in m['items'])}</ul>
   <h2 class="mt">{e(SERVICE_UI['steps'][lang])}</h2><ol class="stops">{''.join(f'<li><p>{e(x[lang])}</p></li>' for x in m['steps'])}</ol>
+  {guide_links(lang) if s == "ziyarat-tours" else ""}
   {fq}
  </div>
  <aside class="pricebox" id="book">
@@ -537,6 +543,73 @@ def page_faq(lang):
     out += footer(lang)
     write("faq", lang, out)
 
+# ------------------------------------------------------------------ guides
+def guide_links(lang, skip=None):
+    items = "".join(f'<a class="way link" href="{url("guide:" + g["slug"], lang)}"><h3>{e(g["h1"][lang])}</h3><p>{e(g["card"][lang])}</p></a>'
+                    for g in GUIDES if g["slug"] != skip)
+    return f'<h2 class="mt">{e(GUIDES_PAGE["more_h"][lang])}</h2><div class="ways{" two" if skip else ""}">{items}</div>'
+
+def page_guides(lang):
+    c, c_ld = crumbs(lang, [(GUIDES_PAGE["name"][lang], url("guides", lang))])
+    il = {"@context": "https://schema.org", "@type": "ItemList", "name": GUIDES_PAGE["h1"][lang],
+          "itemListElement": [{"@type": "ListItem", "position": n + 1, "url": SITE + url("guide:" + g["slug"], lang), "name": g["h1"][lang]} for n, g in enumerate(GUIDES)]}
+    out = head(lang, "guides", GUIDES_PAGE["title"][lang], GUIDES_PAGE["meta"][lang], "hero-samarkand.jpg", [c_ld, il]) + header(lang, "guides")
+    out += hero_block("hero-samarkand.jpg", c, GUIDES_PAGE["h1"][lang], GUIDES_PAGE["intro"][lang])
+    cards = "".join(f"""<a class="card" href="{url('guide:' + g['slug'], lang)}">
+ <span class="card-img"><img src="/assets/img/{g['img']}" alt="" loading="lazy" width="480" height="360"></span>
+ <span class="card-t">{e(g['h1'][lang])}</span>
+ <span class="card-row"><span class="card-d">{e(g['card'][lang])}</span></span>
+</a>""" for g in GUIDES)
+    out += f'<section class="wrap block tight"><div class="cards">{cards}</div></section>'
+    out += footer(lang)
+    write("guides", lang, out)
+
+def render_body(body, lang):
+    h = ""
+    for kind, v in body:
+        if kind == "h2":
+            h += f"<h2>{e(v[lang])}</h2>"
+        elif kind == "p":
+            h += f"<p>{e(v[lang])}</p>"
+        elif kind == "ul":
+            h += '<ul class="yes">' + "".join(f"<li>{e(x[lang])}</li>" for x in v) + "</ul>"
+        elif kind == "ol":
+            h += '<ol class="stops">' + "".join(f"<li><h3>{e(a[lang])}</h3><p>{e(b[lang])}</p></li>" for a, b in v) + "</ol>"
+    return h
+
+def page_guide(lang, g):
+    key = "guide:" + g["slug"]
+    c, c_ld = crumbs(lang, [(GUIDES_PAGE["name"][lang], url("guides", lang)), (g["h1"][lang], url(key, lang))])
+    fq, fq_ld = faq_block(lang, g["faq"], cls="faq")
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": g["h1"][lang], "description": g["meta"][lang],
+           "image": SITE + "/assets/img/" + g["img"], "inLanguage": HTML_LANG[lang], "datePublished": GUIDES_DATE, "dateModified": GUIDES_DATE,
+           "author": {"@id": SITE + "/#bof"}, "publisher": {"@id": SITE + "/#bof"}, "mainEntityOfPage": SITE + url(key, lang)}
+    trips = [ITEM[i] for i in g["trips"]]
+    out = head(lang, key, g["title"][lang], g["meta"][lang], g["img"], [c_ld, art, fq_ld]) + header(lang, key)
+    out += hero_block(g["img"], c, g["h1"][lang], g["lead"][lang])
+    out += f"""
+<section class="wrap detail">
+ <div class="detail-main prose">
+  {render_body(g['body'], lang)}
+  {fq}
+  <p class="muted small">{e(GUIDES_PAGE['updated'][lang])}: {GUIDES_DATE}</p>
+ </div>
+ <aside class="pricebox" id="book">
+  <h2 class="form-h">{e(GUIDES_PAGE['plan_h'][lang])}</h2>
+  <p class="small">{e(GUIDES_PAGE['plan_p'][lang])}</p>
+  {booking_form(lang, {'name': SERVICES['ziyarat-tours']['name']})}
+  <p class="or"><a href="tel:{PHONE_RAW}">{icon('phone')}{PHONE}</a></p>
+ </aside>
+</section>
+<section class="wrap block">
+ <h2>{e(GUIDES_PAGE['trips_h'][lang])}</h2>
+ <div class="cards">{''.join(card(x, lang) for x in trips)}</div>
+</section>
+<section class="wrap block tight">{guide_links(lang, g['slug'])}</section>
+"""
+    out += footer(lang, [x.get("credit") for x in trips])
+    write(key, lang, out)
+
 # ------------------------------------------------------------------ extras
 def sitemap():
     parts = []
@@ -565,6 +638,9 @@ def llms():
     L += ["", "## Groups and companies", "", f"- [Corporate trips for 50–200 people]({SITE + url('corporate', 'en')})"]
     for s in SERVICES:
         L.append(f"- [{SERVICES[s]['name']['en']}]({SITE + url('svc:' + s, 'en')}): {SERVICES[s]['lead']['en']}")
+    L += ["", "## Guides", ""]
+    for g in GUIDES:
+        L.append(f"- [{g['h1']['en']}]({SITE + url('guide:' + g['slug'], 'en')}): {g['meta']['en']}")
     L += ["", "## More", "", f"- [All excursions]({SITE}/excursions/)", f"- [Questions and answers]({SITE}/faq/)", f"- [About]({SITE}/about/)", f"- [Contacts]({SITE}/contacts/)"]
     open(os.path.join(ROOT, "llms.txt"), "w").write("\n".join(L) + "\n")
 
@@ -581,7 +657,7 @@ def misc():
 def clean():
     for l in LANGS:
         base = os.path.join(ROOT, PREFIX[l].strip("/"))
-        for d in ["excursions", "tours", "services", "tashkent-excursions", "uzbekistan-tours", "corporate", "about", "contacts", "faq"] + CITY_ORDER:
+        for d in ["excursions", "tours", "services", "tashkent-excursions", "uzbekistan-tours", "corporate", "about", "contacts", "faq", "guides"] + CITY_ORDER:
             p = os.path.join(base, d)
             if os.path.isdir(p):
                 shutil.rmtree(p)
@@ -595,5 +671,7 @@ if __name__ == "__main__":
         page_corporate(lang)
         for s in SERVICES: page_service(lang, s)
         page_about(lang); page_contacts(lang); page_faq(lang)
+        page_guides(lang)
+        for g in GUIDES: page_guide(lang, g)
     n = sitemap(); llms(); misc()
     print("pages per language:", len(set(SITEMAP)), "| total urls:", n)

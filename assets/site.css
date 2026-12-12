@@ -259,3 +259,5 @@ ul.no li::before{content:"";position:absolute;left:4px;top:1.15em;width:12px;hei
   .dock .btn{flex:1}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+.ways.two{grid-template-columns:repeat(2,1fr)}@media (max-width:1080px){.ways.two{grid-template-columns:1fr}}
