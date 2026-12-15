@@ -600,3 +600,34 @@ CONTACTS = dict(
     office_h=T("Office", "Офис", "Ofis"),
     near=T("In Akay City, two minutes from Hamid Olimjon metro station.", "В Akay City, в двух минутах от метро «Хамид Олимжан».", "Akay Cityda, „Hamid Olimjon“ metro bekatidan ikki daqiqa."),
 )
+
+STORY = dict(
+    h=T("Two generations, one family", "Два поколения — одна семья", "Ikki avlod — bitta oila"),
+    p=[
+        T("Our story began in 2017. That year the first generation of our family, Farrukh, founded OYBEK-YUSUFBEK TRANS and started a transport service. Over the years we have carried passengers for hotels and companies, and our main rule has always been the same: get people where they need to be on time, safely and in comfort.",
+          "Наша история началась в 2017 году. Тогда первое поколение нашей семьи, Фаррух-ака, основал компанию «OYBEK-YUSUFBEK TRANS» и начал заниматься пассажирскими перевозками. Все эти годы мы возили гостей отелей и сотрудников компаний, и главное правило у нас всегда было одно: доставить человека вовремя, безопасно и с комфортом.",
+          "Hikoyamiz 2017-yilda boshlangan. Oʻshanda oilamizning birinchi avlodi, Farrux aka, \"OYBEK-YUSUFBEK TRANS\" firmasini ochib, transport xizmatini boshladi. Shu yillar davomida biz mehmonxonalar va korxonalar uchun yoʻlovchi tashib keldik. Ishimizning asosiy qoidasi doim bir xil boʻlgan: yoʻlovchini vaqtida, xavfsiz va qulay yetkazish."),
+        T("Over time, the guests we drove began asking us the same question: “Where should we go? What is worth seeing?” That is when we understood that our roads lead not only from point A to point B, but to the most beautiful places in Uzbekistan. Today the second generation, Farrukh’s son Oybek, carries the work on. This is how we started Best of Uzbekistan (BOF), trips and excursions, as a family business.",
+          "Со временем гости, которых мы возили, всё чаще спрашивали: «Куда стоит поехать? Что обязательно посмотреть?» Тогда мы поняли, что наши дороги ведут не только из точки А в точку Б, но и в самые красивые места Узбекистана. Сегодня дело продолжает второе поколение — сын Фарруха-ака, Ойбек. Так мы начали Best of Uzbekistan (BOF) — поездки и экскурсии как семейный бизнес.",
+          "Yillar oʻtib, biz tashigan mehmonlar tez-tez bir narsani soʻray boshlashdi: “Qayerga borsak boʻladi? Nimani koʻrish kerak?” Shunda tushundikki, bizning yoʻllarimiz faqat A nuqtadan B nuqtaga emas, Oʻzbekistonning eng goʻzal joylariga ham olib boradi. Bugun ishni ikkinchi avlod, Farrux akaning oʻgʻli Oybek, davom ettiryapti. Shu tariqa biz Best of Uzbekistan (BOF) loyihasini, yaʼni sayohat va ekskursiyalarni oilaviy biznes sifatida boshladik."),
+    ],
+    values_h=T("Our values", "Наши ценности", "Bizning qadriyatlarimiz"),
+    values=[
+        (T("Uzbek hospitality", "Узбекское гостеприимство", "Oʻzbekona mehmondoʻstlik"),
+         T("There is an old saying here: “A guest is to be honoured like your own father.” We meet guests at the door with a warm welcome and treat them as one of our own at our table.",
+           "У нас издавна говорят: «Гость почётен, как отец». Мы встречаем гостя на пороге с открытым сердцем и принимаем его за своим дастарханом как родного.",
+           "Bizda azaldan “Mehmon — otangdek ulugʻ” deyiladi. Mehmonni ostonada ochiq chehra bilan kutib olamiz va uni dasturxonimizdagi oʻz odamimizdek koʻramiz.")),
+        (T("Honesty", "Честность", "Halollik"),
+         T("Our prices are published on the site. We do what we promise and never ask for extra payments.",
+           "Наши цены открыто опубликованы на сайте. Мы выполняем обещанное и не просим доплат.",
+           "Narxlarimiz saytda ochiq. Vaʼda qilgan narsamizni bajaramiz, ortiqcha toʻlov soʻramaymiz.")),
+        (T("Respect for the guest", "Уважение к гостю", "Mijozga hurmat"),
+         T("We respect every guest’s time, customs and wishes.",
+           "Мы уважаем время, привычки и пожелания каждого гостя.",
+           "Har bir mehmonning vaqtini, odatini va xohishini hurmat qilamiz.")),
+    ],
+    why_h=T("Why guests choose us", "Почему выбирают нас", "Nega bizni tanlashadi"),
+    why=T("We show Uzbekistan to our guests not as a list of sights but the way we would show our own home. Our guests do not just see the famous monuments: they taste the plov, hear the noise of the bazaar and watch a craftsman’s hands at work. Your trip stays in one family’s hands from start to finish, and you are not a stranger to us but a guest of the family.",
+          "Мы показываем гостям Узбекистан не как список достопримечательностей, а так, как показали бы свой дом. Наши гости не просто видят знаменитые памятники: они пробуют плов, слышат шум базара и своими глазами видят, как работают руки мастера. Ваше путешествие от начала до конца в руках одной семьи, и вы для нас не чужой человек, а гость семьи.",
+          "Biz Oʻzbekistonni mehmonlarga oddiy sayyohlik joyi sifatida emas, oʻz uyimizdek koʻrsatamiz. Mehmonlarimiz faqat mashhur obidalarni koʻrib qolmaydi: palovning taʼmini, bozorning shovqinini, hunarmandning qoʻli qanday ishlashini oʻz koʻzi bilan koʻradi. Sayohatingiz boshidan oxirigacha bitta oila qoʻlida boʻladi va siz biz uchun begona emas, oila aʼzosidek mehmon boʻlasiz."),
+)

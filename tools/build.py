@@ -535,6 +535,9 @@ def page_about(lang):
     out += hero_block("hero-tashkent.jpg", c, ABOUT["h1"][lang], ABOUT["name"][lang])
     out += f"""
 <section class="wrap prose block tight">
+ <h2>{e(STORY['h'][lang])}</h2>{"".join(f"<p>{e(x[lang])}</p>" for x in STORY['p'])}
+ <h2>{e(STORY['values_h'][lang])}</h2><ul>{"".join(f"<li><strong>{e(t[lang])}:</strong> {e(d[lang])}</li>" for t, d in STORY['values'])}</ul>
+ <h2>{e(STORY['why_h'][lang])}</h2><p>{e(STORY['why'][lang])}</p>
  <h2>{e(ABOUT['team_h'][lang])}</h2><p>{e(ABOUT['team'][lang])}</p>
  <h2>{e(ABOUT['partner_h'][lang])}</h2><p>{e(ABOUT['partner'][lang])}</p>
  <p><a class="btn line" href="{url('contacts', lang)}">{e(UI['nav_contacts'][lang])}</a></p>
