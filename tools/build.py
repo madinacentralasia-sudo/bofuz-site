@@ -567,16 +567,20 @@ def page_contacts(lang):
 <section class="wrap block split company">
  <div>
   <h2>{e(COMPANY['h'][lang])}</h2>
-  <p class="muted">{e(COMPANY['sub'][lang])}</p>
+  <p class="muted">{e(COMPANY['sub2'][lang])}</p>
   <dl class="reqs">
    <dt>{e(COMPANY['name_l'][lang])}</dt><dd>{e(COMPANY['name'])}</dd>
    <dt>{e(COMPANY['stir_l'][lang])}</dt><dd>{e(COMPANY['stir'])}</dd>
    <dt>{e(COMPANY['addr_l'][lang])}</dt><dd>{e(COMPANY['addr'][lang])}</dd>
    <dt>{e(COMPANY['cert_l'][lang])}</dt><dd>{e(COMPANY['cert'])}</dd>
+   <dt>{e(COMPANY['lic_l'][lang])}</dt><dd>{e(COMPANY['lic'])}<br><span class="muted small">{e(COMPANY['lic_what'][lang])}</span></dd>
   </dl>
-  <p><a class="btn line" href="/assets/docs/oybek-yusufbek-trans-guvohnoma.pdf" target="_blank" rel="noopener">{e(COMPANY['open'][lang])}</a></p>
+  <p class="btns"><a class="btn line" href="/assets/docs/oybek-yusufbek-trans-guvohnoma.pdf" target="_blank" rel="noopener">{e(COMPANY['open'][lang])}</a> <a class="btn line" href="/assets/docs/oybek-yusufbek-trans-litsenziya.pdf" target="_blank" rel="noopener">{e(COMPANY['lic_open'][lang])}</a></p>
  </div>
- <a class="cert" href="/assets/docs/oybek-yusufbek-trans-guvohnoma.pdf" target="_blank" rel="noopener"><img src="/assets/img/guvohnoma-oybek-yusufbek-trans.jpg" alt="{e(COMPANY['alt'][lang])}" width="930" height="1316" loading="lazy"></a>
+ <div class="certs">
+  <figure><a class="cert" href="/assets/docs/oybek-yusufbek-trans-guvohnoma.pdf" target="_blank" rel="noopener"><img src="/assets/img/guvohnoma-oybek-yusufbek-trans.jpg" alt="{e(COMPANY['alt'][lang])}" width="930" height="1316" loading="lazy"></a><figcaption>{e(COMPANY['cap_cert'][lang])}</figcaption></figure>
+  <figure><a class="cert" href="/assets/docs/oybek-yusufbek-trans-litsenziya.pdf" target="_blank" rel="noopener"><img src="/assets/img/litsenziya-oybek-yusufbek-trans.jpg" alt="{e(COMPANY['lic_alt'][lang])}" width="910" height="1287" loading="lazy"></a><figcaption>{e(COMPANY['cap_lic'][lang])}</figcaption></figure>
+ </div>
 </section>
 """
     out += footer(lang)

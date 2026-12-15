@@ -269,6 +269,12 @@ ul.no li::before{content:"";position:absolute;left:4px;top:1.15em;width:12px;hei
 .reqs dd{margin:0;font-weight:600}
 .cert{display:block;max-width:420px;justify-self:center;background:var(--white);border-radius:var(--r-m);box-shadow:var(--shadow);padding:10px}
 .cert img{width:100%;height:auto;border-radius:8px}
+.certs{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.certs figure{margin:0}
+.certs .cert{max-width:none}
+.certs figcaption{text-align:center;font-size:.9rem;color:var(--ink-2);margin-top:8px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+@media (max-width:480px){.certs{grid-template-columns:1fr}}
 @media (max-width:640px){.reqs{grid-template-columns:1fr;gap:2px}.reqs dd{margin-bottom:10px}}
 
 /* Telegram */
