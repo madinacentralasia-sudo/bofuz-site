@@ -692,6 +692,7 @@ def misc():
     open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
     open(os.path.join(ROOT, "CNAME"), "w").write("bofuz.uz\n")
     open(os.path.join(ROOT, ".nojekyll"), "w").write("")
+    open(os.path.join(ROOT, "2f97c0df360ac8c920ca9215f82aecc6.txt"), "w").write("2f97c0df360ac8c920ca9215f82aecc6")  # IndexNow key (Yandex, Bing)
     PAGES["404"] = "404-tmp/"
     nf = head("en", "404", "Page not found | Best of Uzbekistan", "Page not found.", noindex=True) + header("en", "404") + \
         '<section class="wrap block"><h1>This page does not exist</h1><p class="lead">Try the list of excursions.</p><p><a class="btn primary" href="/excursions/">All excursions</a> <a class="btn line" href="/ru/">Русский</a> <a class="btn line" href="/uz/">Oʻzbekcha</a></p></section>' + footer("en")

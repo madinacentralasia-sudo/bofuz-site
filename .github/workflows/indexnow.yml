@@ -1,0 +1,29 @@
+name: IndexNow (Yandex, Bing)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['sitemap.xml']
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for HTTPS and the key file
+        run: |
+          for i in $(seq 1 20); do
+            curl -fsS https://bofuz.uz/2f97c0df360ac8c920ca9215f82aecc6.txt && exit 0; sleep 30; done
+          echo "https://bofuz.uz is not reachable over HTTPS yet"; exit 1
+      - name: Send all sitemap URLs
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request
+          urls = re.findall(r"<loc>(.*?)</loc>", open("sitemap.xml").read())
+          body = json.dumps({"host": "bofuz.uz", "key": "2f97c0df360ac8c920ca9215f82aecc6", "keyLocation": "https://bofuz.uz/2f97c0df360ac8c920ca9215f82aecc6.txt", "urlList": urls}).encode()
+          for ep in ["https://yandex.com/indexnow", "https://api.indexnow.org/indexnow"]:
+              r = urllib.request.Request(ep, data=body, headers={"Content-Type": "application/json; charset=utf-8"})
+              try:
+                  print(ep, urllib.request.urlopen(r, timeout=30).status, len(urls), "urls")
+              except Exception as e:
+                  print(ep, "error", e)
+          PY
