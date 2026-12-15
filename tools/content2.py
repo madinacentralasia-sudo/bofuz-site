@@ -250,10 +250,10 @@ UI2 = dict(
     all_tours=T("All tours", "Все туры", "Barcha turlar"),
     trust_h=T("Why people book with us", "Почему нам доверяют", "Nega bizga ishonishadi"),
     trust=[
-        (T("5.0", "5,0", "5,0"), T("Google rating of our partner Madina Central Asia, 38 reviews", "оценка нашего партнёра Madina Central Asia в Google, 38 отзывов", "hamkorimiz Madina Central Asia ning Google bahosi, 38 ta sharh")),
-        (T("13", "13", "13"), T("languages our guides speak", "языков, на которых говорят наши гиды", "tilda gidlarimiz gapiradi")),
-        (T("24 h", "24 ч", "24 soat"), T("to get a full price and route", "на полный расчёт цены и маршрута", "ichida toʻliq narx va marshrut")),
-        (T("№ 345767", "№ 345767", "№ 345767"), T("tour licence of our partner, VIDA CONSTA MOMENT LLC", "лицензия туроператора нашего партнёра, ООО VIDA CONSTA MOMENT", "hamkorimiz VIDA CONSTA MOMENT MChJ turizm litsenziyasi")),
+        (T("24 h", "24 ч", "24 soat"), T("to get the full price and route", "на полный расчёт цены и маршрута", "ichida toʻliq narx va marshrut")),
+        (T("$17", "$17", "$17"), T("lowest price; every price is published on the site", "самая низкая цена; все цены открыто на сайте", "eng past narx; barcha narxlar saytda ochiq")),
+        (T("3", "3", "3"), T("languages we write in: English, Russian, Uzbek", "языка общения: английский, русский, узбекский", "tilda yozishamiz: ingliz, rus, oʻzbek")),
+        (T("№ 7896267", "№ 7896267", "№ 7896267"), T("state registration certificate of OYBEK-YUSUFBEK TRANS LLC", "свидетельство о регистрации ООО «OYBEK-YUSUFBEK TRANS»", "\"OYBEK-YUSUFBEK TRANS\" MChJ davlat roʻyxatidan oʻtganlik guvohnomasi")),
     ],
     reviews_h=T("What guests wrote", "Что пишут гости", "Mehmonlar nima yozadi"),
     reviews_note=T("Reviews from the Google Maps page of our partner Madina Central Asia.", "Отзывы со страницы нашего партнёра Madina Central Asia в Google Картах.", "Hamkorimiz Madina Central Asia ning Google Xaritalardagi sahifasidan sharhlar."),
@@ -324,7 +324,7 @@ FAQ_PAGE = dict(
 
 # ---------------------------------------------------------------- group services (items/steps/faq come from madinatour LOCAL_SERVICES)
 SERVICES = {
-    "mice-events": dict(mt="mice-konferensiyalar", img="sqb-zomin-group.jpg",
+    "mice-events": dict(mt="mice-konferensiyalar", img="exc-tashkent-clock.jpg",
         name=T("Conferences and business events", "Конференции и деловые мероприятия", "Konferensiya va biznes tadbirlar"),
         title=T("Conference and event logistics in Tashkent and Uzbekistan (MICE) | Best of Uzbekistan",
                 "Логистика конференций и мероприятий в Ташкенте и Узбекистане (MICE) | Best of Uzbekistan",

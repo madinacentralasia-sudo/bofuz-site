@@ -15,6 +15,24 @@ e = html.escape
 MT = {x["slug"]: x for x in json.load(open(os.path.join(HERE, "data/madinatour-excursions.json")))["EXCURSIONS"]}
 MTS = {x["slug"]: x for x in json.load(open(os.path.join(HERE, "data/madinatour-services.json")))}
 
+# ---- the site belongs to BOF only: drop anything that names the former partner, and neutral wording for guide languages
+import re as _re
+_BAD = ("Madina", "Vida Consta", "VIDA CONSTA", "345767")
+_LANG = [(r"in one of 13 languages", "in the language you need"), (r"in 13 languages", "in the language you need"), (r"one of 13 languages", "the language you need"),
+         (r"на одном из 13 языков", "на нужном вам языке"), (r"на 13 языках", "на нужном вам языке"), (r"из 13 языков", "на нужном вам языке"),
+         (r"13 tildan birida", "kerakli tilda"), (r"13 tilda", "kerakli tilda"), (r"13 ta tilda", "kerakli tilda")]
+def _bad(x):
+    return isinstance(x, dict) and any(b in json.dumps(x, ensure_ascii=False) for b in _BAD)
+def _clean(x):
+    if isinstance(x, dict):
+        if set(x) >= {"en", "ru", "uz"} and all(isinstance(x[k], str) for k in ("en", "ru", "uz")):
+            return {k: (_re.sub("|".join(p for p, _ in _LANG), lambda m: next(r for p, r in _LANG if _re.fullmatch(p, m.group(0))), v) if isinstance(v, str) else v) for k, v in x.items()}
+        return {k: _clean(v) for k, v in x.items()}
+    if isinstance(x, list):
+        return [_clean(v) for v in x if not _bad(v)]
+    return x
+MT = _clean(MT); MTS = _clean(MTS)
+
 # ------------------------------------------------------------------ url map
 EXC_SLUG = {"chorsu-plov": "chorsu-bazaar-plov"}
 TOUR_SLUG = {"golden-triangle": "golden-triangle", **{k: v["slug"] for k, v in TOURS_I18N.items()}}
@@ -91,8 +109,6 @@ def head(lang, key, title, meta, image="hero-samarkand-tiles.jpg", extra_ld=(), 
                     "addressLocality": "Tashkent", "addressCountry": "UZ"},
         "areaServed": [{"@type": "City", "name": "Tashkent"}, {"@type": "Country", "name": "Uzbekistan"}],
         "knowsLanguage": ["en", "ru", "uz"], "priceRange": "$17–$2540", "currenciesAccepted": "USD",
-        "parentOrganization": {"@type": "TravelAgency", "name": "Madina Central Asia", "url": "https://madinatour.uz/",
-                               "legalName": "VIDA CONSTA MOMENT LLC"},
     }
     ld = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in [org] + list(extra_ld))
     if not noindex:
@@ -320,13 +336,8 @@ def page_home(lang):
  <p class="sub">{e(UI2['tours_sub'][lang])}</p>
  <div class="cards">{''.join(card(it, lang) for it in TOUR_ITEMS)}</div>
 </section>
-<section class="tint"><div class="wrap block">
- <div class="h-row"><h2>{e(UI2['reviews_h'][lang])}</h2><a class="more" href="{GOOGLE['url']}" rel="noopener">{e(UI2['reviews_all'][lang])}</a></div>
- <p class="sub">{e(UI2['reviews_note'][lang])}</p>
- <div class="reviews">{reviews}</div>
-</div></section>
 <section class="wrap block split">
- <img class="split-img" src="/assets/img/sqb-zomin-group.jpg" alt="{e(CORPORATE['photo_cap'][lang])}" loading="lazy" width="1400" height="788">
+ <img class="split-img" src="/assets/img/guide-bukhara-2-days.jpg" alt="{e(CORPORATE['photo_cap'][lang])}" loading="lazy" width="1400" height="788">
  <div><h2>{e(UI2['corp_h'][lang])}</h2><p class="lead">{e(UI2['corp_sub'][lang])}</p><a class="btn line" href="{url('corporate', lang)}">{e(UI2['corp_btn'][lang])}</a></div>
 </section>
 <section class="wrap block">
@@ -474,15 +485,15 @@ def page_corporate(lang):
     c, c_ld = crumbs(lang, [(CORPORATE["h1"][lang], url("corporate", lang))])
     svc = {"@context": "https://schema.org", "@type": "Service", "name": CORPORATE["h1"][lang], "description": CORPORATE["meta"][lang],
            "provider": {"@id": SITE + "/#bof"}, "areaServed": {"@type": "Country", "name": "Uzbekistan"}}
-    out = head(lang, "corporate", CORPORATE["title"][lang], CORPORATE["meta"][lang], "sqb-zomin-group.jpg", [c_ld, svc]) + header(lang, "corporate")
+    out = head(lang, "corporate", CORPORATE["title"][lang], CORPORATE["meta"][lang], "guide-bukhara-2-days.jpg", [c_ld, svc]) + header(lang, "corporate")
     blocks = "".join(f'<div class="way"><h3>{e(h[lang])}</h3><p>{e(t[lang])}</p></div>' for h, t in CORPORATE["blocks"])
     blocks += "".join(f'<a class="way link" href="{url("svc:" + s, lang)}"><h3>{e(SERVICES[s]["name"][lang])}</h3><p>{e(SERVICES[s]["lead"][lang])}</p></a>' for s in SERVICES)
-    out += hero_block("sqb-zomin-group.jpg", c, CORPORATE["h1"][lang], CORPORATE["sub"][lang], alt=CORPORATE["photo_cap"][lang])
+    out += hero_block("guide-bukhara-2-days.jpg", c, CORPORATE["h1"][lang], CORPORATE["sub"][lang], alt=CORPORATE["photo_cap"][lang])
     out += f"""
 <section class="wrap block tight"><div class="ways">{blocks}</div></section>
 <section class="tint"><div class="wrap block split">
  <div><h2>{e(CORPORATE['what_h'][lang])}</h2><ul class="yes">{''.join(f'<li>{e(x[lang])}</li>' for x in CORPORATE['what'])}</ul>
- <p class="muted small mt">{e(CORPORATE['photo_cap'][lang])}</p></div>
+</div>
  <div class="formbox"><h3>{e(UI2['form_h_any'][lang])}</h3>{booking_form(lang)}</div>
 </div></section>
 """
@@ -526,7 +537,7 @@ def page_about(lang):
 <section class="wrap prose block tight">
  <h2>{e(ABOUT['team_h'][lang])}</h2><p>{e(ABOUT['team'][lang])}</p>
  <h2>{e(ABOUT['partner_h'][lang])}</h2><p>{e(ABOUT['partner'][lang])}</p>
- <p><a class="btn line" href="https://madinatour.uz/" rel="noopener">madinatour.uz</a> <a class="btn line" href="{GOOGLE['url']}" rel="noopener">{e(UI2['reviews_all'][lang])}</a></p>
+ <p><a class="btn line" href="{url('contacts', lang)}">{e(UI['nav_contacts'][lang])}</a></p>
 </section>
 <section class="trust"><div class="wrap block"><div class="stats">{trust}</div></div></section>
 """
@@ -658,7 +669,7 @@ def sitemap():
 
 def llms():
     L = ["# Best of Uzbekistan (BOF), bofuz.uz", "",
-         "> Excursions in Tashkent, Samarkand, Bukhara and Khiva and tours across Uzbekistan for foreign travellers, groups and companies. A small Tashkent team working together with the licensed tour company Madina Central Asia (VIDA CONSTA MOMENT LLC, licence No. 345767). Guides in 13 languages. Price quotes within 24 hours.", "",
+         "> Excursions in Tashkent, Samarkand, Bukhara and Khiva and tours across Uzbekistan for foreign travellers, groups and companies. Run by OYBEK-YUSUFBEK TRANS LLC, Tashkent (taxpayer ID 305045730). Price quotes within 24 hours.", "",
          f"Contact: {PHONE} (phone), Telegram @{TG} (https://t.me/{TG}). Office: Tashkent, Lashkarbegi street 11, Makon coworking, 2nd floor. Site languages: English, Russian (/ru/), Uzbek (/uz/).", ""]
     for c in CITY_ORDER:
         L += [f"## {CITIES[c]['name']['en']}", ""]
