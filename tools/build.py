@@ -40,6 +40,16 @@ def url(key, lang):
 def wa(text):
     return "https://wa.me/" + WA + "?text=" + urllib.parse.quote(text)
 
+def tg(text):
+    return "https://t.me/" + TG + "?text=" + urllib.parse.quote(text)
+
+def chat_btns(text, label, cls="", tg_label=None):
+    """Telegram button, plus WhatsApp when WA_ON."""
+    out = f'<a class="btn tg {cls}" href="{tg(text)}" rel="noopener">{icon("tg")}<span>{e(tg_label or label)}</span></a>'
+    if WA_ON:
+        out += f' <a class="btn wa {cls}" href="{wa(text)}" rel="noopener">{icon("wa")}<span>WhatsApp</span></a>'
+    return out
+
 EXC_ITEMS = [i for i in ITEMS if i["page"] != "multi"]
 TOUR_ITEMS = [i for i in ITEMS if i["page"] == "multi"]
 SITEMAP = []
@@ -49,6 +59,7 @@ def icon(name):
          "phone": "M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2Z",
          "pin": "M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z",
          "clock": "M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 10.4V6h-2v7.4l5 3 1-1.7-4-2.3Z",
+         "tg": "M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13 1.4 11.5c-1-.3-1-1 .2-1.5L20.5 2.8c.9-.3 1.6.2 1.4 1.5Z",
          "star": "M12 2l2.9 6.9 7.1.6-5.4 4.7 1.6 7L12 17.5 5.8 21.2l1.6-7L2 9.5l7.1-.6Z"}[name]
     return f'<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="{p}"/></svg>'
 
@@ -74,7 +85,7 @@ def head(lang, key, title, meta, image="hero-samarkand-tiles.jpg", extra_ld=(), 
     org = {
         "@context": "https://schema.org", "@type": "TravelAgency", "@id": SITE + "/#bof",
         "name": "Best of Uzbekistan (BOF)", "legalName": "OYBEK-YUSUFBEK TRANS LLC", "taxID": "305045730", "alternateName": ["BOF", "bofuz.uz", "Best of Uzbekistan"],
-        "url": SITE + "/", "telephone": PHONE_RAW, "image": SITE + "/assets/img/hero-samarkand-tiles.jpg",
+        "url": SITE + "/", "telephone": PHONE_RAW, "sameAs": ["https://t.me/" + TG], "image": SITE + "/assets/img/hero-samarkand-tiles.jpg",
         "logo": SITE + "/assets/bof-mark.png", "description": UI["footer_note"]["en"],
         "address": {"@type": "PostalAddress", "streetAddress": "Lashkarbegi street 11, Makon, 2nd floor",
                     "addressLocality": "Tashkent", "addressCountry": "UZ"},
@@ -136,7 +147,7 @@ def header(lang, key):
    <a href="{url('contacts', lang)}"{cur('contacts')}>{e(UI['nav_contacts'][lang])}</a>
   </nav>
   <div class="langs" aria-label="Language">{langs}</div>
-  <a class="btn wa small hide-m" href="{wa(UI['wa_general'][lang])}" rel="noopener">{icon('wa')}<span>WhatsApp</span></a>
+  <a class="btn tg small hide-m" href="{tg(UI['wa_general'][lang])}" rel="noopener">{icon('tg')}<span>Telegram</span></a>
   <details class="mnav">
    <summary aria-label="{e(UI2['menu'][lang])}"><span></span><span></span><span></span></summary>
    <div class="mnav-panel">
@@ -162,7 +173,7 @@ def footer(lang, credits=()):
    <p class="foot-brand"><img src="/assets/bof-mark.svg" alt="" width="32" height="32"> Best of Uzbekistan</p>
    <p>{e(UI['footer_note'][lang])}</p>
    <p><a class="foot-phone" href="tel:{PHONE_RAW}">{PHONE}</a></p>
-   <p><a href="{wa(UI['wa_general'][lang])}" rel="noopener">WhatsApp</a></p>
+   <p><a href="https://t.me/{TG}" rel="noopener">Telegram @{TG}</a>{f' · <a href="{wa(UI["wa_general"][lang])}" rel="noopener">WhatsApp</a>' if WA_ON else ''}</p>
    <p class="muted">{e(UI['address'][lang])}</p>
   </div>
   <nav aria-label="{e(UI2['nav_excursions'][lang])}"><p class="foot-h">{e(UI2['nav_excursions'][lang])}</p>{col([(city_name(c, lang), url('city:' + c, lang)) for c in CITY_ORDER] + [(UI2['nav_all'][lang], url('excursions', lang))])}</nav>
@@ -172,7 +183,7 @@ def footer(lang, credits=()):
  <div class="wrap foot-bottom">{cr}<p class="muted small">© {datetime.date.today().year} bofuz.uz. {e(UI['partner'][lang])}. {e(UI['price_note'][lang])}</p></div>
 </footer>
 <div class="dock">
- <a class="btn wa" href="{wa(UI['wa_general'][lang])}" rel="noopener">{icon('wa')}<span>WhatsApp</span></a>
+ <a class="btn tg" href="{tg(UI['wa_general'][lang])}" rel="noopener">{icon('tg')}<span>Telegram</span></a>
  <a class="btn ghost" href="tel:{PHONE_RAW}">{icon('phone')}<span>{e(UI['call'][lang])}</span></a>
 </div>
 <script src="/assets/site.js" defer></script>
@@ -216,7 +227,7 @@ def booking_form(lang, it=None):
         opts = f'<label>{e(UI2["f_trip"][lang])}<select name="trip"><option value="">{e(UI2["f_trip_any"][lang])}</option>' + \
             "".join(f'<option>{e(x["name"][lang])}</option>' for x in ITEMS) + "</select></label>"
     trip = f' data-trip="{e(it["name"][lang])}"' if it else ""
-    return f"""<form class="book" data-wa="{WA}" data-msg="{e(UI2['f_msg'][lang])}" data-need="{e(UI2['f_need'][lang])}"{trip}
+    return f"""<form class="book" data-tg="{TG}" data-wa="{WA if WA_ON else ''}" data-msg="{e(UI2['f_msg'][lang])}" data-need="{e(UI2['f_need'][lang])}"{trip}
   data-l-trip="{e(UI2['f_trip'][lang])}" data-l-date="{e(UI2['f_date'][lang])}" data-l-people="{e(UI2['f_people'][lang])}" data-l-name="{e(UI2['f_name'][lang])}" data-l-lang="{e(UI2['f_lang'][lang])}" data-l-note="{e(UI2['f_note'][lang])}" novalidate>
  {opts}
  <div class="f2"><label>{e(UI2['f_date'][lang])}<input type="date" name="date" required></label>
@@ -225,8 +236,15 @@ def booking_form(lang, it=None):
  <label>{e(UI2['f_lang'][lang])}<select name="lang"><option>English</option><option>Русский</option><option>Oʻzbekcha</option><option>Deutsch</option><option>Français</option><option>Español</option><option>Italiano</option><option>中文</option><option>日本語</option><option>한국어</option><option>Türkçe</option><option>العربية</option></select></label>
  <label>{e(UI2['f_note'][lang])}<textarea name="note" rows="2"></textarea></label>
  <p class="f-err" role="alert" hidden></p>
- <button class="btn wa" type="submit">{icon('wa')}<span>{e(UI2['f_send'][lang])}</span></button>
+ <button class="btn tg" type="submit">{icon('tg')}<span>{e(UI2['f_send'][lang])}</span></button>
  <p class="small muted">{e(UI2['f_hint'][lang])}</p>
+ <div class="f-done" hidden role="status">
+  <p class="f-done-h">{icon('tg')}{e(UI2['f_done_h'][lang])}</p>
+  <p>{e(UI2['f_done'][lang])}</p>
+  <pre class="f-text"></pre>
+  <a class="btn tg f-open-tg" href="https://t.me/{TG}" rel="noopener">{icon('tg')}<span>{e(UI2['f_open_tg'][lang])}</span></a>
+  {f'<a class="btn wa f-open-wa" href="https://wa.me/{WA}" rel="noopener">{icon("wa")}<span>{e(UI2["f_open_wa"][lang])}</span></a>' if WA_ON else ''}
+ </div>
 </form>"""
 
 def write(key, lang, body):
@@ -277,7 +295,7 @@ def page_home(lang):
    <p class="lead">{e(HOME['sub'][lang])}</p>
    <div class="actions">
     <a class="btn primary big" href="{url('excursions', lang)}">{e(UI2['nav_all'][lang])}</a>
-    <a class="btn wa big" href="{wa(UI['wa_general'][lang])}" rel="noopener">{icon('wa')}<span>WhatsApp</span></a>
+    {chat_btns(UI['wa_general'][lang], 'Telegram', 'big')}
    </div>
    <ul class="facts"><li>{e(UI['guides13'][lang])}</li><li>{e(UI['reply24'][lang])}</li><li>{e(UI['partner'][lang])}</li></ul>
   </div>
@@ -524,8 +542,9 @@ def page_contacts(lang):
     out += f"""
 <section class="wrap block tight split">
  <div class="contact-list">
-  <p class="label">{e(UI['call'][lang])}, WhatsApp</p><p class="price big"><a href="tel:{PHONE_RAW}">{PHONE}</a></p>
-  <p><a class="btn wa" href="{wa(UI['wa_general'][lang])}" rel="noopener">{icon('wa')}<span>{e(UI['book'][lang])}</span></a></p>
+  <p class="label">{e(UI['call'][lang])}</p><p class="price big"><a href="tel:{PHONE_RAW}">{PHONE}</a></p>
+  <p class="label">Telegram</p><p class="price big"><a href="https://t.me/{TG}" rel="noopener">@{TG}</a></p>
+  <p>{chat_btns(UI['wa_general'][lang], UI['book'][lang])}</p>
   <p class="label">{e(CONTACTS['office_h'][lang])}</p><p>{e(UI['address'][lang])}</p><p class="muted">{e(CONTACTS['near'][lang])}</p>
   <p><a class="btn line" href="https://www.google.com/maps/search/?api=1&query={q}" rel="noopener">Google Maps</a> <a class="btn line" href="https://yandex.uz/maps/?text={q}" rel="noopener">Yandex</a></p>
  </div>
@@ -640,7 +659,7 @@ def sitemap():
 def llms():
     L = ["# Best of Uzbekistan (BOF), bofuz.uz", "",
          "> Excursions in Tashkent, Samarkand, Bukhara and Khiva and tours across Uzbekistan for foreign travellers, groups and companies. A small Tashkent team working together with the licensed tour company Madina Central Asia (VIDA CONSTA MOMENT LLC, licence No. 345767). Guides in 13 languages. Price quotes within 24 hours.", "",
-         f"Contact: {PHONE} (phone and WhatsApp). Office: Tashkent, Lashkarbegi street 11, Makon coworking, 2nd floor. Site languages: English, Russian (/ru/), Uzbek (/uz/).", ""]
+         f"Contact: {PHONE} (phone), Telegram @{TG} (https://t.me/{TG}). Office: Tashkent, Lashkarbegi street 11, Makon coworking, 2nd floor. Site languages: English, Russian (/ru/), Uzbek (/uz/).", ""]
     for c in CITY_ORDER:
         L += [f"## {CITIES[c]['name']['en']}", ""]
         for it in [i for i in EXC_ITEMS if c == cities_of(i)[0]]:

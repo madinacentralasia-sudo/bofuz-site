@@ -1,6 +1,6 @@
-/* bofuz.uz: booking form -> WhatsApp, catalog filters, menu close */
+/* bofuz.uz: booking form -> Telegram (WhatsApp when switched on), catalog filters, menu close */
 {
-  // booking forms build a WhatsApp message
+  // booking forms build a ready request message
   for (const f of document.querySelectorAll('form.book')) {
     const d = f.querySelector('input[type=date]');
     if (d) { const t = new Date(); t.setDate(t.getDate() + 1); d.min = t.toLocaleDateString('sv'); }
@@ -17,7 +17,19 @@
       lines.push(L('Date') + ': ' + v('date'), L('People') + ': ' + v('people'), L('Name') + ': ' + v('name'), L('Lang') + ': ' + v('lang'));
       if (v('note')) lines.push(L('Note') + ': ' + v('note'));
       lines.push(location.href.split('#')[0]);
-      window.location.href = 'https://wa.me/' + f.dataset.wa + '?text=' + encodeURIComponent(lines.join('\n'));
+      const text = lines.join('\n');
+      // show the ready request on the page and copy it, so nothing is lost if Telegram drops the text
+      const done = f.querySelector('.f-done');
+      if (done) {
+        done.querySelector('.f-text').textContent = text;
+        const t = done.querySelector('.f-open-tg'); if (t) t.href = 'https://t.me/' + f.dataset.tg + '?text=' + encodeURIComponent(text);
+        const w = done.querySelector('.f-open-wa'); if (w) w.href = 'https://wa.me/' + f.dataset.wa + '?text=' + encodeURIComponent(text);
+        done.hidden = false;
+        done.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      }
+      try { navigator.clipboard && navigator.clipboard.writeText(text).catch(() => {}); } catch (e) {}
+      try { if (typeof ym === 'function' && window.BOF_YM) ym(window.BOF_YM, 'reachGoal', 'request_sent'); } catch (e) {}
+      window.open('https://t.me/' + f.dataset.tg + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
     });
   }
   // catalog filters

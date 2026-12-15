@@ -7,6 +7,8 @@ def T(en, ru, uz):
 PHONE = "+998 50 106 06 04"
 PHONE_RAW = "+998501060604"
 WA = "998501060604"
+WA_ON = False   # WhatsApp is not live yet: set True to show WhatsApp buttons next to Telegram
+TG = "bof_uz"
 SITE = "https://bofuz.uz"
 
 LANGS = ["en", "ru", "uz"]
@@ -421,7 +423,7 @@ UI = dict(
     nav_corporate=T("For companies", "Компаниям", "Kompaniyalarga"),
     nav_about=T("About us", "О нас", "Biz haqimizda"),
     nav_contacts=T("Contacts", "Контакты", "Aloqa"),
-    book=T("Book on WhatsApp", "Забронировать в WhatsApp", "WhatsApp orqali bron qilish"),
+    book=T("Book on Telegram", "Забронировать в Telegram", "Telegram orqali bron qilish"),
     call=T("Call", "Позвонить", "Qoʻngʻiroq"),
     details=T("Route and price", "Маршрут и цена", "Marshrut va narx"),
     ask=T("Ask about this", "Спросить", "Soʻrash"),
@@ -483,7 +485,7 @@ HOME = dict(
     ],
     how_h=T("How booking works", "Как проходит бронирование", "Bron qanday amalga oshiriladi"),
     how=[
-        (T("Write to us", "Напишите нам", "Bizga yozing"), T("Date, number of people and what you want to see. WhatsApp or a call.", "Дата, сколько человек и что хотите увидеть. WhatsApp или звонок.", "Sana, necha kishi va nimani koʻrmoqchisiz. WhatsApp yoki qoʻngʻiroq.")),
+        (T("Write to us", "Напишите нам", "Bizga yozing"), T("Date, number of people and what you want to see. Telegram or a call.", "Дата, сколько человек и что хотите увидеть. Telegram или звонок.", "Sana, necha kishi va nimani koʻrmoqchisiz. Telegram yoki qoʻngʻiroq.")),
         (T("Get the price", "Получите цену", "Narxni oling"), T("Within 24 hours: the route, what is included and the total.", "За 24 часа: маршрут, что входит в цену и итоговая сумма.", "24 soat ichida: marshrut, narxga nima kirishi va umumiy summa.")),
         (T("Meet your guide", "Встречайтесь с гидом", "Gid bilan uchrashing"), T("At your hotel, the station or the meeting point, at the agreed time.", "У отеля, на вокзале или на месте встречи, в оговорённое время.", "Kelishilgan vaqtda mehmonxona, vokzal yoki uchrashuv joyida.")),
     ],
@@ -590,9 +592,9 @@ ABOUT = dict(
 )
 CONTACTS = dict(
     title=T("Contacts | Best of Uzbekistan, Tashkent", "Контакты | Best of Uzbekistan, Ташкент", "Aloqa | Best of Uzbekistan, Toshkent"),
-    meta=T("Book an excursion in Tashkent or a tour of Uzbekistan: +998 50 106 06 04, WhatsApp. Office: Tashkent, Lashkarbegi street 11, Makon.",
-           "Забронировать экскурсию по Ташкенту или тур по Узбекистану: +998 50 106 06 04, WhatsApp. Офис: Ташкент, ул. Лашкарбеги, 11, Makon.",
-           "Toshkent boʻylab ekskursiya yoki Oʻzbekiston turini bron qilish: +998 50 106 06 04, WhatsApp. Ofis: Toshkent, Lashkarbegi koʻchasi, 11, Makon."),
+    meta=T("Book an excursion in Tashkent or a tour of Uzbekistan: +998 50 106 06 04, Telegram @bof_uz. Office: Tashkent, Lashkarbegi street 11, Makon.",
+           "Забронировать экскурсию по Ташкенту или тур по Узбекистану: +998 50 106 06 04, Telegram @bof_uz. Офис: Ташкент, ул. Лашкарбеги, 11, Makon.",
+           "Toshkent boʻylab ekskursiya yoki Oʻzbekiston turini bron qilish: +998 50 106 06 04, Telegram @bof_uz. Ofis: Toshkent, Lashkarbegi koʻchasi, 11, Makon."),
     h1=T("Contacts", "Контакты", "Aloqa"),
     sub=T("Write the date, the number of people and what you would like to see. We reply with a price within 24 hours.",
           "Напишите дату, количество человек и что хотите увидеть. Ответим с ценой за 24 часа.",

@@ -270,3 +270,12 @@ ul.no li::before{content:"";position:absolute;left:4px;top:1.15em;width:12px;hei
 .cert{display:block;max-width:420px;justify-self:center;background:var(--white);border-radius:var(--r-m);box-shadow:var(--shadow);padding:10px}
 .cert img{width:100%;height:auto;border-radius:8px}
 @media (max-width:640px){.reqs{grid-template-columns:1fr;gap:2px}.reqs dd{margin-bottom:10px}}
+
+/* Telegram */
+.btn.tg{background:#229ED9;color:#fff}.btn.tg:hover{background:#1B84B6}
+.f-done{background:var(--firuza-wash);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.f-done[hidden]{display:none}
+.f-done p{margin:0}
+.f-done-h{display:flex;align-items:center;gap:8px;font-weight:600}
+.f-done-h svg{width:18px;height:18px;color:#229ED9}
+.f-text{white-space:pre-wrap;font:400 .85rem/1.5 var(--body);background:var(--white);border-radius:8px;padding:10px;margin:0;max-height:180px;overflow:auto}
