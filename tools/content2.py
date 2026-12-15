@@ -351,3 +351,19 @@ SERVICES = {
 GROUPS_NAV = T("Groups", "Группам", "Guruhlarga")
 SERVICE_UI = dict(where=T("What we do", "Что делаем", "Nima qilamiz"), steps=T("How it works", "Как это работает", "Qanday ishlaydi"),
                   price=T("Price on request, within 24 hours", "Цена по запросу, за 24 часа", "Narx soʻrov boʻyicha, 24 soatda"))
+
+# ---------------------------------------------------------------- company registration (certificate No. 7896267)
+COMPANY = dict(
+    h=T("Company details", "Реквизиты компании", "Kompaniya rekvizitlari"),
+    sub=T("State registration certificate of the legal entity.", "Свидетельство о государственной регистрации юридического лица.", "Yuridik shaxsni davlat roʻyxatidan oʻtkazilganligi toʻgʻrisidagi guvohnoma."),
+    name_l=T("Legal entity", "Юридическое лицо", "Yuridik shaxs"),
+    name='"OYBEK-YUSUFBEK TRANS" MCHJ',
+    stir_l=T("Taxpayer ID (STIR)", "ИНН (СТИР)", "STIR"),
+    stir="305 045 730",
+    addr_l=T("Registered address", "Юридический адрес", "Faoliyat manzili"),
+    addr=T("Tashkent, Yunusabad district, 2nd block, building 5, apartment 14", "Ташкент, Юнусабадский район, 2-й квартал, дом 5, кв. 14", "Toshkent shahri, Yunusobod tumani, 2-mavze, 5-uy, 14-xonadon"),
+    cert_l=T("Certificate", "Свидетельство", "Guvohnoma"),
+    cert="№ 7896267",
+    open=T("Open the certificate (PDF)", "Открыть свидетельство (PDF)", "Guvohnomani ochish (PDF)"),
+    alt=T("State registration certificate of OYBEK-YUSUFBEK TRANS LLC", "Свидетельство о регистрации ООО «OYBEK-YUSUFBEK TRANS»", "\"OYBEK-YUSUFBEK TRANS\" MCHJ davlat roʻyxatidan oʻtganlik guvohnomasi"),
+)

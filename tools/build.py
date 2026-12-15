@@ -73,7 +73,7 @@ def head(lang, key, title, meta, image="hero-samarkand-tiles.jpg", extra_ld=(), 
     alts += f'\n<link rel="alternate" hreflang="x-default" href="{SITE + url(key, "en")}">'
     org = {
         "@context": "https://schema.org", "@type": "TravelAgency", "@id": SITE + "/#bof",
-        "name": "Best of Uzbekistan (BOF)", "alternateName": ["BOF", "bofuz.uz", "Best of Uzbekistan"],
+        "name": "Best of Uzbekistan (BOF)", "legalName": "OYBEK-YUSUFBEK TRANS LLC", "taxID": "305045730", "alternateName": ["BOF", "bofuz.uz", "Best of Uzbekistan"],
         "url": SITE + "/", "telephone": PHONE_RAW, "image": SITE + "/assets/img/hero-samarkand-tiles.jpg",
         "logo": SITE + "/assets/bof-mark.png", "description": UI["footer_note"]["en"],
         "address": {"@type": "PostalAddress", "streetAddress": "Lashkarbegi street 11, Makon, 2nd floor",
@@ -530,6 +530,20 @@ def page_contacts(lang):
   <p><a class="btn line" href="https://www.google.com/maps/search/?api=1&query={q}" rel="noopener">Google Maps</a> <a class="btn line" href="https://yandex.uz/maps/?text={q}" rel="noopener">Yandex</a></p>
  </div>
  <div class="formbox"><h3>{e(UI2['form_h_any'][lang])}</h3>{booking_form(lang)}</div>
+</section>
+<section class="wrap block split company">
+ <div>
+  <h2>{e(COMPANY['h'][lang])}</h2>
+  <p class="muted">{e(COMPANY['sub'][lang])}</p>
+  <dl class="reqs">
+   <dt>{e(COMPANY['name_l'][lang])}</dt><dd>{e(COMPANY['name'])}</dd>
+   <dt>{e(COMPANY['stir_l'][lang])}</dt><dd>{e(COMPANY['stir'])}</dd>
+   <dt>{e(COMPANY['addr_l'][lang])}</dt><dd>{e(COMPANY['addr'][lang])}</dd>
+   <dt>{e(COMPANY['cert_l'][lang])}</dt><dd>{e(COMPANY['cert'])}</dd>
+  </dl>
+  <p><a class="btn line" href="/assets/docs/oybek-yusufbek-trans-guvohnoma.pdf" target="_blank" rel="noopener">{e(COMPANY['open'][lang])}</a></p>
+ </div>
+ <a class="cert" href="/assets/docs/oybek-yusufbek-trans-guvohnoma.pdf" target="_blank" rel="noopener"><img src="/assets/img/guvohnoma-oybek-yusufbek-trans.jpg" alt="{e(COMPANY['alt'][lang])}" width="930" height="1316" loading="lazy"></a>
 </section>
 """
     out += footer(lang)

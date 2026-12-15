@@ -261,3 +261,12 @@ ul.no li::before{content:"";position:absolute;left:4px;top:1.15em;width:12px;hei
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
 .ways.two{grid-template-columns:repeat(2,1fr)}@media (max-width:1080px){.ways.two{grid-template-columns:1fr}}
+
+/* company details on contacts */
+.company{align-items:start}
+.reqs{display:grid;grid-template-columns:max-content 1fr;gap:10px 20px;margin:20px 0 24px}
+.reqs dt{color:var(--ink-2);font-size:.92rem}
+.reqs dd{margin:0;font-weight:600}
+.cert{display:block;max-width:420px;justify-self:center;background:var(--white);border-radius:var(--r-m);box-shadow:var(--shadow);padding:10px}
+.cert img{width:100%;height:auto;border-radius:8px}
+@media (max-width:640px){.reqs{grid-template-columns:1fr;gap:2px}.reqs dd{margin-bottom:10px}}
