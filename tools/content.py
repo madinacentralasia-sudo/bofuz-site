@@ -7,7 +7,7 @@ def T(en, ru, uz):
 PHONE = "+998 50 106 06 04"
 PHONE_RAW = "+998501060604"
 WA = "998501060604"
-WA_ON = False   # WhatsApp is not live yet: set True to show WhatsApp buttons next to Telegram
+WA_ON = True   # WhatsApp is not live yet: set True to show WhatsApp buttons next to Telegram
 TG = "bof_uz"
 SITE = "https://bofuz.uz"
 

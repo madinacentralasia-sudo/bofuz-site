@@ -285,3 +285,15 @@ ul.no li::before{content:"";position:absolute;left:4px;top:1.15em;width:12px;hei
 .f-done-h{display:flex;align-items:center;gap:8px;font-weight:600}
 .f-done-h svg{width:18px;height:18px;color:#229ED9}
 .f-text{white-space:pre-wrap;font:400 .85rem/1.5 var(--body);background:var(--white);border-radius:8px;padding:10px;margin:0;max-height:180px;overflow:auto}
+
+/* chat buttons: header icons, floating buttons (desktop), dock (phone) */
+.hcontact{display:flex;gap:8px;align-items:center}
+.hcontact .ic{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#fff}
+.hcontact .ic svg,.fab svg{width:22px;height:22px}
+.ic.tg,.fab.tg{background:#229ED9}.ic.wa,.fab.wa{background:var(--wa)}
+.ic:hover,.fab:hover{filter:brightness(.92)}
+.fabs{position:fixed;right:20px;bottom:22px;display:flex;flex-direction:column;gap:12px;z-index:20}
+.fab{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 6px 18px rgba(20,33,61,.25)}
+.fab svg{width:28px;height:28px}
+@media (max-width:640px){.fabs{display:none}.dock .btn{padding-left:10px;padding-right:10px}.dock .dock-call{flex:0 0 52px}}
+@media (max-width:1080px){.hcontact{display:none}}

@@ -163,7 +163,7 @@ def header(lang, key):
    <a href="{url('contacts', lang)}"{cur('contacts')}>{e(UI['nav_contacts'][lang])}</a>
   </nav>
   <div class="langs" aria-label="Language">{langs}</div>
-  <a class="btn tg small hide-m" href="{tg(UI['wa_general'][lang])}" rel="noopener">{icon('tg')}<span>Telegram</span></a>
+  <div class="hcontact hide-m"><a class="ic tg" href="{tg(UI['wa_general'][lang])}" rel="noopener" aria-label="Telegram" title="Telegram">{icon('tg')}</a>{f'<a class="ic wa" href="{wa(UI["wa_general"][lang])}" rel="noopener" aria-label="WhatsApp" title="WhatsApp">{icon("wa")}</a>' if WA_ON else ''}</div>
   <details class="mnav">
    <summary aria-label="{e(UI2['menu'][lang])}"><span></span><span></span><span></span></summary>
    <div class="mnav-panel">
@@ -198,9 +198,14 @@ def footer(lang, credits=()):
  </div>
  <div class="wrap foot-bottom">{cr}<p class="muted small">© {datetime.date.today().year} bofuz.uz. {e(UI['partner'][lang])}. {e(UI['price_note'][lang])}</p></div>
 </footer>
+<div class="fabs" aria-label="Chat">
+ <a class="fab tg" href="{tg(UI['wa_general'][lang])}" rel="noopener" aria-label="Telegram" title="Telegram">{icon('tg')}</a>{f'''
+ <a class="fab wa" href="{wa(UI["wa_general"][lang])}" rel="noopener" aria-label="WhatsApp" title="WhatsApp">{icon("wa")}</a>''' if WA_ON else ''}
+</div>
 <div class="dock">
- <a class="btn tg" href="{tg(UI['wa_general'][lang])}" rel="noopener">{icon('tg')}<span>Telegram</span></a>
- <a class="btn ghost" href="tel:{PHONE_RAW}">{icon('phone')}<span>{e(UI['call'][lang])}</span></a>
+ <a class="btn tg" href="{tg(UI['wa_general'][lang])}" rel="noopener">{icon('tg')}<span>Telegram</span></a>{f'''
+ <a class="btn wa" href="{wa(UI["wa_general"][lang])}" rel="noopener">{icon("wa")}<span>WhatsApp</span></a>''' if WA_ON else ''}
+ <a class="btn ghost dock-call" href="tel:{PHONE_RAW}" aria-label="{e(UI['call'][lang])}">{icon('phone')}</a>
 </div>
 <script src="/assets/site.js" defer></script>
 </body>
