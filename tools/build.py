@@ -6,6 +6,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from content import *
 from content2 import *
 from content3 import *
+from content4 import *
 
 HERE = os.path.dirname(__file__)
 ROOT = os.path.abspath(os.path.join(HERE, ".."))
@@ -104,7 +105,7 @@ def head(lang, key, title, meta, image="hero-samarkand-tiles.jpg", extra_ld=(), 
         "@context": "https://schema.org", "@type": "TravelAgency", "@id": SITE + "/#bof",
         "name": "Best of Uzbekistan (BOF)", "legalName": "OYBEK-YUSUFBEK TRANS LLC", "taxID": "305045730", "alternateName": ["BOF", "bofuz.uz", "Best of Uzbekistan"],
         "url": SITE + "/", "telephone": PHONE_RAW, "sameAs": ["https://t.me/" + TG], "image": SITE + "/assets/img/hero-samarkand-tiles.jpg",
-        "logo": SITE + "/assets/bof-mark.png", "description": UI["footer_note"]["en"],
+        "logo": SITE + "/assets/brand/bof-favicon-512.png", "description": UI["footer_note"]["en"],
         "address": {"@type": "PostalAddress", "streetAddress": "Lashkarbegi street 11, Makon, 2nd floor",
                     "addressLocality": "Tashkent", "addressCountry": "UZ"},
         "areaServed": [{"@type": "City", "name": "Tashkent"}, {"@type": "Country", "name": "Uzbekistan"}],
@@ -130,11 +131,12 @@ def head(lang, key, title, meta, image="hero-samarkand-tiles.jpg", extra_ld=(), 
 <meta property="og:image" content="{SITE}/assets/img/{image}">
 <meta property="og:locale" content="{ {'en':'en_US','ru':'ru_RU','uz':'uz_UZ'}[lang] }">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1F4E8C">
-<link rel="icon" href="/assets/bof-mark.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/assets/bof-mark.png">
-<link rel="preload" href="/assets/fonts/unbounded-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#0B2E6B">
+<link rel="icon" href="/assets/brand/bof-favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/brand/bof-apple-180.png">
+<link rel="preload" href="/assets/fonts/cormorant-garamond-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.classList.add("js")</script>
 {ld}
 </head>"""
 
@@ -154,7 +156,7 @@ def header(lang, key):
 <a class="skip" href="#main">{e(UI['skip'][lang])}</a>
 <header class="top">
  <div class="wrap top-in">
-  <a class="brand" href="{url('home', lang)}" aria-label="Best of Uzbekistan, {e(UI['home'][lang])}"><img src="/assets/bof-mark.svg" alt="" width="40" height="40"><span><b>BOF</b><small>Best of Uzbekistan</small></span></a>
+  <a class="brand" href="{url('home', lang)}" aria-label="Best of Uzbekistan, {e(UI['home'][lang])}"><img class="brand-logo" src="/assets/brand/bof-logo.png" alt="BOF — Best of Uzbekistan" width="180" height="63"></a>
   <nav class="nav" aria-label="Main">
    <div class="dd"><a href="{url('excursions', lang)}"{on(in_exc)}>{e(UI2['nav_excursions'][lang])}</a><div class="dd-menu">{exc_links}</div></div>
    <a href="{url('tours', lang)}"{on(in_tour)}>{e(UI2['nav_tours'][lang])}</a>
@@ -186,7 +188,7 @@ def footer(lang, credits=()):
 <footer class="foot">
  <div class="wrap foot-in">
   <div>
-   <p class="foot-brand"><img src="/assets/bof-mark.svg" alt="" width="32" height="32"> Best of Uzbekistan</p>
+   <p class="foot-brand"><img src="/assets/brand/bof-logo.png" alt="BOF — Best of Uzbekistan" width="200" height="70" loading="lazy"></p>
    <p>{e(UI['footer_note'][lang])}</p>
    <p><a class="foot-phone" href="tel:{PHONE_RAW}">{PHONE}</a></p>
    <p><a href="https://t.me/{TG}" rel="noopener">Telegram @{TG}</a>{f' · <a href="{wa(UI["wa_general"][lang])}" rel="noopener">WhatsApp</a>' if WA_ON else ''}</p>
@@ -286,78 +288,100 @@ def hero_block(img, crumbs_html, h1, lead=None, extra="", alt="", cls=""):
 
 # ------------------------------------------------------------------ home
 def page_home(lang):
-    picks = [ITEM[i] for i in HOME_PICKS]
+    H = HOME2
     faq, faq_ld = faq_block(lang, HOME["faq"])
-    il = {"@context": "https://schema.org", "@type": "ItemList", "name": HOME["picks"][lang],
-          "itemListElement": [{"@type": "ListItem", "position": n + 1, "item": trip_ld(it, lang)} for n, it in enumerate(picks)]}
-    cities = ""
-    for c in CITY_ORDER:
-        its = [i for i in EXC_ITEMS if c in cities_of(i)]
-        mp = min_price(its)
-        fp = (UI2['from_price'][lang] + ' ' if UI2['from_price'][lang] else '') + '$' + str(mp) + ('' if UI2['from_price'][lang] else ' dan')
-        cities += f"""<a class="city" href="{url('city:' + c, lang)}">
- <span class="city-img"><img src="/assets/img/{CITIES[c]['img']}" alt="" loading="lazy" width="600" height="800"></span>
- <span class="city-n">{e(city_name(c, lang))}</span>
- <span class="city-m">{len(its)} {e(UI2['n_exc'][lang])}, {e(fp)}</span>
+    il = {"@context": "https://schema.org", "@type": "ItemList", "name": H["exc_h"][lang],
+          "itemListElement": [{"@type": "ListItem", "position": n + 1, "item": trip_ld(it, lang)} for n, it in enumerate(EXC_ITEMS + TOUR_ITEMS)]}
+    # price data for the widget, read from the English price line
+    import re as R
+    def calc(it):
+        p = it["price"]["en"]; v = it.get("usd")
+        m = R.search(r"per group of up to (\d+)", p)
+        if m and v: return {"k": "g", "v": int(v), "cap": int(m.group(1))}
+        if p.startswith("from $") and v: return {"k": "f", "v": int(v)}
+        if R.match(r"\$\d+–\d+ per person", p) and v: return {"k": "f", "v": int(v)}
+        if R.match(r"\$\d+ per person", p) and v: return {"k": "x", "v": int(v)}
+        return {"k": "n"}
+    data = {"items": {it["id"]: dict(n=it["name"][lang], **calc(it)) for it in ITEMS},
+            "s": {k: H[k][lang] for k in ("c_group", "c_big_ask", "c_group_over", "c_from_big", "c_from", "c_exact", "c_none", "msg", "msg_date")},
+            "segs": [[H["cities"][c][lang], cap[lang]] for c, cap in H["segs"]], "tg": TG, "wa": WA if WA_ON else ""}
+    opts = f'<optgroup label="{e(H["w_excursions"][lang])}">' + "".join(f'<option value="{it["id"]}">{e(it["name"][lang])}</option>' for it in EXC_ITEMS) + "</optgroup>"
+    opts += f'<optgroup label="{e(H["w_tours"][lang])}">' + "".join(f'<option value="{it["id"]}">{e(it["name"][lang])}</option>' for it in TOUR_ITEMS) + "</optgroup>"
+    chips = "".join(f"<li>{e(c[lang])}</li>" for c in H["chips"])
+    c0 = H["cities"][H["segs"][0][0]][lang]
+    # Tashkent route, stops from the city tour itself
+    ct = ITEM["tashkent-city-tour"]
+    stops = item_content(ct, lang)[1]
+    simg = ["exc-tashkent.jpg", "chorsu-bozor.jpg", None, "exc-metro.jpg", "exc-tashkent-clock.jpg"]
+    route = ""
+    for i, ((t, d), im) in enumerate(zip(stops, simg)):
+        ph = f'<img src="/assets/img/{im}" alt="{e(t)}" loading="lazy" width="380" height="475">' if im else '<span class="rt-orn" aria-hidden="true"></span>'
+        route += f'<li class="rt-stop" style="--i:{i}"><span class="rt-ph">{ph}</span><span class="rt-no">{i + 1}</span><b>{e(t)}</b><small>{e(d)}</small></li>'
+    # excursion grid
+    city_chips = f'<button type="button" class="on" data-c="all">{e(H["all"][lang])}</button>' + "".join(f'<button type="button" data-c="{c}">{e(city_name(c, lang))}</button>' for c in CITY_ORDER)
+    def acard(it, n):
+        cs = cities_of(it)
+        return f"""<a class="acard{' later' if n >= 8 else ''}" href="{url('item:' + it['id'], lang)}" data-city="{' '.join(cs)}">
+ <span class="acard-ar"><img src="/assets/img/{it['img']}" alt="" loading="lazy" width="380" height="475"><span class="acard-go">{e(H['price_btn'][lang])}</span></span>
+ <span class="acard-c">{e(city_name(cs[0], lang) if cs and cs[0] in CITY_ORDER else place_of(it, lang))}</span>
+ <span class="acard-t">{e(it['name'][lang])}</span>
+ <span class="acard-d">{e(it['dur'][lang])}</span>
+ <span class="acard-p">{e(it['price'][lang])}</span>
 </a>"""
-    trust = "".join(f'<div class="stat"><p class="stat-n">{e(n[lang])}</p><p>{e(t[lang])}</p></div>' for n, t in UI2["trust"])
-    reviews = ""
-    for r in REVIEWS:
-        tr = f' <span class="muted">({e(TRANSLATED[lang])})</span>' if r["orig"] != lang else ""
-        reviews += f'<figure class="review"><div class="stars" role="img" aria-label="5/5">{icon("star") * 5}</div><blockquote>{e(r["text"][lang])}</blockquote><figcaption>{e(r["name"])}, Google, {r["date"]}{tr}</figcaption></figure>'
-    steps = "".join(f'<li><h3>{e(h[lang])}</h3><p>{e(t[lang])}</p></li>' for h, t in HOME["how"])
+    grid = "".join(acard(it, n) for n, it in enumerate(EXC_ITEMS))
+    tours = "".join(f"""<a class="tcard" href="{url('item:' + it['id'], lang)}" draggable="false"><img src="/assets/img/{it['img']}" alt="" loading="lazy" width="520" height="390" draggable="false"><span class="tcard-tx"><span class="tcard-d">{e(it['dur'][lang])}</span><span class="tcard-t">{e(it['name'][lang])}</span><span class="tcard-p">{e(it['price'][lang])}</span></span></a>""" for it in TOUR_ITEMS)
     out = head(lang, "home", HOME["title"][lang], HOME["meta"][lang], "hero-samarkand-tiles.jpg", [faq_ld, il]) + header(lang, "home")
     out += f"""
-<section class="hero">
- <img class="hero-bg" src="/assets/img/hero-samarkand-tiles.jpg" alt="{e({'en':'Tiled vault of a madrasah in Samarkand','ru':'Изразцовый свод медресе в Самарканде','uz':'Samarqanddagi madrasaning koshinli gumbazi'}[lang])}" width="2000" height="1333" fetchpriority="high">
- <div class="wrap hero-in">
-  <div class="hero-card">
-   <h1>{e(HOME['h1'][lang])}</h1>
-   <p class="lead">{e(HOME['sub'][lang])}</p>
-   <div class="actions">
-    <a class="btn primary big" href="{url('excursions', lang)}">{e(UI2['nav_all'][lang])}</a>
-    {chat_btns(UI['wa_general'][lang], 'Telegram', 'big')}
-   </div>
-   <ul class="facts"><li>{e(UI['guides13'][lang])}</li><li>{e(UI['reply24'][lang])}</li><li>{e(UI['partner'][lang])}</li></ul>
+<section class="vhero">
+ <video class="vhero-v" autoplay muted loop playsinline preload="metadata" poster="/assets/img/hero-poster.jpg" aria-hidden="true"><source src="/assets/video/hero.mp4" type="video/mp4"></video>
+ <p class="vhero-cap" aria-hidden="true">{e(H['segs'][0][1][lang])}</p>
+ <div class="wrap vhero-in">
+  <div class="vh-card">
+   <p class="eb">{e(H['eyebrow'][lang])}</p>
+   <h1>{e(H['q_pre'][lang])}<span class="vh-city">{e(c0)}</span>{e(H['q_suf'][lang])}</h1>
+   <p class="lead">{e(H['sub'][lang])}</p>
+   <div class="actions"><a class="btn primary big" href="#ekskursiyalar">{e(H['btn_exc'][lang])}</a><a class="btn line big" href="#turlar">{e(H['btn_tours'][lang])}</a></div>
+   <ul class="vh-chips">{chips}</ul>
   </div>
+  <form class="pw" novalidate>
+   <h2>{e(H['w_h'][lang])}</h2>
+   <p class="pw-sub">{e(H['w_sub'][lang])}</p>
+   <label class="pw-f"><span>{e(H['w_exc'][lang])}</span><select name="x">{opts}</select></label>
+   <label class="pw-f"><span>{e(H['w_date'][lang])}</span><input type="date" name="d"></label>
+   <div class="pw-f"><span>{e(H['w_people'][lang])}</span><div class="pw-cnt"><button type="button" data-d="-1" aria-label="{e(H['w_minus'][lang])}">−</button><b class="pw-n">2</b><button type="button" data-d="1" aria-label="{e(H['w_plus'][lang])}">+</button></div></div>
+   <div class="pw-pv" aria-live="polite"><b></b><span></span></div>
+   <div class="pw-btns"><a class="btn tg" href="https://t.me/{TG}" rel="noopener">{icon('tg')}<span>Telegram</span></a>{f'<a class="btn wa" href="https://wa.me/{WA}" rel="noopener">{icon("wa")}<span>WhatsApp</span></a>' if WA_ON else ''}</div>
+  </form>
  </div>
 </section>
 {band()}
-<section class="wrap block">
- <h2>{e(UI2['cities_h'][lang])}</h2>
- <div class="cities">{cities}</div>
-</section>
-<section class="wrap block">
- <div class="h-row"><h2>{e(HOME['picks'][lang])}</h2><a class="more" href="{url('excursions', lang)}">{e(UI2['see_all'][lang])}</a></div>
- <p class="sub">{e(HOME['picks_sub'][lang])}</p>
- <div class="cards">{''.join(card(it, lang) for it in picks)}</div>
-</section>
-<section class="trust"><div class="wrap block">
- <h2>{e(UI2['trust_h'][lang])}</h2>
- <div class="stats">{trust}</div>
+<section class="hsec" id="marshrut"><div class="wrap">
+ <p class="eb">{e(H['route_eb'][lang])}</p><h2>{e(H['route_h'][lang])}</h2><p class="lead">{e(H['route_lead'][lang])}</p>
+ <ol class="route"><span class="route-trk" aria-hidden="true"></span><span class="route-fill" aria-hidden="true"></span>{route}</ol>
+ <div class="route-sum"><b>{e(ct['dur'][lang])} · {e(ct['price'][lang])}</b><a class="btn primary" href="{url('item:tashkent-city-tour', lang)}">{e(H['route_btn'][lang])}</a></div>
 </div></section>
-<section class="wrap block">
- <div class="h-row"><h2>{e(UI2['tours_h'][lang])}</h2><a class="more" href="{url('tours', lang)}">{e(UI2['all_tours'][lang])}</a></div>
- <p class="sub">{e(UI2['tours_sub'][lang])}</p>
- <div class="cards">{''.join(card(it, lang) for it in TOUR_ITEMS)}</div>
-</section>
-<section class="wrap block split">
- <img class="split-img" src="/assets/img/guide-bukhara-2-days.jpg" alt="{e(CORPORATE['photo_cap'][lang])}" loading="lazy" width="1400" height="788">
- <div><h2>{e(UI2['corp_h'][lang])}</h2><p class="lead">{e(UI2['corp_sub'][lang])}</p><a class="btn line" href="{url('corporate', lang)}">{e(UI2['corp_btn'][lang])}</a></div>
-</section>
-<section class="wrap block">
- <h2>{e(HOME['how_h'][lang])}</h2>
- <ol class="steps">{steps}</ol>
-</section>
+<section class="hsec hsec-w" id="ekskursiyalar"><div class="wrap">
+ <p class="eb">{e(H['exc_eb'][lang])}</p><h2>{e(H['exc_h'][lang])}</h2>
+ <div class="achips" role="group" aria-label="{e(H['exc_h'][lang])}">{city_chips}</div>
+ <div class="agrid">{grid}</div>
+ <p class="amore"><button type="button" class="btn line">{e(H['more'][lang])}</button> <a class="btn ghost" href="{url('excursions', lang)}">{e(UI2['nav_all'][lang])}</a></p>
+</div></section>
+<section class="hsec" id="turlar"><div class="wrap">
+ <div class="thead"><div><p class="eb">{e(H['tours_eb'][lang])}</p><h2>{e(H['tours_h'][lang])}</h2><p class="lead">{e(H['tours_lead'][lang])}</p></div>
+ <div class="tarw"><button type="button" data-d="-1" aria-label="{e(H['prev'][lang])}">←</button><button type="button" data-d="1" aria-label="{e(H['next'][lang])}">→</button></div></div>
+ <div class="ttrack">{tours}</div>
+</div></section>
+{band()}
 {faq}
-<section class="wrap block split final">
- <div><h2>{e(UI2['final_h'][lang])}</h2><p class="lead">{e(UI['reply24'][lang])}.</p>
-  <p class="final-phone"><a href="tel:{PHONE_RAW}">{icon('phone')}{PHONE}</a></p>
-  <p class="muted">{e(UI['address'][lang])}</p></div>
- <div class="formbox"><h3>{e(UI2['form_h_any'][lang])}</h3>{booking_form(lang)}</div>
-</section>
+<section class="wrap hcta"><div class="hcta-in">
+ <div><p class="eb">{e(H['cta_eb'][lang])}</p><h2>{e(H['cta_h'][lang])}</h2><p class="lead">{e(H['cta_lead'][lang])}</p>
+ <div class="actions">{chat_btns(UI['wa_general'][lang], 'Telegram', 'big')}<a class="btn line big" href="tel:{PHONE_RAW}">{icon('phone')}<span>{PHONE}</span></a></div>
+ <p class="muted">{e(UI['address'][lang])}</p></div>
+ <img class="hcta-b" src="/assets/brand/bof-b.png" alt="" width="300" height="300" loading="lazy">
+</div></section>
+<script>window.BOF_HOME={json.dumps(data, ensure_ascii=False)}</script>
 """
-    out += footer(lang, [it.get("credit") for it in picks + TOUR_ITEMS])
+    out += footer(lang, [it.get("credit") for it in ITEMS] + [H["video_credit"][lang], "Makeittohappen, Wikimedia Commons, CC BY-SA 4.0"])
     write("home", lang, out)
 
 # ------------------------------------------------------------------ listing pages
